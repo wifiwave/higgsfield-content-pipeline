@@ -1,0 +1,34 @@
+10 second Image-to-Video, 9:16 vertical, 24fps. NO MUSIC, native diegetic sound only.
+
+Studio-quality photorealistic modern aerial dogfight cinema. Indistinguishable from a real feature film. Real-physics jet maneuvering. ALL ACTION, NO STANDING POSES.
+
+Animate the start frame. The pilot's face must remain recognizable throughout the moments it appears.
+
+SHOT SEQUENCE — aerial dogfight, missile lock, kill shot, cool victory maneuver:
+
+0-1.5s: cockpit POV close-up of pilot's face from start frame composition. He pulls hard right on the stick. The cockpit lurches into a banking turn. His HUD displays a red TARGET LOCK warning with crosshair overlays tracking an enemy jet visible through the canopy ahead.
+
+1.5-3s: cut to broadcast-style EXTERIOR THIRD-PERSON tracking shot — subject's modern single-seat fighter jet roars through golden-hour sky chasing an ENEMY JET (different paint scheme, distinctive enemy markings) in a hard banking pursuit. Both jets corkscrew through clouds, contrails spiraling behind them. Real-physics vapor cones form on the wings.
+
+3-4.5s: cockpit interior — pilot SLAMS the missile launch button on the stick. HUD flashes "FOX 2" missile launch indicator. From cockpit POV through the canopy, a single AIM-9 SIDEWINDER MISSILE streaks out from the right wing pylon, leaving a smoke trail, accelerating toward the enemy jet ahead.
+
+4.5-6s: exterior dramatic tracking shot — the missile SCREAMS through the air, smoke trail unspooling. The enemy jet desperately performs an evasive break, flares deploying. The missile re-tracks and CONNECTS — enemy jet EXPLODES in a massive fireball, debris and burning wreckage tumbling through the sky. Camera shakes from the shockwave.
+
+6-7.5s: cut back to cockpit — pilot grins triumphantly, his face lit warm by the explosion glow through the canopy. He IMMEDIATELY YANKS the stick hard left and back.
+
+7.5-9s: exterior wide tracking shot — subject's jet flies STRAIGHT THROUGH the falling burning wreckage of the enemy aircraft. As it emerges out the other side, the jet performs a spectacular VICTORY MANEUVER: a tight 360-degree barrel roll combined with a vertical climb, twin afterburners blazing orange, contrails spiraling. The jet rolls 360 degrees corkscrewing upward into the golden sky.
+
+9-10s: jet pulls into a HARD CLIMB. Camera ends with a dramatic underbelly hero shot of the jet rocketing straight up into the sun, twin afterburner flames at peak intensity, sun directly behind creating silhouette lens flare. Sustained roar of the engines.
+
+Audio (native sync):
+0-1.5s: cockpit interior — engine ambient, his heavy combat breath through mask, HUD warning beep (target lock).
+1.5-3s: exterior engine ROAR at peak, mach buffet, vapor-rush over wings.
+3-4.5s: missile launch WHOOSH (rocket motor ignition). HUD chirp.
+4.5-6s: missile motor sustained roar. Enemy jet alarm distantly audible, MASSIVE EXPLOSION boom, debris crackling, fireball roar.
+6-7.5s: cockpit — pilot's triumphant exhale, controls creak. Engine roar continues.
+7.5-9s: aerodynamic vapor rush during barrel roll. Sustained engine roar.
+9-10s: peak afterburner roar at climb, doppler shift, fading distant.
+
+Style: modern military aviation film aesthetic. High-saturation teal-orange Hollywood blockbuster grade. Real F/A-18-class fighter jet detail. IMAX 70mm aesthetic. ARRI ALEXA grade. Real missile launch physics. Real aerial physics. Photorealistic explosion VFX. Studio production quality.
+
+NO MUSIC. NO BACKGROUND SCORE. Native diegetic sound only.

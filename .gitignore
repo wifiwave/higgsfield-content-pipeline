@@ -1,0 +1,13 @@
+# personal face photos: never commit
+face-refs/
+
+# render outputs: video files don't belong in git
+clips/
+renders/
+*.mp4
+*.mov
+
+# local state
+SOUL_ID.txt
+*.log
+.DS_Store
