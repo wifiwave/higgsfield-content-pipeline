@@ -1,0 +1,84 @@
+# 3rDs6FhFoUQ window 02 | 04:31–07:46 | Boss & side characters + building locations | density=normal
+
+[04:33] next asset. The hero is the one that has to carry [music] the whole thing. So, he
+[04:35] to carry [music] the whole thing. So, he gets the care. The boss is a side
+[04:37] gets the care. The boss is a side character. He doesn't need that. So, I'm
+[04:39] character. He doesn't need that. So, I'm not going to overthink him. I'm using AI
+[04:41] not going to overthink him. I'm using AI cast here because it delivers [music]
+[04:43] cast here because it delivers [music] instant character sheets and multiple
+[04:45] instant character sheets and multiple styling options from a single prompt.
+[04:47] styling options from a single prompt. You can build an entire cast with this.
+[04:50] You can build an entire cast with this. [music] But let's start simple. I'll
+[04:52] [music] But let's start simple. I'll type an office boss in his 50s [music]
+[04:54] type an office boss in his 50s [music] with a pot belly wearing a suit. All
+[04:58] with a pot belly wearing a suit. All right. Some of these are too friendly. I
+[05:00] right. Some of these are too friendly. I want a boss who's genuinely furious.
+[05:03] want a boss who's genuinely furious. Like this guy over here. I mean, look at
+[05:06] Like this guy over here. I mean, look at that pure villain. He's perfect for our
+[05:08] that pure villain. He's perfect for our story. All right, the boss is done.
+[05:11] story. All right, the boss is done. Let's move on. Now, this is the part
+[05:14] Let's move on. Now, this is the part that makes or breaks the whole video. If
+[05:16] that makes or breaks the whole video. If your location looks fake or plasticky,
+[05:18] your location looks fake or plasticky, no prompting will ever save it. I want
+[05:21] no prompting will ever save it. I want one thing across all of them. Bright,
+[05:23] one thing across all of them. Bright, clean, high budget commercial vibe. Same
+[05:26] clean, high budget commercial vibe. Same approach. Cinematic locations, simple
+[05:28] approach. Cinematic locations, simple prompt, lots of batches. [music] First,
+[05:30] prompt, lots of batches. [music] First, the kitchen. So, I'm looking for a
+[05:33] the kitchen. So, I'm looking for a modern apartment kitchen. Again, 3/4
+[05:36] modern apartment kitchen. Again, 3/4 angle, bright, [music]
+[05:37] angle, bright, [music] clean daylight, high-end commercial
+[05:39] clean daylight, high-end commercial look, and hit generate. One quick trick,
+[05:43] look, and hit generate. One quick trick, [music] I generate the kitchen at a 3/4
+[05:45] [music] I generate the kitchen at a 3/4 angle. It gives the room more depth for
+[05:48] angle. It gives the room more depth for Cedance to hold on to when the [music]
+[05:49] Cedance to hold on to when the [music] camera moves, which gives a way better
+[05:51] camera moves, which gives a way better win rate than a flat head-on shot.
+[05:55] win rate than a flat head-on shot. Same as the Hero, I'm keeping multiple
+[05:57] Same as the Hero, I'm keeping multiple options here for the [music] kitchen.
+[05:59] options here for the [music] kitchen. The first one's got that perfect warm
+[06:01] The first one's got that perfect warm atmosphere. The second one's brighter,
+[06:04] atmosphere. The second one's brighter, crisper. Now, I've got everything for
+[06:06] crisper. Now, I've got everything for the first real test. Two heroes, two
+[06:08] the first real test. Two heroes, two kitchens. So, I'm going to use a simple
+[06:12] kitchens. So, I'm going to use a simple prompt. The hero walks into the kitchen,
+[06:14] prompt. The hero walks into the kitchen, headphones on, dance a little, plus the
+[06:17] headphones on, dance a little, plus the location, the character sheet, and
+[06:19] location, the character sheet, and headphones attached. [music] This is the
+[06:21] headphones attached. [music] This is the part most people skip. Same prompt every
+[06:23] part most people skip. Same prompt every single time and I only swap the hero or
+[06:26] single time and I only swap the hero or the [music] kitchen, nothing else.
+[06:27] the [music] kitchen, nothing else. Change one thing at a time and you can
+[06:29] Change one thing at a time and you can actually see what's making [music] the
+[06:31] actually see what's making [music] the difference. All right, let's see what we
+[06:32] difference. All right, let's see what we got. Side by side, it's obvious. So, the
+[06:36] got. Side by side, it's obvious. So, the first [music] location in both the faces
+[06:38] first [music] location in both the faces just vanish. It's too dark and [music]
+[06:41] just vanish. It's too dark and [music] the whole shot sinks into shadow. The
+[06:44] the whole shot sinks into shadow. The second one's brighter, more polished,
+[06:45] second one's brighter, more polished, [music]
+[06:46] [music] looks like an actual commercial. That's
+[06:48] looks like an actual commercial. That's the winner for the location and for the
+[06:50] the winner for the location and for the character. The curlyhaired guy [music]
+[06:52] character. The curlyhaired guy [music] owns the frame. He's a better dancer,
+[06:55] owns the frame. He's a better dancer, has better presence, and he just fits in
+[06:58] has better presence, and he just fits in the space. So that's it. We're going to
+[07:01] the space. So that's it. We're going to [music] go with character A and kitchen
+[07:02] [music] go with character A and kitchen B
+[07:04] B on our canvas. The winner's to the top
+[07:07] on our canvas. The winner's to the top and locked. And immediately a problem.
+[07:10] and locked. And immediately a problem. When animating, I need the hero to make
+[07:12] When animating, I need the hero to make [music] coffee and then leave. So, we
+[07:14] [music] coffee and then leave. So, we need a couple tweaks for the location
+[07:16] need a couple tweaks for the location before we can move forward. I'm going to
+[07:18] before we can move forward. I'm going to bring that kitchen over to GPT [music]
+[07:20] bring that kitchen over to GPT [music] image 2.0 and say,
+[07:23] image 2.0 and say, uh, clear everything off the kitchen
+[07:25] uh, clear everything off the kitchen island so the top is empty. On the left
+[07:28] island so the top is empty. On the left counter, [music] add a gas stove. On the
+[07:31] counter, [music] add a gas stove. On the right wall, remove the TV and put a door
+[07:34] right wall, remove the TV and put a door there instead.
+[07:37] there instead. Keep everything else the same.
+[07:39] Keep everything else the same. And we [music] generate.
+[07:42] And we [music] generate. All right, there we go. Now, first
+[07:44] All right, there we go. Now, first location is locked. And one more very

@@ -1,0 +1,146 @@
+# 3rDs6FhFoUQ window 07 | 26:45–32:43 | Layout map trick detail + Scene 4 Office (climax) | density=high
+
+[26:47] location down. So, I give the model a map instead. [music] Honestly, this is
+[26:49] map instead. [music] Honestly, this is the number one hack to steal from this
+[26:51] the number one hack to steal from this video. Normally, you'd use brute force,
+[26:53] video. Normally, you'd use brute force, [music] running 20 generations just to
+[26:55] [music] running 20 generations just to fish out a few good seconds. That's slow
+[26:58] fish out a few good seconds. That's slow and burns through credits. The map
+[27:00] and burns through credits. The map [music] skips the lottery. By showing
+[27:02] [music] skips the lottery. By showing the model exactly where things sit and
+[27:04] the model exactly where things sit and how big they are, it gets it right take
+[27:06] how big they are, it gets it right take after take. Watch this. I build it in
+[27:08] after take. Watch this. I build it in GPT Image 2.0. Now, so I'm going to say
+[27:11] GPT Image 2.0. Now, so I'm going to say make a schematic. [music]
+[27:12] make a schematic. [music] Mark the fire hydrant and lock the sky
+[27:15] Mark the fire hydrant and lock the sky dancer to its right. It should be two
+[27:18] dancer to its right. It should be two times a person's height [music] located
+[27:20] times a person's height [music] located on the same line.
+[27:22] on the same line. And I'm attaching the location.
+[27:25] And I'm attaching the location. And now that's my [music] map. I'm going
+[27:27] And now that's my [music] map. I'm going to take it to Claude and have it rewrite
+[27:30] to take it to Claude and have it rewrite the whole prompt around it. Rewrite the
+[27:33] the whole prompt around it. Rewrite the street prompt on the schematic. Lighting
+[27:35] street prompt on the schematic. Lighting is bright midday overhead sun short hard
+[27:39] is bright midday overhead sun short hard shadows underfoot no sunset. [music]
+[27:42] shadows underfoot no sunset. [music] It's the same morning as everything
+[27:44] It's the same morning as everything else. Hero moves left to right [music]
+[27:47] else. Hero moves left to right [music] dancing road on his left and the brick
+[27:50] dancing road on his left and the brick building on the right. Camera following.
+[27:54] building on the right. Camera following. And let's make it [music] lively.
+[27:55] And let's make it [music] lively. Pedestrians and traffic throughout.
+[27:58] Pedestrians and traffic throughout. So I'm fixing all three problems in one
+[28:00] So I'm fixing all three problems in one prompt. Now let's paste [music] it into
+[28:02] prompt. Now let's paste [music] it into Cance and run it. Okay, much better. The
+[28:05] Cance and run it. Okay, much better. The dancer is keeping his size and the
+[28:07] dancer is keeping his size and the direction is mostly there. And I also
+[28:10] direction is mostly there. And I also like the top shot [music] here. I'll use
+[28:12] like the top shot [music] here. I'll use it for the next iteration. But one
+[28:14] it for the next iteration. But one problem, the model is still losing track
+[28:16] problem, the model is still losing track of the geography. Our hero keeps
+[28:19] of the geography. Our hero keeps drifting [music] around between takes.
+[28:20] drifting [music] around between takes. To fix that, I'm pinning him to a tree
+[28:23] To fix that, I'm pinning him to a tree on the left side of the [music] frame to
+[28:24] on the left side of the [music] frame to give the AI a solid anchor. Back to
+[28:27] give the AI a solid anchor. Back to Claude describing exactly that beat by
+[28:30] Claude describing exactly that beat by beat. So, I'm going to say hero stands
+[28:33] beat. So, I'm going to say hero stands under the tree on the left. Sunlight
+[28:35] under the tree on the left. Sunlight coming through the leaves. Uh, let's do
+[28:38] coming through the leaves. Uh, let's do cut by cut. Cut one, match the framing
+[28:41] cut by cut. Cut one, match the framing and motion of the closing tab from scene
+[28:43] and motion of the closing tab from scene two. Exactly. Same pose. Then after the
+[28:47] two. Exactly. Same pose. Then after the tab, he starts dancing. Cut two, tight
+[28:50] tab, he starts dancing. Cut two, tight on his legs. Footwork. Cut three. Medium
+[28:54] on his legs. Footwork. Cut three. Medium camera tracking him. Cut four. Top down
+[28:58] camera tracking him. Cut four. Top down wide. [music] He approaches the sky
+[28:59] wide. [music] He approaches the sky dancer's spot. Cut five, wide frontal,
+[29:03] dancer's spot. Cut five, wide frontal, dancing beside it, [music] phone buzzes,
+[29:05] dancing beside it, [music] phone buzzes, he stops. Cut six, close on his face. He
+[29:09] he stops. Cut six, close on his face. He taps the ear cup to answer. Dancer
+[29:12] taps the ear cup to answer. Dancer withering behind him. And also lock the
+[29:15] withering behind him. And also lock the backpack on both shoulders in every
+[29:17] backpack on both shoulders in every single cut. That last line matters. Some
+[29:19] single cut. That last line matters. Some badges gave me the backpack, [music]
+[29:21] badges gave me the backpack, [music] some didn't. Now I'm going to lock it in
+[29:23] some didn't. Now I'm going to lock it in the prompt. The problem's gone. Paste
+[29:26] the prompt. The problem's gone. Paste and run again. Now the cuts and movement
+[29:29] and run again. Now the cuts and movement are clean, but the dancing is totally
+[29:31] are clean, but the dancing is totally generic, just loose and mushy. It's the
+[29:34] generic, just loose and mushy. It's the exact same lesson as the kitchen [music]
+[29:35] exact same lesson as the kitchen [music] exit. He dances. It's just not a
+[29:38] exit. He dances. It's just not a direction. So instead of telling him to
+[29:40] direction. So instead of telling him to dance, I'm choreographing every single
+[29:42] dance, I'm choreographing every single [music] cut by name. So for cut one,
+[29:45] [music] cut by name. So for cut one, slow head bob, left and right, catching
+[29:47] slow head bob, left and right, catching the rhythm. Cut two, sharp footwork,
+[29:52] the rhythm. Cut two, sharp footwork, skips, stomps, and quick weight shifts.
+[29:55] skips, stomps, and quick weight shifts. Cut three, locking style, arms snapping
+[29:57] Cut three, locking style, arms snapping into frozen geometric poses. Cut four
+[30:00] into frozen geometric poses. Cut four and five, hip-hop dance. He spots the
+[30:04] and five, hip-hop dance. He spots the sky dancer, grooves, then goes full out.
+[30:07] sky dancer, grooves, then goes full out. Wide arms, [music]
+[30:08] Wide arms, [music] shoulder isolations, stopping on the
+[30:10] shoulder isolations, stopping on the beat. And here's a pro tip that ties it
+[30:12] beat. And here's a pro tip that ties it all together. I'm going to drop my
+[30:14] all together. I'm going to drop my actual music track into the prompt as an
+[30:16] actual music track into the prompt as an input and tell [music] it add the music
+[30:19] input and tell [music] it add the music track as an input and have the hero
+[30:21] track as an input and have the hero dance in [music] time with its beat. Now
+[30:23] dance in [music] time with its beat. Now every move lands on the beat. And last
+[30:26] every move lands on the beat. And last thing, the final cut. I want the [music]
+[30:28] thing, the final cut. I want the [music] dancer to feel huge over him. So cut
+[30:31] dancer to feel huge over him. So cut six. Drop the camera low and tilt up so
+[30:34] six. Drop the camera low and tilt up so the sky dancer towers withering over his
+[30:38] the sky dancer towers withering over his shoulder behind him.
+[30:41] shoulder behind him. Now let's copy the prompt and also load
+[30:44] Now let's copy the prompt and also load the track in as an input here [music] in
+[30:46] the track in as an input here [music] in C dance.
+[30:47] C dance. Same name and badge several. All right,
+[30:50] Same name and badge several. All right, faster shot. confident, [music]
+[30:52] faster shot. confident, [music] loose, and the sky dancer stays
+[30:54] loose, and the sky dancer stays perfectly locked in place every single
+[30:56] perfectly locked in place every single [music] cut. Now, I actually pulled six
+[30:59] [music] cut. Now, I actually pulled six videos into this one. And notice this
+[31:01] videos into this one. And notice this was all done by iterating [music] on one
+[31:03] was all done by iterating [music] on one single prompt three times, not fighting
+[31:06] single prompt three times, not fighting three separate ones. That's the real
+[31:07] three separate ones. That's the real trick. Sometimes [music] you build in
+[31:09] trick. Sometimes [music] you build in pieces, and sometimes you just tweak one
+[31:11] pieces, and sometimes you just tweak one shot until it's perfect. Scene three is
+[31:14] shot until it's perfect. Scene three is locked. Next is scene [music] four. All
+[31:16] locked. Next is scene [music] four. All right, the office. Our hero finally
+[31:19] right, the office. Our hero finally makes it to work and his angry boss is
+[31:21] makes it to work and his angry boss is waiting [music] for him. This is the
+[31:22] waiting [music] for him. This is the climax. The whole ad has been building
+[31:24] climax. The whole ad has been building up to this exact room. Let's run the
+[31:27] up to this exact room. Let's run the starting prompt for a I love that our
+[31:30] starting prompt for a I love that our guy [music] doesn't care at all that the
+[31:32] guy [music] doesn't care at all that the boss is mad. And the boss is great right
+[31:35] boss is mad. And the boss is great right away. Lots of presents. He's annoyed,
+[31:37] away. Lots of presents. He's annoyed, but he's not overdoing it. He stays. But
+[31:40] but he's not overdoing it. He stays. But the entrance [music] is a bit off right
+[31:42] the entrance [music] is a bit off right now. The guy is just kind of there. I
+[31:45] now. The guy is just kind of there. I want him walking in through the door and
+[31:47] want him walking in through the door and the camera [music] following him dancing
+[31:49] the camera [music] following him dancing the whole way. Here's the thing though.
+[31:51] the whole way. Here's the thing though. Same problem as the kitchen. If I
+[31:53] Same problem as the kitchen. If I [music] just say he dances, I get random
+[31:55] [music] just say he dances, I get random flailing. So I do the scene one trick
+[31:57] flailing. So I do the scene one trick again. I don't ask for a dance. I write
+[32:00] again. I don't ask for a dance. I write out the moves one by one. To fix this
+[32:03] out the moves one by one. To fix this one edit, the match cut and the dance
+[32:06] one edit, the match cut and the dance entrance. Edit 4 a open on a [music] tab
+[32:09] entrance. Edit 4 a open on a [music] tab that matches the last cut of scene 3
+[32:11] that matches the last cut of scene 3 exactly. same pose so it match cuts
+[32:14] exactly. same pose so it match cuts clean. Then he pushes through the office
+[32:17] clean. Then he pushes through the office door. Camera follows him in. He's
+[32:20] door. Camera follows him in. He's dancing the whole way. Two [music] head
+[32:22] dancing the whole way. Two [music] head knots, a shoulder roll, a dipping step,
+[32:25] knots, a shoulder roll, a dipping step, a knee lift, a finger [music] snap,
+[32:27] a knee lift, a finger [music] snap, landing on a smirk. Yeah, that's the
+[32:30] landing on a smirk. Yeah, that's the one. The camera follows him in. The
+[32:32] one. The camera follows him in. The dance [music] is absolutely killing it.
+[32:35] dance [music] is absolutely killing it. And the boss is perfectly framed right
+[32:37] And the boss is perfectly framed right behind him. That's the whole thing right
+[32:39] behind him. That's the whole thing right there. I'm keeping all of it. Scene
+[32:41] there. I'm keeping all of it. Scene four, locked. All right. [music] Scene

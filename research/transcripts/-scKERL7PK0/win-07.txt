@@ -1,0 +1,281 @@
+# -scKERL7PK0 window 07 | 45:52–58:01 | Generating Video with Seedance 2.0 | density=high
+
+[45:52] with Cense 2.0. So, for this, in the same chat with Claude, I'm going to
+[45:54] same chat with Claude, I'm going to upload the images that we just got.
+[45:56] upload the images that we just got. [music] So, the photo wall,
+[45:58] [music] So, the photo wall, um, we'll need a photo of Roco,
+[46:02] um, we'll need a photo of Roco, the Polaroid,
+[46:04] the Polaroid, uh, the old apartment,
+[46:07] uh, the old apartment, and let's ask it to now build the shot
+[46:12] and let's ask it to now build the shot list. All right, so the process started.
+[46:14] list. All right, so the process started. The reason I didn't invoke the skill
+[46:16] The reason I didn't invoke the skill again is because we did it at the very
+[46:17] again is because we did it at the very beginning [music] and Claude can keep
+[46:19] beginning [music] and Claude can keep context of the entire chat. Um, so as
+[46:22] context of the entire chat. Um, so as you can see, it noticed that we
+[46:24] you can see, it noticed that we completed all three phases. Uh, in phase
+[46:26] completed all three phases. Uh, in phase one, we started with the shot list.
+[46:29] one, we started with the shot list. Phase two, we created the assets,
+[46:31] Phase two, we created the assets, [music]
+[46:32] [music] and now we're mapping all the prompts
+[46:35] and now we're mapping all the prompts onto the scenes. Uh, so it managed to
+[46:39] onto the scenes. Uh, so it managed to grab all the assets perfectly. So, the
+[46:41] grab all the assets perfectly. So, the old apartment, uh, Roco, the Polaroid,
+[46:45] old apartment, uh, Roco, the Polaroid, and the photo wall. I did forget to
+[46:48] and the photo wall. I did forget to upload the sticky note. I think we'll be
+[46:50] upload the sticky note. I think we'll be okay. It's a pretty small note. Cas
+[46:52] okay. It's a pretty small note. Cas might be able to render it on its own.
+[46:54] might be able to render it on its own. Uh when we get to that stage of the
+[46:56] Uh when we get to that stage of the scene, if if it's struggling, if it's
+[46:58] scene, if if it's struggling, if it's not [music] working, uh I'm going to
+[47:00] not [music] working, uh I'm going to generate it and upload it. While we're
+[47:01] generate it and upload it. While we're waiting for Cloud to do its thing, uh I
+[47:03] waiting for Cloud to do its thing, uh I created a new timeline in my editor and
+[47:05] created a new timeline in my editor and I also downloaded some music, which I
+[47:07] I also downloaded some music, which I called sad music. I recommend editing as
+[47:10] called sad music. I recommend editing as you go. That way you know what you're
+[47:12] you go. That way you know what you're still missing, how your shots work
+[47:14] still missing, how your shots work together. It's also helpful to edit with
+[47:16] together. It's also helpful to edit with music at the same time. Um that way you
+[47:19] music at the same time. Um that way you know what it will look like in the final
+[47:20] know what it will look like in the final edit. All right, so Claude is done doing
+[47:23] edit. All right, so Claude is done doing its thing. Uh I'm going to click it
+[47:24] its thing. Uh I'm going to click it right here and I recommend opening the
+[47:26] right here and I recommend opening the HTML file right in cloud and then as we
+[47:29] HTML file right in cloud and then as we go further whenever we need any prompts
+[47:32] go further whenever we need any prompts edited uh the workflow is going to be
+[47:34] edited uh the workflow is going to be pretty simple. So I'm going to take
+[47:36] pretty simple. So I'm going to take [music] prompt 21A for example and say
+[47:39] [music] prompt 21A for example and say um actually I'm just going to show you
+[47:41] um actually I'm just going to show you as we go. Let's try and run it first. So
+[47:43] as we go. Let's try and run it first. So this is our first scene. We have [music]
+[47:45] this is our first scene. We have [music] the description up top. So 21
+[47:49] the description up top. So 21 A would be Gro's hand enters frame. Key
+[47:53] A would be Gro's hand enters frame. Key in lock. Door swings inwards [music]
+[47:56] in lock. Door swings inwards [music] into the dark apartment beyond. He steps
+[47:58] into the dark apartment beyond. He steps in silhouetted against the hallway light
+[48:00] in silhouetted against the hallway light from the corridor behind him. He stops
+[48:03] from the corridor behind him. He stops just inside the door. Doesn't move
+[48:05] just inside the door. Doesn't move further. So again, that's the first
+[48:07] further. So again, that's the first scene where Rocco unlocks the door,
+[48:09] scene where Rocco unlocks the door, enters, and stands by the door looking
+[48:12] enters, and stands by the door looking around their apartment. So let's try
+[48:14] around their apartment. So let's try that.
+[48:14] that. &gt;&gt; [music]
+[48:15] &gt;&gt; [music] &gt;&gt; uh in collab my we're going to switch
+[48:17] &gt;&gt; uh in collab my we're going to switch over to video.
+[48:19] over to video. Out of these characters, we're only
+[48:20] Out of these characters, we're only going to need Roco and the apartment.
+[48:23] going to need Roco and the apartment. Let's verify them. I'm going to paste in
+[48:25] Let's verify them. I'm going to paste in our prompt. Now, we'll be doing 21x9
+[48:28] our prompt. Now, we'll be doing 21x9 instead of 16x9 because we're showing
+[48:30] instead of 16x9 because we're showing this film on the big screens. I can if
+[48:33] this film on the big screens. I can if you forgot. Um anything I'm missing
+[48:36] you forgot. Um anything I'm missing here?
+[48:38] here? Yeah. So, the images that we're
+[48:40] Yeah. So, the images that we're referencing should be of Roku, the
+[48:42] referencing should be of Roku, the character sheet, and the old apartment.
+[48:44] character sheet, and the old apartment. Roco all the apartment. [music] In this
+[48:47] Roco all the apartment. [music] In this case, the order does matter. So, Roco
+[48:50] case, the order does matter. So, Roco has to go first because he's described
+[48:51] has to go first because he's described first and then the apartment second. And
+[48:55] first and then the apartment second. And we're just going to run a few batches
+[48:56] we're just going to run a few batches and see what we get. I prefer doing
+[48:58] and see what we get. I prefer doing batches of eight and then seeing if it's
+[48:59] batches of eight and then seeing if it's doing what I wanted to do. Uh you'll
+[49:01] doing what I wanted to do. Uh you'll notice right away if a few of your
+[49:03] notice right away if a few of your videos are making the same mistake, uh
+[49:06] videos are making the same mistake, uh that's when you stop them and head over
+[49:08] that's when you stop them and head over to Claude and fix your prompts. Oh, and
+[49:11] to Claude and fix your prompts. Oh, and the reason the prompt is in Chinese
+[49:12] the reason the prompt is in Chinese isn't because I speak Chinese. I don't.
+[49:14] isn't because I speak Chinese. I don't. When Cedus 2.0 just came out, it worked
+[49:17] When Cedus 2.0 just came out, it worked better with Chinese prompts, but also it
+[49:19] better with Chinese prompts, but also it had a hard cap of 3,000 characters per
+[49:21] had a hard cap of 3,000 characters per prompt. So, this was our way of kind of
+[49:24] prompt. So, this was our way of kind of working around it. In English, [music]
+[49:26] working around it. In English, [music] per word, you might have to use 5 to 10
+[49:28] per word, you might have to use 5 to 10 characters, whereas in Chinese, it's one
+[49:31] characters, whereas in Chinese, it's one to two max so I could cram in more
+[49:33] to two max so I could cram in more information within those 3,000
+[49:35] information within those 3,000 characters. Cedence does take some time
+[49:37] characters. Cedence does take some time to generate. So, in the meantime, I want
+[49:39] to generate. So, in the meantime, I want to fix one thing that I don't like about
+[49:40] to fix one thing that I don't like about a short list. So, it was supposed to
+[49:42] a short list. So, it was supposed to have the prompts on one side and then
+[49:44] have the prompts on one side and then the description on the left side. For
+[49:46] the description on the left side. For some reason, it didn't. I think I might
+[49:48] some reason, it didn't. I think I might have broken the skill. I am going to fix
+[49:50] have broken the skill. I am going to fix it and then leave it in the description
+[49:51] it and then leave it in the description if you want to check it out. Uh, but
+[49:52] if you want to check it out. Uh, but let's just ask Claude to have um
+[49:57] let's just ask Claude to have um make the shot list
+[49:59] make the shot list two columns.
+[50:02] two columns. Columns, right? Rows this way, columns
+[50:04] Columns, right? Rows this way, columns this way. Yeah. Um, on the left side
+[50:09] this way. Yeah. Um, on the left side should be the description
+[50:13] should be the description of the scene /prompt
+[50:17] of the scene /prompt and on the right the prompt itself.
+[50:25] Also, these warnings, the failure modes,
+[50:28] Also, these warnings, the failure modes, uh those are things like here for
+[50:29] uh those are things like here for example, it's telling Cedense to not
+[50:33] example, it's telling Cedense to not drift the Polaroid even though it's
+[50:35] drift the Polaroid even though it's really small. Now, we noticed that
+[50:37] really small. Now, we noticed that prompt handles like this tend to do a
+[50:38] prompt handles like this tend to do a lot better in the prompt, but for some
+[50:40] lot better in the prompt, but for some reason, [music] it's not in the prompt.
+[50:42] reason, [music] it's not in the prompt. So, I'm going to ask it to fix that as
+[50:44] So, I'm going to ask it to fix that as well. Uh the failure
+[50:49] modes should be inside the prompts
+[50:54] modes should be inside the prompts as well. Um, also in Chinese.
+[50:59] as well. Um, also in Chinese. Boom. And we're just going to let it
+[51:01] Boom. And we're just going to let it run. [music] And in the meantime, our
+[51:03] run. [music] And in the meantime, our generations are ready. So, let's take a
+[51:04] generations are ready. So, let's take a look at what we've got. So, here's the
+[51:07] look at what we've got. So, here's the first one.
+[51:09] first one. Nope. Okay.
+[51:15] That is totally wrong.
+[51:20] Okay. So, is that why is he standing
+[51:22] Okay. So, is that why is he standing like that? Okay.
+[51:28] Nope.
+[51:38] Okay. So, I can already tell that I
+[51:40] Okay. So, I can already tell that I don't like the store opening at the
+[51:41] don't like the store opening at the beginning, so we might just cut it out
+[51:43] beginning, so we might just cut it out all together. As you might have noticed,
+[51:44] all together. As you might have noticed, I'm not watching the whole video. Uh,
+[51:46] I'm not watching the whole video. Uh, we're going to batch a lot of videos and
+[51:48] we're going to batch a lot of videos and it would have taken forever. So, just
+[51:50] it would have taken forever. So, just kind of like skim through the video. uh
+[51:53] kind of like skim through the video. uh take a look at different shots. [music]
+[51:54] take a look at different shots. [music] If the composition looks right, it's
+[51:56] If the composition looks right, it's worth watching the whole thing. Um if
+[51:58] worth watching the whole thing. Um if he's standing in the middle of the room
+[52:00] he's standing in the middle of the room looking very weird, then that shot is
+[52:02] looking very weird, then that shot is probably not worth it.
+[52:06] Like this one for example.
+[52:11] All right, he missed the key altogether.
+[52:17] Oh no, I don't like that at all.
+[52:26] It might be because we're having him
+[52:27] It might be because we're having him enter from outside into the room. Uh
+[52:30] enter from outside into the room. Uh students [music] has a harder time
+[52:31] students [music] has a harder time understanding
+[52:34] understanding I guess spatial awareness.
+[52:39] That doesn't work either.
+[52:47] All right. So all eight failed. So,
+[52:49] All right. So all eight failed. So, there's definitely something wrong in
+[52:50] there's definitely something wrong in the prompt. There's no [music] point in
+[52:51] the prompt. There's no [music] point in batching further. So, let's go back to
+[52:53] batching further. So, let's go back to Claude and fix our prompt. Okay, Claude
+[52:56] Claude and fix our prompt. Okay, Claude is still reformatting her shot list. It
+[52:58] is still reformatting her shot list. It is taking quite a bit of time and
+[53:00] is taking quite a bit of time and burning quite a few tokens, but it's
+[53:02] burning quite a few tokens, but it's going to be worth it in the long run.
+[53:04] going to be worth it in the long run. Also, false alarm on the shot list. It
+[53:06] Also, false alarm on the shot list. It did work. It's just that the screen was
+[53:08] did work. It's just that the screen was too narrow. So, if I make it wider this
+[53:10] too narrow. So, if I make it wider this way, both columns [music] fit. Uh this
+[53:13] way, both columns [music] fit. Uh this way, we can see the description on the
+[53:15] way, we can see the description on the left and then the prompt itself on the
+[53:16] left and then the prompt itself on the right. Uh because I clearly don't speak
+[53:19] right. Uh because I clearly don't speak Chinese. [music]
+[53:20] Chinese. [music] Uh so for the first prompt,
+[53:23] Uh so for the first prompt, Ro unlocks the door from outside. The
+[53:25] Ro unlocks the door from outside. The door swings inward. He steps in slowly.
+[53:30] door swings inward. He steps in slowly. Mhm. Okay. I think maybe let's try um so
+[53:35] Mhm. Okay. I think maybe let's try um so to edit the prompts, you're going to
+[53:36] to edit the prompts, you're going to start with for prompt [music] and then
+[53:38] start with for prompt [music] and then you're going to give the number. So 21A.
+[53:41] you're going to give the number. So 21A. Um let's have the camera
+[53:48] Oh my god, I can't spell today. The
+[53:51] Oh my god, I can't spell today. The camera inside the [music] room at in the
+[53:54] camera inside the [music] room at in the first shot.
+[53:58] Um,
+[53:59] Um, he opens the door,
+[54:03] he opens the door, walks in, and that might be enough for
+[54:04] walks in, and that might be enough for the first shot. So, let's try that. All
+[54:06] the first shot. So, let's try that. All right, so it updated the prompt. Uh, it
+[54:09] right, so it updated the prompt. Uh, it updated it right in the shot list here.
+[54:11] updated it right in the shot list here. This helps a lot when you're generating
+[54:12] This helps a lot when you're generating big projects. you can keep track of all
+[54:14] big projects. you can keep track of all your prompts. Uh, and in case you want
+[54:16] your prompts. Uh, and in case you want to tweak any of your videos later, you
+[54:19] to tweak any of your videos later, you don't have to go looking for them. And
+[54:21] don't have to go looking for them. And [music]
+[54:21] [music] I guarantee you, we're going to have to
+[54:23] I guarantee you, we're going to have to regenerate some of these prompts. Um,
+[54:25] regenerate some of these prompts. Um, according to the plan, the first week
+[54:27] according to the plan, the first week we're spending on generating the full 80
+[54:29] we're spending on generating the full 80 minutes. And then second week, we're
+[54:30] minutes. And then second week, we're going to refine key moments. [music] So,
+[54:32] going to refine key moments. [music] So, having the shot list for each scene
+[54:34] having the shot list for each scene really helps. So, I'm going to take this
+[54:36] really helps. So, I'm going to take this prompt,
+[54:38] prompt, paste it here, and generate
+[54:41] paste it here, and generate couple more.
+[54:42] couple more. &gt;&gt; [music]
+[54:43] &gt;&gt; [music] &gt;&gt; Let's do just one batch this time.
+[54:46] &gt;&gt; Let's do just one batch this time. All right, it's done generating finally.
+[54:49] All right, it's done generating finally. Here's the first one. Okay, we have like
+[54:52] Here's the first one. Okay, we have like 15 doors in this room. It's definitely
+[54:55] 15 doors in this room. It's definitely sloppy. So, this is a no. And he walked
+[54:59] sloppy. So, this is a no. And he walked in from
+[55:01] in from this side, but now he's here. So, this
+[55:03] this side, but now he's here. So, this doesn't work.
+[55:06] Again, a bunch of doors. So, I think
+[55:08] Again, a bunch of doors. So, I think Sidens is having a hard time
+[55:09] Sidens is having a hard time understanding that we want the camera
+[55:12] understanding that we want the camera placed here facing inwards [music]
+[55:14] placed here facing inwards [music] or rather here facing that way. So,
+[55:17] or rather here facing that way. So, we're going to have to tweak that in the
+[55:18] we're going to have to tweak that in the next prompt.
+[55:21] next prompt. Again, invented a door where it
+[55:24] Again, invented a door where it shouldn't be. So, that doesn't work.
+[55:28] shouldn't be. So, that doesn't work. The second shot also wrong.
+[55:32] The second shot also wrong. Okay, this is not bad. But again, we
+[55:35] Okay, this is not bad. But again, we have a lot of doors here and I want the
+[55:38] have a lot of doors here and I want the camera to be a little further in and
+[55:41] camera to be a little further in and also the light that comes in from the
+[55:43] also the light that comes in from the outside
+[55:45] outside a little too bright. So, we're going to
+[55:47] a little too bright. So, we're going to fix those things. So, again, for prompt
+[55:51] fix those things. So, again, for prompt uh 21A, right? Yeah, 21A.
+[55:54] uh 21A, right? Yeah, 21A. Uh for the first shot,
+[56:00] let's do
+[56:02] let's do Oh [music] god. Let's do a push hand in
+[56:06] Oh [music] god. Let's do a push hand in uh from a medium angle.
+[56:11] Go to a closeup
+[56:16] at the beginning. The door is closed.
+[56:23] Roco opens it.
+[56:26] Roco opens it. um the shot
+[56:30] um the shot and on a closeup
+[56:33] and on a closeup on him.
+[56:35] on him. And for the lighting, um [music] let's
+[56:38] And for the lighting, um [music] let's do haze from a cold light
+[56:44] do haze from a cold light um
+[56:47] um outside
+[56:50] hands from a cold light.
+[56:54] hands from a cold light. Um,
+[56:55] Um, what else didn't we like here? [music]
+[56:58] what else didn't we like here? [music] Um, what else didn't we like here? So,
+[57:01] Um, what else didn't we like here? So, the composition
+[57:03] the composition that works. [music]
+[57:07] Okay, let's try that
+[57:10] Okay, let's try that actually before it updates. Maybe in the
+[57:11] actually before it updates. Maybe in the same prompt. Um, okay, I'm going to or
+[57:15] same prompt. Um, okay, I'm going to or maybe just edit this [music]
+[57:18] maybe just edit this [music] for the second shot.
+[57:20] for the second shot. I want
+[57:23] I want a super low angle closeup on his legs
+[57:30] [music]
+[57:33] and his boots, I guess, as he steps in.
+[57:38] and his boots, I guess, as he steps in. So, we get this really dramatic, tense
+[57:40] So, we get this really dramatic, tense moment. He walks in. Uh, the camera is
+[57:43] moment. He walks in. Uh, the camera is pushing in, the door opens. [music] Uh,
+[57:46] pushing in, the door opens. [music] Uh, he walks in and stops. The camera stops
+[57:49] he walks in and stops. The camera stops very close to his face and then the
+[57:51] very close to his face and then the second shot on his boots as he keeps
+[57:52] second shot on his boots as he keeps walking.
+[57:54] walking. Well, I hope you got that and I hope
+[57:56] Well, I hope you got that and I hope Claude got that. While we wait for the
+[57:58] Claude got that. While we wait for the shot list to update, here's a little
+[58:00] shot list to update, here's a little update for you. On day two, I spent

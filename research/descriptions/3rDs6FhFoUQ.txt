@@ -1,0 +1,38 @@
+TITLE: 3-Step Workflow To Make Ultra-Realistic AI Ads
+
+UPLOAD: 20260623
+
+DESCRIPTION:
+Seedance 2.0 4K just launched — so I made a fully cinematic 4K commercial with AI on a laptop. Product, actors, locations, all generated.
+
+👉 https://higgsfield.ai/s/headphones-ad-higgsfieldai-OTjFRI
+
+In this tutorial you'll learn how to make a cinematic product commercial entirely with AI — no camera, no crew, no studio. We build every asset from scratch in Soul Cinema and GPT Image 2.0, use a custom Claude skill to turn a script into a connected shotlist of Seedance 2.0 prompts, then generate and iterate every scene — all inside Higgsfield AI. Seedance 2.0 now renders in crisp 4K, so the footage comes out genuinely broadcast-grade — no upscaling, no soft AI-slop look. Along the way you'll get the real production tricks: locking characters and props for consistency, using a layout map to pin locations, building wet and dry versions of a character, choreographing dance move by move, syncing motion to a music track, and editing keeper seconds from dozens of generations into one polished ad. Whether it's headphones, a SaaS app, or any product you've been sitting on, the workflow is identical — this is the fastest way to make a high-budget-looking 4K commercial with AI in 2026.
+
+⏱️ TIMESTAMPS
+00:00 The finished AI commercial
+01:19 The 3-step workflow
+01:40 Stage 1 — Building & testing the assets
+02:04 The product sheet (GPT Image 2.0)
+02:56 The hero character (Soul Cinema)
+04:31 The boss & side characters
+05:12 Building the locations
+07:46 Pro tip: erasing the face for consistency
+10:00 Wardrobe & the outfit edit
+11:55 The props
+12:16 Stage 2 — The shotlist & Claude skill
+14:05 Style prefix & named prompts explained
+14:54 Stage 3 — Generating the scenes
+15:08 Scene 1 — Kitchen
+20:54 Scene 2 — Stadium
+26:04 Scene 3 — Street (the hard one)
+26:45 The layout map trick
+31:16 Scene 4 — Office (the climax)
+32:43 Scene 5 — The packshot
+33:31  Full commercial + recap
+
+Links 
+💬 Discord: https://discord.gg/higgsfield 
+🐦 Twitter / X: https://x.com/higgsfield 
+📸 Instagram: https://www.instagram.com/higgsfield.ai 
+Full prompts used in this AI filmmaking workflow: https://higgsfield.ai/s/cinema-studio-higgsfieldai-whzLmx

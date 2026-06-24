@@ -1,0 +1,148 @@
+# -scKERL7PK0 window 05 | 25:01–31:50 | Adding Narrative Lore through Props | density=normal
+
+[25:02] editing and iterating on the same image, I'm going to take the one that I like
+[25:03] I'm going to take the one that I like the most. Um,
+[25:06] the most. Um, this one here,
+[25:09] this one here, let's call it
+[25:12] let's call it let's call it apartment two.
+[25:17] Now, I'm going to bring it to cloud
+[25:21] [music] and say I like the general
+[25:25] [music] and say I like the general layout,
+[25:28] layout, but I'm going to regenerate it
+[25:32] but I'm going to regenerate it from scratch.
+[25:34] from scratch. give me the full [music] prompt for it.
+[25:39] give me the full [music] prompt for it. There will be no reference image
+[25:42] There will be no reference image attached.
+[25:46] Now the edits that I want to make the
+[25:48] Now the edits that I want to make the pipes
+[25:50] pipes the pipes
+[25:52] the pipes should not be on the wall.
+[25:58] They should be
+[26:00] They should be on the ceiling
+[26:02] on the ceiling starting from the hallway.
+[26:11] The skateboard
+[26:14] The skateboard should be to the right from the couch or
+[26:18] should be to the right from the couch or to the left, sorry, from the couch.
+[26:24] And I [music] want
+[26:28] I want colder
+[26:30] I want colder greenish
+[26:32] greenish color tones.
+[26:38] And I think that's good.
+[26:40] And I think that's good. Oh man, look at this prompt. That is
+[26:43] Oh man, look at this prompt. That is super detailed.
+[26:45] super detailed. It's describing every single detail of
+[26:47] It's describing every single detail of the layout. So, let's try running that.
+[26:50] the layout. So, let's try running that. And this time, we don't need the
+[26:52] And this time, we don't need the reference.
+[26:53] reference. And I'll do a new batch. Oh yeah, these
+[26:56] And I'll do a new batch. Oh yeah, these are starting to look a lot better. Let's
+[26:58] are starting to look a lot better. Let's take a look.
+[27:08] I like this one a lot. The hallway is
+[27:10] I like this one a lot. The hallway is like nice and dark. Um, the skateboard
+[27:13] like nice and dark. Um, the skateboard is finally there. The camera moved back
+[27:16] is finally there. The camera moved back a little bit and we got a wider view,
+[27:18] a little bit and we got a wider view, which I think is a good thing. The pipes
+[27:21] which I think is a good thing. The pipes kind of make sense now.
+[27:24] kind of make sense now. Okay, this one's my favorite so far. In
+[27:26] Okay, this one's my favorite so far. In this one, the layout changed completely,
+[27:28] this one, the layout changed completely, even though the prompt was very
+[27:29] even though the prompt was very detailed, which is a little surprising
+[27:31] detailed, which is a little surprising to me. Uh, this one's not going to work
+[27:32] to me. Uh, this one's not going to work for us. [music]
+[27:34] for us. [music] This one, I like the color way better,
+[27:35] This one, I like the color way better, but again, the layout is completely
+[27:38] but again, the layout is completely different. So, this is a no as well. And
+[27:41] different. So, this is a no as well. And same here. So, I guess we're going to
+[27:42] same here. So, I guess we're going to have to go with this one. So, this one
+[27:44] have to go with this one. So, this one is easily my favorite. I'm going to like
+[27:46] is easily my favorite. I'm going to like it. And download as well. [music] Let's
+[27:49] it. And download as well. [music] Let's name it old apartment.
+[27:54] name it old apartment. Now, in our folder, I'm going to get rid
+[27:55] Now, in our folder, I'm going to get rid of the first two versions and probably
+[27:58] of the first two versions and probably the city. Now, we don't need anymore.
+[28:00] the city. Now, we don't need anymore. All right. I'm going to create a second
+[28:01] All right. I'm going to create a second view of this [music] layout. Uh because
+[28:03] view of this [music] layout. Uh because we're going to be navigating the scene a
+[28:04] we're going to be navigating the scene a lot throughout the video generations, I
+[28:06] lot throughout the video generations, I want to give the model as much context
+[28:07] want to give the model as much context as possible. To do that, I'm going to
+[28:09] as possible. To do that, I'm going to upload to Claude our old apartment and
+[28:13] upload to Claude our old apartment and say, uh, I want a view from the hallway
+[28:18] say, uh, I want a view from the hallway looking into the room.
+[28:22] looking into the room. The image will be attached
+[28:26] The image will be attached as reference,
+[28:32] but I also want
+[28:36] a detailed prompt.
+[28:39] a detailed prompt. Now, we're going to take this 15 million
+[28:42] Now, we're going to take this 15 million character prompt, bring it back to Nana
+[28:44] character prompt, bring it back to Nana Banana Pro, paste that in. And I'm also
+[28:48] Banana Pro, paste that in. And I'm also going to drag in our apartment as
+[28:49] going to drag in our apartment as reference.
+[28:55] And while we wait for that, just take a
+[28:56] And while we wait for that, just take a look at how much we've moved from
+[28:58] look at how much we've moved from [music] the initial image to our final
+[29:01] [music] the initial image to our final location. And it's taken us, let's see
+[29:04] location. And it's taken us, let's see here,
+[29:06] here, uh, 44 iterations to [music] get the
+[29:08] uh, 44 iterations to [music] get the final layout of the room. And then we're
+[29:10] final layout of the room. And then we're going to have to do, my guess is like 20
+[29:13] going to have to do, my guess is like 20 more iterations [music]
+[29:14] more iterations [music] to get the view from inside the hallway.
+[29:17] to get the view from inside the hallway. So far, here's what we have.
+[29:21] So far, here's what we have. It's not bad, but it's the wrong
+[29:22] It's not bad, but it's the wrong hallway.
+[29:25] hallway. Yeah. So,
+[29:27] Yeah. So, the hallway is coming out from that way.
+[29:29] the hallway is coming out from that way. So, on the left, we have to have the
+[29:31] So, on the left, we have to have the fridge. Uh, we should be looking out at
+[29:33] fridge. Uh, we should be looking out at this wall. The window should be on the
+[29:35] this wall. The window should be on the right side, which is just completely
+[29:37] right side, which is just completely wrong here. So, [music] let's tell it
+[29:39] wrong here. So, [music] let's tell it that the hallway in the original image.
+[29:50] is on the right side
+[29:53] is on the right side by the
+[29:55] by the fridge
+[30:00] and then [music] reverse angle view.
+[30:08] The fridge
+[30:10] The fridge should be on the left
+[30:12] should be on the left and the mirrors [music]
+[30:16] should be on the right.
+[30:20] All right. Hopefully this will do.
+[30:24] All right. Hopefully this will do. Same reference. [music] We're just
+[30:25] Same reference. [music] We're just changing the prompt and generate.
+[30:28] changing the prompt and generate. All right. There's our new reverse
+[30:30] All right. There's our new reverse angle.
+[30:34] I think it's starting to understand
+[30:36] I think it's starting to understand where the hallway is. [music] But this
+[30:37] where the hallway is. [music] But this is the wrong wall. This is better. The
+[30:41] is the wrong wall. This is better. The fridge is on the right side.
+[30:44] fridge is on the right side. But I don't like the window here as
+[30:45] But I don't like the window here as well. Ooh, this one is nice. It even
+[30:49] well. Ooh, this one is nice. It even kept the doors that we used in the very
+[30:52] kept the doors that we used in the very first prompt when we described the
+[30:53] first prompt when we described the layout of the room. It kept the fridge
+[30:56] layout of the room. It kept the fridge where we wanted. Uh there's [music] some
+[30:58] where we wanted. Uh there's [music] some bookshelves and some posters over here
+[31:00] bookshelves and some posters over here as well. And the texture is just right.
+[31:03] as well. And the texture is just right. The lighting too, like it doesn't feel
+[31:05] The lighting too, like it doesn't feel plasticky. It feels real, like a real
+[31:08] plasticky. It feels real, like a real still from a movie.
+[31:10] still from a movie. Oh, here I just gave up completely. I
+[31:14] Oh, here I just gave up completely. I mean, kept the fridge, but pretty much
+[31:17] mean, kept the fridge, but pretty much everything else is wrong. So, I'm
+[31:19] everything else is wrong. So, I'm definitely going with this option over
+[31:20] definitely going with this option over here.
+[31:23] here. Let's download it as well. And I'm going
+[31:25] Let's download it as well. And I'm going to call it
+[31:26] to call it all department
+[31:29] all department reverse. Oh, I misspelled that.
+[31:31] reverse. Oh, I misspelled that. whatever.
+[31:32] whatever. [music] Now, instead of having to upload
+[31:34] [music] Now, instead of having to upload two images every time I generate, I
+[31:36] two images every time I generate, I combine the two views together. [music]
+[31:38] combine the two views together. [music] So, in the top layup, we have the front
+[31:40] So, in the top layup, we have the front facing wide angle and in the bottom, the
+[31:43] facing wide angle and in the bottom, the view from the hallway. I ended up
+[31:45] view from the hallway. I ended up switching to a 16x9 aspect ratio. That
+[31:47] switching to a 16x9 aspect ratio. That way, I didn't have to cut [music] too
+[31:48] way, I didn't have to cut [music] too much out from both images. Do you guys

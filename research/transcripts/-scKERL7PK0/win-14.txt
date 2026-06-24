@@ -1,0 +1,218 @@
+# -scKERL7PK0 window 14 | 2:05:32–2:18:40 | Editing Hacks: Frame-by-Frame Continuity Fix (pt1) | density=high
+
+[2:05:33] waiting for Claude, I want to show you a little hack that we discovered recently.
+[2:05:35] little hack that we discovered recently. So, I'm going to download this video.
+[2:05:37] So, I'm going to download this video. Um, let's name it failed. Just failed.
+[2:05:40] Um, let's name it failed. Just failed. It's fine. Now, I'm going to bring it to
+[2:05:42] It's fine. Now, I'm going to bring it to my timeline. Drop it in right here.
+[2:05:46] my timeline. Drop it in right here. Let's move it further out.
+[2:05:50] Let's move it further out. So, in this video, the issue is that the
+[2:05:52] So, in this video, the issue is that the FPS aren't exactly 24. So, we're going
+[2:05:55] FPS aren't exactly 24. So, we're going to go through it frame by frame.
+[2:05:59] Okay. And right here, as you can see,
+[2:06:02] Okay. And right here, as you can see, both the frames are identical. So, I'm
+[2:06:05] both the frames are identical. So, I'm going to cut it
+[2:06:07] going to cut it and then delete this whole thing.
+[2:06:13] And now
+[2:06:15] And now we're good. So we keep doing that
+[2:06:18] we're good. So we keep doing that until we find [music] frames that are
+[2:06:20] until we find [music] frames that are doubled. So like this one right here.
+[2:06:25] doubled. So like this one right here. Make a cut. Get rid of that.
+[2:06:37] I know this might look like a lot of
+[2:06:39] I know this might look like a lot of effort and sometimes it is. So, only do
+[2:06:41] effort and sometimes it is. So, only do this if one of the generations was great
+[2:06:43] this if one of the generations was great and the only issue is the FPS. Uh, in
+[2:06:46] and the only issue is the FPS. Uh, in our case, it's not. The video itself
+[2:06:47] our case, it's not. The video itself isn't fantastic. Like, if we watch here,
+[2:06:52] isn't fantastic. Like, if we watch here, um, the image morphs,
+[2:06:54] um, the image morphs, but if this was a great shot, this is
+[2:06:57] but if this was a great shot, this is what I would do. Just go through it
+[2:06:58] what I would do. Just go through it frame by frame,
+[2:07:02] frame by frame, find any frames that are double like
+[2:07:03] find any frames that are double like this, and then just make a cut. get rid
+[2:07:07] this, and then just make a cut. get rid of it [music]
+[2:07:10] of it [music] and we're good. Now, the issue with that
+[2:07:14] and we're good. Now, the issue with that is that your audio track is also going
+[2:07:15] is that your audio track is also going to get cut. So, you are going to have to
+[2:07:21] lose the entire track. So, you could use
+[2:07:23] lose the entire track. So, you could use this as B-roll.
+[2:07:42] All right, here's the final edited video
+[2:07:44] All right, here's the final edited video where I've cut out a bunch of frames.
+[2:07:46] where I've cut out a bunch of frames. Let's take a look.
+[2:07:59] I don't know if you can tell, but like
+[2:08:00] I don't know if you can tell, but like we're losing a couple frames every
+[2:08:02] we're losing a couple frames every couple seconds. uh and it's giving that
+[2:08:04] couple seconds. uh and it's giving that random jolt in between the frames which
+[2:08:06] random jolt in between the frames which is very unpleasant to look at and
+[2:08:09] is very unpleasant to look at and definitely we don't want that. Uh just
+[2:08:10] definitely we don't want that. Uh just keep in mind that you will be losing
+[2:08:12] keep in mind that you will be losing some frames which means you'll be losing
+[2:08:14] some frames which means you'll be losing some seconds in your generation. Uh like
+[2:08:16] some seconds in your generation. Uh like here we're losing
+[2:08:19] here we're losing yeah about 4 seconds from the final
+[2:08:21] yeah about 4 seconds from the final footage. Especially if you need this for
+[2:08:22] footage. Especially if you need this for B-roll now your problem is solved. All
+[2:08:25] B-roll now your problem is solved. All right let's move on. All right and our
+[2:08:27] right let's move on. All right and our new prompt is also ready. So let's batch
+[2:08:29] new prompt is also ready. So let's batch it as well. That was prompt 21D.
+[2:08:35] [music] Copy that over. There we go. All
+[2:08:38] [music] Copy that over. There we go. All right. And both batches are ready. Let's
+[2:08:40] right. And both batches are ready. Let's see what we got. [music]
+[2:08:43] Ooh,
+[2:08:45] Ooh, it's not bad. What
+[2:08:50] does that move or am I tripping?
+[2:08:54] does that move or am I tripping? Yeah, that moved down a little bit.
+[2:08:56] Yeah, that moved down a little bit. [music]
+[2:08:58] [music] And wrong picture. Pretty
+[2:09:03] close,
+[2:09:04] close, but again, wrong picture. I think this
+[2:09:06] but again, wrong picture. I think this one. Yeah.
+[2:09:10] Okay. Random pupil
+[2:09:13] Okay. Random pupil and wrong picture
+[2:09:15] and wrong picture [music]
+[2:09:17] [music] again. Random pupil. Wrong picture. So,
+[2:09:20] again. Random pupil. Wrong picture. So, we do need the photo wall. [music]
+[2:09:23] we do need the photo wall. [music] Okay, this is pretty close. Some of the
+[2:09:25] Okay, this is pretty close. Some of the faces broke. And again, the wrong
+[2:09:27] faces broke. And again, the wrong Polaroid. Am I touching the right one?
+[2:09:29] Polaroid. Am I touching the right one? Yeah. Okay.
+[2:09:38] It's wrong again.
+[2:09:44] Okay. Well, that broke completely.
+[2:09:58] Okay, he reaches for the Polaroid
+[2:10:01] Okay, he reaches for the Polaroid [music] 28 and I'd rather have him use
+[2:10:04] [music] 28 and I'd rather have him use his right hand,
+[2:10:06] his right hand, but the wrist wasn't bad. So, I think
+[2:10:08] but the wrist wasn't bad. So, I think we're going to just batch this, tweak it
+[2:10:10] we're going to just batch this, tweak it slightly so he reaches
+[2:10:14] slightly so he reaches for the Polaroid
+[2:10:17] for the Polaroid with his right hand.
+[2:10:20] with his right hand. Um, he does it as soon as the camera
+[2:10:26] Um, he does it as soon as the camera reaches that Polaroid.
+[2:10:29] reaches that Polaroid. Also, with a lot of these, I noticed
+[2:10:31] Also, with a lot of these, I noticed that uh he's reaching for the wrong
+[2:10:34] that uh he's reaching for the wrong Polaroid
+[2:10:36] Polaroid uh of the four of them together. Well,
+[2:10:38] uh of the four of them together. Well, not in this one,
+[2:10:41] not in this one, but here it's four people. So, it might
+[2:10:44] but here it's four people. So, it might be that the prompt is describing four
+[2:10:45] be that the prompt is describing four people in the Polaroid that he needs to
+[2:10:47] people in the Polaroid that he needs to grab. So, I'm going to specify once
+[2:10:49] grab. So, I'm going to specify once more.
+[2:10:51] more. We're going to drop in the Polaroid and
+[2:10:53] We're going to drop in the Polaroid and say
+[2:10:56] this is the Polaroid
+[2:10:59] this is the Polaroid you should be grabbing.
+[2:11:02] you should be grabbing. It's
+[2:11:03] It's referenced as image 4.
+[2:11:07] referenced as image 4. All right, we got the new prompt. Let's
+[2:11:10] All right, we got the new prompt. Let's find it again. So, 21D.
+[2:11:13] find it again. So, 21D. Going to copy that over. And this pump
+[2:11:16] Going to copy that over. And this pump is getting longer and longer.
+[2:11:18] is getting longer and longer. All right,
+[2:11:20] All right, I'm going to do a couple batches, so
+[2:11:22] I'm going to do a couple batches, so maybe two. And let's see what we get.
+[2:11:31] All right, I have a hunch that there's
+[2:11:33] All right, I have a hunch that there's something in here. Let's have a look.
+[2:11:38] Okay, not bad.
+[2:11:42] Okay, not bad. Not bad.
+[2:11:45] Not bad. Why is it this picture? Is it on the Oh,
+[2:11:48] Why is it this picture? Is it on the Oh, that'll do it. Okay,
+[2:11:57] let's see. It's not bad.
+[2:12:04] Okay. Well,
+[2:12:09] at this point, I don't even know what to
+[2:12:10] at this point, I don't even know what to say.
+[2:12:18] Nope.
+[2:12:24] What is going on?
+[2:12:39] All
+[2:12:43] right, we're losing the FPS again
+[2:12:46] right, we're losing the FPS again and the wrong picture. God damn it.
+[2:12:54] Oh. Oh.
+[2:13:08] No. Okay, let's just watch the end part.
+[2:13:13] No. Okay, let's just watch the end part. Okay. Well, that feels bizarre.
+[2:13:28] Oh, that was the last one.
+[2:13:31] Oh, that was the last one. Okay. Didn't quite work.
+[2:13:35] Okay. Didn't quite work. and coot.
+[2:13:39] Okay, I think it's the issue with the
+[2:13:42] Okay, I think it's the issue with the key frame. So, because the the
+[2:13:45] key frame. So, because the the anniversary Polaroid isn't on this
+[2:13:48] anniversary Polaroid isn't on this fridge, it's having a hard time
+[2:13:50] fridge, it's having a hard time understanding where to place it. So,
+[2:13:52] understanding where to place it. So, maybe we need to explicitly tell it to
+[2:13:55] maybe we need to explicitly tell it to add the Polaroid here somewhere and then
+[2:13:57] add the Polaroid here somewhere and then the the hand reaches and grabs it.
+[2:14:01] the the hand reaches and grabs it. Or we could just try and have it
+[2:14:03] Or we could just try and have it reinvent. No. Yeah. Let's try this
+[2:14:06] reinvent. No. Yeah. Let's try this again.
+[2:14:09] again. Okay. Um,
+[2:14:11] Okay. Um, the Polaroid
+[2:14:13] the Polaroid and image four
+[2:14:15] and image four doesn't appear
+[2:14:18] doesn't appear on the wall
+[2:14:21] on the wall and image.
+[2:14:23] and image. Which one was it? Image five.
+[2:14:28] Which one was it? Image five. So see then it has to add itself
+[2:14:38] and then Ro picks it up.
+[2:14:43] He's also wearing
+[2:14:47] black clothes like in the character
+[2:14:49] black clothes like in the character sheet.
+[2:14:55] Okay, I think this [music] will do it.
+[2:14:59] I could create a new picture of the
+[2:15:00] I could create a new picture of the fridge with the Polaroid on it, but
+[2:15:02] fridge with the Polaroid on it, but because we'll be using the same fridge
+[2:15:04] because we'll be using the same fridge in the [music] next shots. Uh, since
+[2:15:06] in the [music] next shots. Uh, since he's grabbing the Polaroid now, they
+[2:15:08] he's grabbing the Polaroid now, they can't appear in the next ones. For
+[2:15:09] can't appear in the next ones. For continuity sake, I'm just going to have
+[2:15:11] continuity sake, I'm just going to have Cance add it on its own. So, here's a
+[2:15:14] Cance add it on its own. So, here's a new prompt.
+[2:15:18] Where is [music] it? Oh, there we go.
+[2:15:22] Where is [music] it? Oh, there we go. So, I'm going to grab it.
+[2:15:27] and try a couple more batches.
+[2:15:38] All right, let's see what we got.
+[2:15:42] Okay, starting strong.
+[2:15:45] Okay, starting strong. Okay, the note is broken a little bit
+[2:15:48] Okay, the note is broken a little bit and the wrong picture again.
+[2:15:51] and the wrong picture again. Oh,
+[2:15:59] wrong picture.
+[2:16:02] wrong picture. Wrong picture.
+[2:16:14] So close, but not quite it.
+[2:16:24] Dude. All right. So, Sance is having a
+[2:16:26] Dude. All right. So, Sance is having a hard time understanding where this polar
+[2:16:29] hard time understanding where this polar should be on the fridge. So, I guess I'm
+[2:16:31] should be on the fridge. So, I guess I'm going to have to add it on here myself
+[2:16:34] going to have to add it on here myself and then try that [music] again. So,
+[2:16:37] and then try that [music] again. So, over in Claw, I'm going to say I want to
+[2:16:41] over in Claw, I'm going to say I want to make an edit
+[2:16:43] make an edit to the fridge.
+[2:16:46] to the fridge. Um,
+[2:16:49] Um, add the
+[2:16:51] add the Polaroid
+[2:16:57] on the left hand side
+[2:17:00] on the left hand side while keeping the rest the same.
+[2:17:04] while keeping the rest the same. And I'm going to upload those pictures.
+[2:17:07] And I'm going to upload those pictures. So, fridge
+[2:17:12] port
+[2:17:18] All right, let's see. All right,
+[2:17:25] that is one long prompt.
+[2:17:27] that is one long prompt. Let's give that a go. Okay, so we need
+[2:17:33] Let's give that a go. Okay, so we need these two
+[2:17:35] these two damage two to add a single new Polaroid.
+[2:17:39] damage two to add a single new Polaroid. Yep, that makes sense.
+[2:17:45] Okay,
+[2:17:48] I think this one. No, it doesn't work.
+[2:17:50] I think this one. No, it doesn't work. It broke all the faces,
+[2:17:53] It broke all the faces, dude.
+[2:17:55] dude. Oh, no.
+[2:17:59] That's terrible.
+[2:18:01] That's terrible. Um,
+[2:18:09] okay. Maybe I'm going to keep the
+[2:18:10] okay. Maybe I'm going to keep the [music] prompt simple and just say
+[2:18:14] [music] prompt simple and just say add
+[2:18:16] add the port
+[2:18:18] the port from image one to the fridge.
+[2:18:25] Image two.
+[2:18:29] Keep everything else
+[2:18:32] Keep everything else the exact same.
+[2:18:35] the exact same. All right, I think we're getting
+[2:18:37] All right, I think we're getting somewhere.
+[2:18:39] somewhere. It broke the faces again. So, I'm going

@@ -11,3 +11,8 @@ renders/
 SOUL_ID.txt
 *.log
 .DS_Store
+
+# harvested raw material (regenerable; scraped partner pages, heavy caption dumps, binaries)
+research/resources/pages/
+research/resources/*.skill
+research/channel-sweep/captions/

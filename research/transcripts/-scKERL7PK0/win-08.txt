@@ -1,0 +1,216 @@
+# -scKERL7PK0 window 08 | 58:01–1:09:10 | Day 2: Scrapping Scenes & Credit Burn (pt1) | density=normal
+
+[58:03] update for you. On day two, I spent [music] nearly 100,000 credits on a two
+[58:06] [music] nearly 100,000 credits on a two and a half minute scene, which I almost
+[58:09] and a half minute scene, which I almost completed, and then we ended up changing
+[58:11] completed, and then we ended up changing the script uh where it's a flashback
+[58:14] the script uh where it's a flashback scene um from their childhood. Uh we
+[58:17] scene um from their childhood. Uh we decided to change the location and
+[58:20] decided to change the location and [music]
+[58:21] [music] the dialogues. So, I had to scrap the
+[58:22] the dialogues. So, I had to scrap the entire 2 minutes of Generations. Um,
+[58:26] entire 2 minutes of Generations. Um, that hurt [music] and it's probably
+[58:28] that hurt [music] and it's probably going to happen again. But that's how
+[58:30] going to happen again. But that's how you get greatness. That's how you get
+[58:32] you get greatness. That's how you get cinema. All right, it's done updating.
+[58:34] cinema. All right, it's done updating. So, [music] I'm going to take the new
+[58:36] So, [music] I'm going to take the new prompt
+[58:40] right there. Actually, let's move it
+[58:42] right there. Actually, let's move it again so that we [music] have the
+[58:45] again so that we [music] have the description as well. Uh, just to double
+[58:47] description as well. Uh, just to double check. Medium to close up on Roa at the
+[58:50] check. Medium to close up on Roa at the door and then a super low closeup on his
+[58:53] door and then a super low closeup on his boot stepping [music] in.
+[58:57] That sounds about right. Okay, I'm going
+[59:00] That sounds about right. Okay, I'm going to paste that in and see what we get.
+[59:02] to paste that in and see what we get. And our videos are ready. So, let's take
+[59:04] And our videos are ready. So, let's take a look.
+[59:07] a look. Okay, I don't like that the camera is
+[59:09] Okay, I don't like that the camera is too far out.
+[59:12] Walk in.
+[59:17] Okay.
+[59:19] Okay. Okay. This [music] like tiny face here
+[59:21] Okay. This [music] like tiny face here is not bad, but it's not worth taking
+[59:24] is not bad, but it's not worth taking only 2 seconds over this whole video.
+[59:27] only 2 seconds over this whole video. I think the main issue here is that we
+[59:29] I think the main issue here is that we have too many doors on the sides. It
+[59:31] have too many doors on the sides. It might be coming from Yeah, it's actually
+[59:33] might be coming from Yeah, it's actually from the key frame. But if we put the
+[59:36] from the key frame. But if we put the the camera further in, that might solve
+[59:38] the camera further in, that might solve our issue. So, we're going to try that
+[59:40] our issue. So, we're going to try that next.
+[59:46] All right. There's way too much haze
+[59:48] All right. There's way too much haze over there.
+[59:53] Man, this one had potential, but the
+[59:56] Man, this one had potential, but the hallway just looks weird. And the door.
+[1:00:04] Nope. Let him know immediately.
+[1:00:09] And yeah, that doesn't make sense
+[1:00:10] And yeah, that doesn't make sense either. So the two main issues are that
+[1:00:15] either. So the two main issues are that the boots the stepping forward it just
+[1:00:18] the boots the stepping forward it just doesn't land. So it needs to be longer
+[1:00:20] doesn't land. So it needs to be longer and he needs to actually start walking.
+[1:00:23] and he needs to actually start walking. And in the first phase we want to move
+[1:00:25] And in the first phase we want to move the camera a little further in. So let's
+[1:00:28] the camera a little further in. So let's try that. So back in Claude again in
+[1:00:31] try that. So back in Claude again in prompt 21A.
+[1:00:34] prompt 21A. Um the first shot
+[1:00:40] in the first shot
+[1:00:43] in the first shot uh the camera
+[1:00:46] uh the camera should start
+[1:00:48] should start from closer to the door if that makes
+[1:00:51] from closer to the door if that makes sense. Um
+[1:00:54] sense. Um and he doesn't
+[1:00:58] step in yet.
+[1:01:05] He just looks in
+[1:01:09] mysteriously.
+[1:01:13] Oh god,
+[1:01:17] that's so bad. Okay, you didn't see
+[1:01:19] that's so bad. Okay, you didn't see that. [music]
+[1:01:20] that. [music] Um, and make the second shot
+[1:01:28] slightly longer. Um,
+[1:01:32] slightly longer. Um, and that's when he
+[1:01:36] steps into the room.
+[1:01:42] Claude actually understands when you
+[1:01:44] Claude actually understands when you make some spelling errors, but I did get
+[1:01:48] make some spelling errors, but I did get slammed for it in the last video, so I'm
+[1:01:49] slammed for it in the last video, so I'm going to try and spell correctly. All
+[1:01:52] going to try and spell correctly. All right, then. And here's our prompt.
+[1:01:53] right, then. And here's our prompt. Let's copy it over,
+[1:01:56] Let's copy it over, paste it in, and [music] generate.
+[1:02:03] Now, the nice thing about these
+[1:02:04] Now, the nice thing about these generations is that I upload the
+[1:02:06] generations is that I upload the characters and the locations once,
+[1:02:08] characters and the locations once, [music] and then with a shot list, it's
+[1:02:11] [music] and then with a shot list, it's always going to tag them in the same
+[1:02:12] always going to tag them in the same sequence. So, image one is always Rocco
+[1:02:14] sequence. So, image one is always Rocco and
+[1:02:17] and image two is always the location, so I
+[1:02:20] image two is always the location, so I don't have to reupload and retag them
+[1:02:21] don't have to reupload and retag them every time. Okay, while we're waiting
+[1:02:23] every time. Okay, while we're waiting for these, let's go to YouTube, check
+[1:02:25] for these, let's go to YouTube, check out our last episode, and maybe answer
+[1:02:27] out our last episode, and maybe answer some comments.
+[1:02:30] some comments. Let's [music] see. So, only about one of
+[1:02:33] Let's [music] see. So, only about one of 64 video generations, and only one out
+[1:02:36] 64 video generations, and only one out of 100 made it in. Sounds about right.
+[1:02:40] of 100 made it in. Sounds about right. Thank you for being honest about the
+[1:02:42] Thank you for being honest about the credits and group effort it takes to get
+[1:02:44] credits and group effort it takes to get the results you all achieved. Best of
+[1:02:46] the results you all achieved. Best of luck with a [music] featurelength film.
+[1:02:48] luck with a [music] featurelength film. Looking forward to seeing it. Thank you.
+[1:02:49] Looking forward to seeing it. Thank you. That means a lot. 10 million credits.
+[1:02:53] That means a lot. 10 million credits. Yeah. Good luck for us, Common Fox.
+[1:02:54] Yeah. Good luck for us, Common Fox. Yeah. Well, if you're shooting this
+[1:02:57] Yeah. Well, if you're shooting this traditionally, uh I'm sure you've seen
+[1:02:59] traditionally, uh I'm sure you've seen in the previous [music] episode, um the
+[1:03:01] in the previous [music] episode, um the director of the mask estimated it to be
+[1:03:05] director of the mask estimated it to be minimum of 5 [music] million. Uh for us,
+[1:03:07] minimum of 5 [music] million. Uh for us, it cost 70,000. So, it is still quite
+[1:03:13] it cost 70,000. So, it is still quite expensive, but it's a lot cheaper to
+[1:03:15] expensive, but it's a lot cheaper to compared to traditional film making. So
+[1:03:17] compared to traditional film making. So again, it's just an [music] easier
+[1:03:19] again, it's just an [music] easier entrance to cinematography. It's very
+[1:03:22] entrance to cinematography. It's very good. You talked about credits before
+[1:03:24] good. You talked about credits before and included a tracking in the series.
+[1:03:27] and included a tracking in the series. Yeah. Again, this is the issue with a
+[1:03:29] Yeah. Again, this is the issue with a lot of my previous videos where again
+[1:03:31] lot of my previous videos where again with the magic of editing, I just click
+[1:03:33] with the magic of editing, I just click generate and uh you know, always get
+[1:03:36] generate and uh you know, always get great results. And that's again done to
+[1:03:38] great results. And that's again done to keep you engaged and keep the videos
+[1:03:40] keep you engaged and keep the videos interesting. But obviously that's not
+[1:03:42] interesting. But obviously that's not always true. You have to [music]
+[1:03:43] always true. You have to [music] iterate. You have to change your prompts
+[1:03:45] iterate. You have to change your prompts and you have to understand which parts
+[1:03:48] and you have to understand which parts of your prompts to edit to get the final
+[1:03:50] of your prompts to edit to get the final result. And our videos are done. So,
+[1:03:52] result. And our videos are done. So, let's take a look.
+[1:03:55] let's take a look. Ooh.
+[1:03:58] Ooh. Okay. There's something there.
+[1:04:04] Okay. I like this already. Let's check
+[1:04:07] Okay. I like this already. Let's check the next one.
+[1:04:10] the next one. Well, that [music] broke
+[1:04:12] Well, that [music] broke in the waterways, so that's a no.
+[1:04:18] in the waterways, so that's a no. This could be nice. But again, this wall
+[1:04:20] This could be nice. But again, this wall in the background kind of throws me off.
+[1:04:28] Okay. Well, he walked in from the wrong
+[1:04:30] Okay. Well, he walked in from the wrong side, so that's a no.
+[1:04:38] Okay, the camera's doing too much.
+[1:04:41] Okay, the camera's doing too much. This handshake and then it rising as
+[1:04:44] This handshake and then it rising as it's pushing in.
+[1:04:46] it's pushing in. It's an emotional moment, but it can't
+[1:04:49] It's an emotional moment, but it can't overload the viewer. So, let's just
+[1:04:51] overload the viewer. So, let's just stick to one motion to push in. Uh, I'm
+[1:04:54] stick to one motion to push in. Uh, I'm going to try downloading this and I'm
+[1:04:56] going to try downloading this and I'm going to bring it to my timeline right
+[1:04:58] going to bring it to my timeline right away. So, again, edit as you go.
+[1:05:02] away. So, again, edit as you go. Let's see how it looks.
+[1:05:13] Okay. I don't like the music overlap at
+[1:05:15] Okay. I don't like the music overlap at the beginning. So, maybe
+[1:05:19] I'm going to let the door open and then
+[1:05:21] I'm going to let the door open and then play the music too fast.
+[1:05:30] Okay. kind of like that.
+[1:05:45] Okay. Well, definitely not the closing.
+[1:05:47] Okay. Well, definitely not the closing. So, maybe let's cut this here.
+[1:05:53] And
+[1:05:56] And it's kind of throwing me off how much
+[1:05:58] it's kind of throwing me off how much he's opening the door.
+[1:06:01] he's opening the door. And also him leaning here and stepping
+[1:06:04] And also him leaning here and stepping with the right foot doesn't make sense.
+[1:06:08] with the right foot doesn't make sense. So I could cut it here
+[1:06:12] So I could cut it here and then right at the footstep
+[1:06:17] and then just get rid of that.
+[1:06:24] Not quite right.
+[1:06:32] Okay, this just doesn't land. I think
+[1:06:36] Okay, this just doesn't land. I think maybe let's try a lower angle.
+[1:06:40] maybe let's try a lower angle. &gt;&gt; Or you know what? Let's try generating a
+[1:06:42] &gt;&gt; Or you know what? Let's try generating a couple more. Just do a ton of batches.
+[1:06:44] couple more. Just do a ton of batches. I'm sure we're going to get a decent
+[1:06:46] I'm sure we're going to get a decent result. The problem looks nice. Like the
+[1:06:49] result. The problem looks nice. Like the motion, the action is what we want. It's
+[1:06:53] motion, the action is what we want. It's just slightly off. So, doing a couple
+[1:06:55] just slightly off. So, doing a couple bashes might solve the issue here. Okay,
+[1:06:57] bashes might solve the issue here. Okay, after a couple iterations with the same
+[1:06:59] after a couple iterations with the same prompt, I think I landed on the one that
+[1:07:00] prompt, I think I landed on the one that I like the most. Uh, let's give it a go.
+[1:07:05] I like the most. Uh, let's give it a go. This one right here.
+[1:07:07] This one right here. See?
+[1:07:18] Oh, that's nice.
+[1:07:21] Oh, that's nice. All
+[1:07:23] All right, one more time.
+[1:07:35] Oh, I'm feeling it. Can you guys feel
+[1:07:37] Oh, I'm feeling it. Can you guys feel it?
+[1:07:39] it? All right, just for comparison, let's
+[1:07:41] All right, just for comparison, let's try that one more time for the old one.
+[1:07:50] They are pretty similar, but you can
+[1:07:53] They are pretty similar, but you can close the door and this awkward stance
+[1:07:55] close the door and this awkward stance at the end. Yeah, I'm definitely going
+[1:07:57] at the end. Yeah, I'm definitely going with this one. Let's get rid of this
+[1:08:01] with this one. Let's get rid of this and bring that up.
+[1:08:06] &gt;&gt; All right, I might want to do an L cut
+[1:08:08] &gt;&gt; All right, I might want to do an L cut here
+[1:08:10] here at the door closing. Well, you can't
+[1:08:12] at the door closing. Well, you can't really [music] Oh, hold on. Yeah, so
+[1:08:15] really [music] Oh, hold on. Yeah, so this door closing might be a nice sound
+[1:08:18] this door closing might be a nice sound for the next shot. This is what we call
+[1:08:20] for the next shot. This is what we call an L cut. I'm going to keep it for now,
+[1:08:23] an L cut. I'm going to keep it for now, but when we generate the next shot, if
+[1:08:25] but when we generate the next shot, if it blends in with this one, uh, we're
+[1:08:27] it blends in with this one, uh, we're just going to do a cut on the video here
+[1:08:29] just going to do a cut on the video here or right here. And then keep the sound
+[1:08:32] or right here. And then keep the sound of the door closing. All right. So,
+[1:08:34] of the door closing. All right. So, prompt 21A completed. Now, we're moving
+[1:08:36] prompt 21A completed. Now, we're moving on to the prompt 21B.
+[1:08:39] on to the prompt 21B. Uh, so we here we have uh him turning on
+[1:08:42] Uh, so we here we have uh him turning on the lamp and then pushing on the photo
+[1:08:44] the lamp and then pushing on the photo wall.
+[1:08:47] wall. Let me see. Roco's hand posts the chain
+[1:08:48] Let me see. Roco's hand posts the chain on the side lamp.
+[1:08:51] on the side lamp. Is that in the script?
+[1:08:54] Is that in the script? Oh yeah, he turns on a old lamp.
+[1:08:56] Oh yeah, he turns on a old lamp. I really like the vibe here of this like
+[1:08:59] I really like the vibe here of this like cold atmosphere.
+[1:09:01] cold atmosphere. I don't think I want the light turning
+[1:09:03] I don't think I want the light turning on. I'm going to go a little off script.
+[1:09:06] on. I'm going to go a little off script. I might have to answer for that later in
+[1:09:08] I might have to answer for that later in front of the directors, but um I'm

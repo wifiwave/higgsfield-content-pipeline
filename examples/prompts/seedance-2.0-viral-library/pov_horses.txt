@@ -1,0 +1,11 @@
+FORMAT: POV (locked first-person, intentionally minimal)
+WHAT IT DOES: A medieval knight on horseback fighting with a sledgehammer. Single-frame POV, kept intentionally minimal. Proof that the shortest prompts can hit hardest.
+INPUT IMAGES: 1
+TOTAL SETTINGS: none stated (intentionally minimal single-frame POV) / Seedance 2.0
+SKELETON: see ../SKELETONS.md (Skeleton 3 — POVs)
+
+SANITIZED: this file was edited from the verbatim source. Removed the blood clause; the source ended "to make it look realistic with blood", which violates the pipeline NO-blood footer rule. Combat is kept as impact and motion. Everything else is verbatim.
+
+---
+
+A single-frame POV video of a medieval knight riding a horse with a sledgehammer in his hands, riding and fighting epically, smashing his opponents with a sledgehammer while riding a horse, to make it look realistic and grounded. NO blood, NO visible wounds.

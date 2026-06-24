@@ -1,0 +1,79 @@
+# -scKERL7PK0 window 03 | 09:44–13:01 | Environment Concept: The Apartment | density=high
+
+[09:44] let's move to the apartment. So, we're back on our new project. I'm going to
+[09:46] back on our new project. I'm going to paste in the prompt that Claude gave us.
+[09:49] paste in the prompt that Claude gave us. Uh, I'm going to do 21x9
+[09:52] Uh, I'm going to do 21x9 and generate four images. Nailing the
+[09:55] and generate four images. Nailing the location is very important because when
+[09:57] location is very important because when we generate videos later, [music]
+[09:58] we generate videos later, [music] most of the lighting and the style is
+[10:00] most of the lighting and the style is going to come from this reference. So,
+[10:01] going to come from this reference. So, if we mess it up, the video is going to
+[10:03] if we mess it up, the video is going to be very sloppy.
+[10:07] All right, we got four images. Let's
+[10:08] All right, we got four images. Let's take a look.
+[10:10] take a look. These don't look too bad. So, we got
+[10:12] These don't look too bad. So, we got everything we asked for. Some big
+[10:14] everything we asked for. Some big windows, the city in the background, uh
+[10:16] windows, the city in the background, uh the couch over here, the hallway. I
+[10:19] the couch over here, the hallway. I prefer this to be a full wall, uh like
+[10:22] prefer this to be a full wall, uh like it is over here, but it messed up the
+[10:24] it is over here, but it messed up the hallway here. So, we're going to have to
+[10:26] hallway here. So, we're going to have to do some more batches. [music] Also, um I
+[10:29] do some more batches. [music] Also, um I don't know if you can tell, but the
+[10:30] don't know if you can tell, but the textures on the image look a little
+[10:32] textures on the image look a little plasticky. Um, it's very common for
+[10:35] plasticky. Um, it's very common for Nanana Pro. So, we're going to have to
+[10:36] Nanana Pro. So, we're going to have to fix that with a prompt. Um, [music] I'm
+[10:39] fix that with a prompt. Um, [music] I'm going to work a little bit on the
+[10:40] going to work a little bit on the layout. So, I want these paintings or
+[10:42] layout. So, I want these paintings or these posters to be on the wall here.
+[10:45] these posters to be on the wall here. Move the kitchen over here. Um, [music]
+[10:49] Move the kitchen over here. Um, [music] and make the windows a little smaller.
+[10:52] and make the windows a little smaller. On the left side of the room,
+[10:56] On the left side of the room, there are two windows.
+[11:01] Uh the front side
+[11:05] Uh the front side is a wall covered in posters. Was that a
+[11:10] is a wall covered in posters. Was that a TV?
+[11:12] TV? And a TV
+[11:15] And a TV on a TV stand [music] just so it doesn't
+[11:17] on a TV stand [music] just so it doesn't slam it on the wall.
+[11:20] slam it on the wall. Um, make the couch
+[11:25] L-shaped
+[11:29] facing the TV.
+[11:34] The kitchen
+[11:37] The kitchen should be really small
+[11:41] along the wall on the right side.
+[11:46] along the wall on the right side. and add
+[11:50] and add light atmospheric
+[11:54] light atmospheric haze. This little line in the bottom
+[11:56] haze. This little line in the bottom over here makes a big difference in
+[11:58] over here makes a big difference in terms of lighting and textures. You'll
+[12:00] terms of lighting and textures. You'll see in a second. [music] The keywords I
+[12:02] see in a second. [music] The keywords I added here for lighting are very
+[12:03] added here for lighting are very important. It's going to help us fight
+[12:05] important. It's going to help us fight that plasticky look that Nana Banana Pro
+[12:07] that plasticky look that Nana Banana Pro always gives you. So, here's the new
+[12:09] always gives you. So, here's the new prompt. We're going to copy it over,
+[12:10] prompt. We're going to copy it over, bring it back to Higsfield,
+[12:13] bring it back to Higsfield, and [music] do another batch.
+[12:18] The reason I'm doing batches of only
+[12:20] The reason I'm doing batches of only four is because with such a detailed
+[12:22] four is because with such a detailed prompt, Nana Banana Pro will give you
+[12:24] prompt, Nana Banana Pro will give you fairly consistent results. So, if
+[12:26] fairly consistent results. So, if something is off, the issue is probably
+[12:28] something is off, the issue is probably in the prompt. Okay, I think we're
+[12:29] in the prompt. Okay, I think we're getting there. Uh, we lost the hallway
+[12:31] getting there. Uh, we lost the hallway in this one. This one looks pretty good.
+[12:35] in this one. This one looks pretty good. [music] I think the image is a little
+[12:36] [music] I think the image is a little too boring. So, maybe let's add some
+[12:38] too boring. So, maybe let's add some contrast by [music] changing the colors.
+[12:40] contrast by [music] changing the colors. So, maybe make this wall red and the
+[12:44] So, maybe make this wall red and the couch blue.
+[12:45] couch blue. Um, [music]
+[12:47] Um, [music] and and for the vibe of this scene
+[12:49] and and for the vibe of this scene specifically, I want colder tones. So,
+[12:50] specifically, I want colder tones. So, we're going to tweak that as well. Um,
+[12:53] we're going to tweak that as well. Um, but layoutwise, I think it's not bad.
+[12:57] but layoutwise, I think it's not bad. So, we're going to go back to Claude and
+[12:58] So, we're going to go back to Claude and do some more adjustments. Um, I want the

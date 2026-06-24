@@ -1,0 +1,219 @@
+# -scKERL7PK0 window 13 | 1:54:10–2:05:32 | Meet the Team: Specialized Roles & DOPs (pt3) | density=normal
+
+[1:54:12] and the Polaroid pole. So yeah, we're going to need to attach the reference of
+[1:54:13] going to need to attach the reference of Polaroid and [music]
+[1:54:15] Polaroid and [music] copy this prompt.
+[1:54:18] copy this prompt. Bring that in.
+[1:54:21] Bring that in. There's our Polaroid.
+[1:54:24] Sometimes when you add the image after
+[1:54:26] Sometimes when you add the image after the prompt was already uh inserted,
+[1:54:29] the prompt was already uh inserted, [music] the reference isn't going to get
+[1:54:30] [music] the reference isn't going to get tagged. So just paste the prompt again
+[1:54:34] tagged. So just paste the prompt again and it's solved. Uh and let's run it.
+[1:54:39] and it's solved. Uh and let's run it. All right, let's see what we got.
+[1:54:47] Why are they frozen?
+[1:54:51] The text broke a little bit.
+[1:54:57] Okay, so the video feels a little
+[1:55:00] Okay, so the video feels a little soulless.
+[1:55:01] soulless. Uh, and also this is going to be quite a
+[1:55:05] Uh, and also this is going to be quite a rough cut.
+[1:55:07] rough cut. like he only turns here and then
+[1:55:10] like he only turns here and then immediately he's reaching for something.
+[1:55:11] immediately he's reaching for something. So, this one's a no for us.
+[1:55:17] The lighting is terrible here. And the
+[1:55:19] The lighting is terrible here. And the composition, too. Like, we have two
+[1:55:21] composition, too. Like, we have two fridges.
+[1:55:23] fridges. Okay.
+[1:55:36] Yeah. So, based on our last shot,
+[1:55:41] Yeah. So, based on our last shot, sorry, here he turns. And now I think it
+[1:55:44] sorry, here he turns. And now I think it would make more sense for us to
+[1:55:46] would make more sense for us to introduce the fridge first. So, maybe do
+[1:55:48] introduce the fridge first. So, maybe do a close-up like this. Um, but I'd like
+[1:55:52] a close-up like this. Um, but I'd like to have more Polaroids up. Uh, none of
+[1:55:54] to have more Polaroids up. Uh, none of them repeating. So, I'm going to attach
+[1:55:56] them repeating. So, I'm going to attach the photo wall to grab the Polaroids
+[1:55:59] the photo wall to grab the Polaroids from um the Polaroid itself. [music] And
+[1:56:03] from um the Polaroid itself. [music] And maybe to keep it consistent, let's get a
+[1:56:05] maybe to keep it consistent, let's get a key frame of just the fridge itself. Um,
+[1:56:09] key frame of just the fridge itself. Um, for that back in Claude, I'm going to
+[1:56:12] for that back in Claude, I'm going to upload
+[1:56:14] upload the location once again. And then
+[1:56:17] the location once again. And then [music] say I want a closeup of the
+[1:56:21] [music] say I want a closeup of the fridge
+[1:56:23] fridge covered
+[1:56:25] covered with Polaroids.
+[1:56:31] Let's upload the photo wall
+[1:56:34] Let's upload the photo wall from this photo wall.
+[1:56:39] Both will be attached
+[1:56:42] Both will be attached as reference.
+[1:56:45] as reference. Give me
+[1:56:47] Give me the prompt for that.
+[1:56:52] Oh, and I also want to make sure that
+[1:56:54] Oh, and I also want to make sure that I'm saying it's for an image.
+[1:57:01] just so it doesn't give us another uh
+[1:57:03] just so it doesn't give us another uh seed dance prompt. All right, let's grab
+[1:57:06] seed dance prompt. All right, let's grab the prompt.
+[1:57:09] the prompt. I'm going to do image. Uh I'm going to
+[1:57:11] I'm going to do image. Uh I'm going to keep just the photo wall and the
+[1:57:15] keep just the photo wall and the Polaroid. Okay, because I removed one of
+[1:57:17] Polaroid. Okay, because I removed one of the references, the tagging system here
+[1:57:20] the references, the tagging system here broke. Uh so I'm going to just repaste
+[1:57:22] broke. Uh so I'm going to just repaste the problem once again.
+[1:57:24] the problem once again. Fridge kitchen reference. Yeah, that
+[1:57:26] Fridge kitchen reference. Yeah, that makes sense. Oh, and here we want to
+[1:57:29] makes sense. Oh, and here we want to have the photo wall.
+[1:57:33] Oh, darn it.
+[1:57:36] Oh, darn it. Okay, I'm going to tweak the prompt once
+[1:57:37] Okay, I'm going to tweak the prompt once again. I want to make sure that the
+[1:57:39] again. I want to make sure that the Polaroid uh from their anniversary is
+[1:57:41] Polaroid uh from their anniversary is also on the fridge.
+[1:57:45] So, add that in
+[1:57:52] the
+[1:57:54] the fridge as well.
+[1:57:56] fridge as well. So there will be
+[1:57:58] So there will be three references.
+[1:58:00] three references. All right. Then let's take that prompt
+[1:58:02] All right. Then let's take that prompt and change it. Well, first we're going
+[1:58:04] and change it. Well, first we're going to upload the Polaroid.
+[1:58:08] And now we're going to change the
+[1:58:09] And now we're going to change the prompt. Got all the references. And
+[1:58:12] prompt. Got all the references. And let's do a couple badges.
+[1:58:14] let's do a couple badges. Let's see.
+[1:58:19] These are not bad,
+[1:58:22] These are not bad, but I I'm not a big fan of the close-up.
+[1:58:24] but I I'm not a big fan of the close-up. I think for the video we're going to do
+[1:58:26] I think for the video we're going to do a close-up. Uh, but just for the prop,
+[1:58:28] a close-up. Uh, but just for the prop, let's do a slightly wider shot. Uh,
+[1:58:31] let's do a slightly wider shot. Uh, maybe just the top half. So, I want a
+[1:58:35] maybe just the top half. So, I want a wider shot.
+[1:58:37] wider shot. Um, primarily
+[1:58:41] Um, primarily the top half.
+[1:58:46] I mean, the images look
+[1:58:49] I mean, the images look chaotic, but okay. I think I want the
+[1:58:52] chaotic, but okay. I think I want the the node to stand out a little more. So,
+[1:58:55] the node to stand out a little more. So, I'm going to make it blue again. I know
+[1:58:57] I'm going to make it blue again. I know we created a separate prop sheet for it
+[1:58:59] we created a separate prop sheet for it earlier, but I think banana should be
+[1:59:01] earlier, but I think banana should be able to handle it even without the
+[1:59:03] able to handle it even without the reference. So,
+[1:59:07] reference. So, make the sticking out
+[1:59:14] blue.
+[1:59:16] blue. I'm going a few more batches in 16 by9
+[1:59:19] I'm going a few more batches in 16 by9 just to get to capture more of the
+[1:59:21] just to get to capture more of the fridge.
+[1:59:35] Generating images is much cheaper. So,
+[1:59:36] Generating images is much cheaper. So, I'm going to do a lot of batches here
+[1:59:38] I'm going to do a lot of batches here and pick the ones that I like the most.
+[1:59:44] If your images look sloppy or the
+[1:59:46] If your images look sloppy or the lighting is off, Cance has a tendency to
+[1:59:48] lighting is off, Cance has a tendency to grab those imperfections and add them to
+[1:59:50] grab those imperfections and add them to the video. So, we really want to make
+[1:59:52] the video. So, we really want to make sure that the images are perfect. That
+[1:59:54] sure that the images are perfect. That way, we don't have to waste too many
+[1:59:56] way, we don't have to waste too many credits on the videos. All right. So,
+[1:59:58] credits on the videos. All right. So, here's the footage that I ended up
+[1:59:59] here's the footage that I ended up looking. And this one right here, I'm
+[2:00:02] looking. And this one right here, I'm going to upload that, the photo wall,
+[2:00:05] going to upload that, the photo wall, and also the Polaroid itself. Oh god.
+[2:00:09] and also the Polaroid itself. Oh god. There we go.
+[2:00:10] There we go. So, there's going to be five references.
+[2:00:12] So, there's going to be five references. Uh, Broco, the location, the fridge, the
+[2:00:16] Uh, Broco, the location, the fridge, the photo wall, and the Polaroid. I'm
+[2:00:18] photo wall, and the Polaroid. I'm uploading these separately. That way,
+[2:00:20] uploading these separately. That way, uh, when we zoom in and [music] do an
+[2:00:22] uh, when we zoom in and [music] do an extreme close-up, everything stays
+[2:00:24] extreme close-up, everything stays consistent. I'll be uploading
+[2:00:28] consistent. I'll be uploading these images
+[2:00:30] these images for the next shot, which is for 21E.
+[2:00:36] for the next shot, which is for 21E. Um, [music] so
+[2:00:38] Um, [music] so Roco
+[2:00:41] Roco location,
+[2:00:44] location, photo wall,
+[2:00:46] photo wall, Polaroid,
+[2:00:48] Polaroid, and the fridge,
+[2:00:51] and the fridge, and that border.
+[2:00:53] and that border. Um, for that shot, I want an extreme
+[2:00:58] Um, for that shot, I want an extreme close-up
+[2:01:03] on the fridge.
+[2:01:08] Um, the camera moves
+[2:01:15] slowly
+[2:01:18] slowly revealing
+[2:01:19] revealing all the images one by one.
+[2:01:25] And Roco slowly
+[2:01:29] reaches
+[2:01:32] reaches and grabs the Polaroid.
+[2:01:36] and grabs the Polaroid. with November 14.
+[2:01:38] with November 14. Oh, wait. Hold on. No, we're editing for
+[2:01:41] Oh, wait. Hold on. No, we're editing for uh prompt 21D.
+[2:01:43] uh prompt 21D. I'm glad I caught it. Yeah, 21D. All
+[2:01:46] I'm glad I caught it. Yeah, 21D. All right, now we're going to take this
+[2:01:47] right, now we're going to take this prompt and build our next shot.
+[2:01:51] prompt and build our next shot. Oh, that's quite a long one.
+[2:01:54] Oh, that's quite a long one. Is it supposed to be that long? It might
+[2:01:57] Is it supposed to be that long? It might be all the references that we attaching.
+[2:01:59] be all the references that we attaching. All right, let's see. Okay, so I tried
+[2:02:02] All right, let's see. Okay, so I tried running a couple batches and all of them
+[2:02:04] running a couple batches and all of them failed. As you can see, I'm not immune
+[2:02:05] failed. As you can see, I'm not immune to this either. So, I'm going to go back
+[2:02:07] to this either. So, I'm going to go back to cloud and tell it uh the prompt
+[2:02:11] to cloud and tell it uh the prompt through
+[2:02:13] through an NSFW [music]
+[2:02:15] an NSFW [music] error. Um, fix the prompt.
+[2:02:21] My guess is that [music] it's in the
+[2:02:23] My guess is that [music] it's in the prompt or one of the inputs. Uh, it
+[2:02:25] prompt or one of the inputs. Uh, it could also be on the provider side, but
+[2:02:27] could also be on the provider side, but let's try changing the prompt and see if
+[2:02:28] let's try changing the prompt and see if that works. All the images passed the IP
+[2:02:31] that works. All the images passed the IP check. So, I'm assuming it's the prompt.
+[2:02:33] check. So, I'm assuming it's the prompt. Uh, let's try running a new option. All
+[2:02:36] Uh, let's try running a new option. All right, we got the new option. Let's see
+[2:02:38] right, we got the new option. Let's see if that works. Uh, was it 21D?
+[2:02:45] Yeah. So, 21D.
+[2:02:48] Yeah. So, 21D. Let's copy that over
+[2:02:51] Let's copy that over and try again. All right. So, the issue
+[2:02:53] and try again. All right. So, the issue was in the prompt. Now that I changed
+[2:02:54] was in the prompt. Now that I changed it, it's all working. So, I'm going to
+[2:02:57] it, it's all working. So, I'm going to get rid of the failed generations. Also,
+[2:03:00] get rid of the failed generations. Also, uh don't worry if any of your
+[2:03:01] uh don't worry if any of your generations fail. You don't get charged
+[2:03:03] generations fail. You don't get charged any credits for this.
+[2:03:05] any credits for this. Delete. And now, let's take a look.
+[2:03:21] what is that glove was always wearing?
+[2:03:24] what is that glove was always wearing? Can't know. It's supposed to be black.
+[2:03:27] Can't know. It's supposed to be black. Let's see.
+[2:03:29] Let's see. No,
+[2:03:31] No, can't have that.
+[2:03:43] All right. Yeah. So, sometimes Cas does
+[2:03:45] All right. Yeah. So, sometimes Cas does this. Um, as you can see, each frame
+[2:03:48] this. Um, as you can see, each frame feels cut or like delayed. Uh, this is
+[2:03:50] feels cut or like delayed. Uh, this is happening because in the prompt we asked
+[2:03:51] happening because in the prompt we asked for 24 fps. So, 24 frames per second.
+[2:03:55] for 24 fps. So, 24 frames per second. [music] But in this case, it's lower.
+[2:03:57] [music] But in this case, it's lower. So, like maybe 12 fps. Uh, we definitely
+[2:04:00] So, like maybe 12 fps. Uh, we definitely can't use this. Check the next one.
+[2:04:05] Oh, hello.
+[2:04:11] Okay, same thing is happening here. It
+[2:04:13] Okay, same thing is happening here. It might be something in the prom. So,
+[2:04:14] might be something in the prom. So, we're going to have to tweak that.
+[2:04:23] with the curse to look at. Okay.
+[2:04:28] Um
+[2:04:30] Um the video
+[2:04:33] the video must be
+[2:04:36] must be 24 fps.
+[2:04:39] 24 fps. Uh make sure
+[2:04:42] Uh make sure to keep the style prefix
+[2:04:46] to keep the style prefix and give you at the beginning.
+[2:04:49] and give you at the beginning. All right. So, that's the FPS issue. Um,
+[2:04:52] All right. So, that's the FPS issue. Um, aside from that, the video itself isn't
+[2:04:54] aside from that, the video itself isn't great either.
+[2:05:02] Yeah, I think I would like to have the
+[2:05:03] Yeah, I think I would like to have the camera positioned on the opposite side.
+[2:05:05] camera positioned on the opposite side. So, on the right side from the fridge.
+[2:05:08] So, on the right side from the fridge. Um, currently we're going the opposite
+[2:05:10] Um, currently we're going the opposite way. So, we'll need to fix that. [music]
+[2:05:14] way. So, we'll need to fix that. [music] The camera moves.
+[2:05:20] right to left
+[2:05:24] and he reaches
+[2:05:26] and he reaches for the Polaroid
+[2:05:29] for the Polaroid slower. All right. So, while we're
+[2:05:32] slower. All right. So, while we're waiting for Claude, I want to show you a

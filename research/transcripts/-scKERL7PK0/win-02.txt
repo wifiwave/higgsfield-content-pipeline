@@ -1,0 +1,108 @@
+# -scKERL7PK0 window 02 | 05:27–09:44 | Collaboration Workflow for 15 People | density=normal
+
+[05:29] be in the same city as [music] where the guys live. So, I believe we have a
+[05:32] guys live. So, I believe we have a location sheet for it right here. Uh, so
+[05:35] location sheet for it right here. Uh, so I'm going to download it
+[05:37] I'm going to download it and I'm going to name [music] it city
+[05:40] and I'm going to name [music] it city location. Now in clot, I'm going to drop
+[05:42] location. Now in clot, I'm going to drop in the city and then [music] give a
+[05:45] in the city and then [music] give a pretty detailed description of the
+[05:46] pretty detailed description of the apartment that I'm looking for. Uh, the
+[05:48] apartment that I'm looking for. Uh, the apartment
+[05:51] apartment needs to be in the city.
+[05:56] You can see
+[05:58] You can see the same buildings
+[06:01] the same buildings from the window.
+[06:03] from the window. Um, [music]
+[06:04] Um, [music] I need a wide living room
+[06:08] I need a wide living room with a couch [music] in the center.
+[06:12] with a couch [music] in the center. On the wall,
+[06:15] On the wall, there are a bunch of
+[06:18] there are a bunch of posters.
+[06:20] posters. Um,
+[06:22] Um, there are
+[06:24] there are two windows
+[06:27] two windows on the left side,
+[06:30] on the left side, on the right side.
+[06:34] There's a hallway
+[06:38] that leads
+[06:40] that leads to the entrance.
+[06:43] to the entrance. Along the hallway,
+[06:45] Along the hallway, I want two doors on the left
+[06:51] I want two doors on the left and three doors on the [music] right.
+[06:57] And there's
+[07:00] And there's a small
+[07:02] a small kitchen [music]
+[07:03] kitchen [music] on the right.
+[07:06] on the right. This is an oddly detailed description.
+[07:08] This is an oddly detailed description. This came from the directors. They had a
+[07:10] This came from the directors. They had a specific look in mind for the apartment.
+[07:11] specific look in mind for the apartment. So, we're going to go with that. But if
+[07:12] So, we're going to go with that. But if you don't have a specific image in mind,
+[07:14] you don't have a specific image in mind, I recommend using Soul Cinema. You could
+[07:16] I recommend using Soul Cinema. You could just type in something like an old
+[07:18] just type in something like an old apartment and then [music] just batch a
+[07:19] apartment and then [music] just batch a ton of images and pick the ones you
+[07:20] ton of images and pick the ones you like. But here, we're working with
+[07:21] like. But here, we're working with pretty demanding directors, so we're
+[07:23] pretty demanding directors, so we're going to have to go with this. The
+[07:24] going to have to go with this. The reason I uploaded the city here and not
+[07:26] reason I uploaded the city here and not in the image generator is because Nano
+[07:29] in the image generator is because Nano Pro has a pretty hard time with spatial
+[07:31] Pro has a pretty hard time with spatial awareness. [music] And if you upload any
+[07:32] awareness. [music] And if you upload any images of locations, it tries to fit
+[07:34] images of locations, it tries to fit them in the image. So, we probably end
+[07:37] them in the image. So, we probably end up having a room [music] outdoors. All
+[07:39] up having a room [music] outdoors. All right. So, it gave us a four view
+[07:41] right. So, it gave us a four view reference sheet. I don't want that just
+[07:43] reference sheet. I don't want that just yet. So, I'm just going to say uh I just
+[07:45] yet. So, I'm just going to say uh I just need a one view image. Now, it gave us a
+[07:49] need a one view image. Now, it gave us a very detailed prompt. [music] Uh it's
+[07:51] very detailed prompt. [music] Uh it's talking about the layout where
+[07:53] talking about the layout where everything should be placed. exactly uh
+[07:55] everything should be placed. exactly uh what the lighting should look like, what
+[07:57] what the lighting should look like, what the city outside looks like, and [music]
+[08:00] the city outside looks like, and [music] the style from the style prefix. Now,
+[08:02] the style from the style prefix. Now, I'm going to copy this prompt. Oh, and
+[08:04] I'm going to copy this prompt. Oh, and over here, before I start generating, I
+[08:06] over here, before I start generating, I want to talk a little bit about the
+[08:07] want to talk a little bit about the collab feature because I think a lot of
+[08:09] collab feature because I think a lot of you don't know about it yet. So, in
+[08:12] you don't know about it yet. So, in collab over here, I'm going to create a
+[08:13] collab over here, I'm going to create a new project. Call it scenes 21 and 23.
+[08:25] That way I stay organized and I can keep
+[08:27] That way I stay organized and I can keep all my scenes separately in different
+[08:28] all my scenes separately in different projects. Now I have access to all the
+[08:30] projects. Now I have access to all the best image models
+[08:33] best image models and video models all in one place. And
+[08:35] and video models all in one place. And that's not even the best part. Watch
+[08:37] that's not even the best part. Watch this. I'm going to share this project,
+[08:39] this. I'm going to share this project, make it public. [music] I can invite by
+[08:41] make it public. [music] I can invite by email or just copy the link. Toggle any
+[08:44] email or just copy the link. Toggle any of the permissions. So approval
+[08:45] of the permissions. So approval required. Anyone can join. viewer,
+[08:48] required. Anyone can join. viewer, collaborator, whether or not it's
+[08:49] collaborator, whether or not it's visible in community, and whether or not
+[08:52] visible in community, and whether or not viewers can send messages.
+[08:55] viewers can send messages. And here's an example of a project that
+[08:56] And here's an example of a project that we're all working on together. So, Hell
+[08:59] we're all working on together. So, Hell Grind, as you can see, some people are
+[09:02] Grind, as you can see, some people are working on the chase scene, some people
+[09:04] working on the chase scene, some people are creating assets, some people are
+[09:06] are creating assets, some people are creating the samurai. And the main
+[09:08] creating the samurai. And the main advantage of sharing the folders this
+[09:10] advantage of sharing the folders this way instead of for example downloading
+[09:12] way instead of for example downloading this image and sharing it separately is
+[09:14] this image and sharing it separately is that this way I get all the assets, all
+[09:17] that this way I get all the assets, all the inputs including the prompts and I
+[09:19] the inputs including the prompts and I even know which tools were used to
+[09:21] even know which tools were used to create certain images. So if I ever want
+[09:23] create certain images. So if I ever want to go back and tweak them, I have
+[09:25] to go back and tweak them, I have everything I need to do so I can also
+[09:27] everything I need to do so I can also leave comments on individual generations
+[09:30] leave comments on individual generations or the entire project by opening the
+[09:33] or the entire project by opening the chat over here.
+[09:36] chat over here. And I can even hop on a video call. Look
+[09:38] And I can even hop on a video call. Look at that. I mean, what else could you
+[09:40] at that. I mean, what else could you possibly need for teamwork? Anyways,
+[09:42] possibly need for teamwork? Anyways, let's move to the apartment. So, we're

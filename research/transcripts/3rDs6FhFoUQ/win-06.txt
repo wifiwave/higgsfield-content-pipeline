@@ -1,0 +1,144 @@
+# 3rDs6FhFoUQ window 06 | 20:54–26:45 | Scene 2 Stadium + Scene 3 Street start + layout map trick | density=high
+
+[20:54] clips. That's scene one. Now, the stadium. Let's start with prompt 2 A.
+[20:57] stadium. Let's start with prompt 2 A. Okay, the stadium, completely different
+[21:00] Okay, the stadium, completely different energy. And the first thing I deal with
+[21:03] energy. And the first thing I deal with isn't a prompt. It's his clothes. My
+[21:05] isn't a prompt. It's his clothes. My hero's lock sheet is [music] in his
+[21:08] hero's lock sheet is [music] in his casual look, the pink shirt. He's not
+[21:10] casual look, the pink shirt. He's not running around in a button-d down. So
+[21:13] running around in a button-d down. So before I generate a single frame,
+[21:14] before I generate a single frame, [music] I build him an athletic version.
+[21:17] [music] I build him an athletic version. I'm going to go over to Claude, attach
+[21:18] I'm going to go over to Claude, attach his character sheet, and [music] also
+[21:21] his character sheet, and [music] also drop the sneakers as a reference. I'm
+[21:24] drop the sneakers as a reference. I'm going to say, give me a prompt to edit
+[21:25] going to say, give me a prompt to edit this character sheet so that he's
+[21:27] this character sheet so that he's wearing a blue athletic outfit with
+[21:29] wearing a blue athletic outfit with these sneakers.
+[21:31] these sneakers. And a quick thing before people get this
+[21:32] And a quick thing before people get this wrong, since I need to stitch slices
+[21:35] wrong, since I need to stitch slices from [music] different takes together,
+[21:36] from [music] different takes together, the outfit would jump. Every generation
+[21:38] the outfit would jump. Every generation would give him different shorts [music]
+[21:40] would give him different shorts [music] or different shoes. To stop that, I lock
+[21:43] or different shoes. To stop that, I lock the outfit down as a reference. I take
+[21:45] the outfit down as a reference. I take CL's prompt into GPT image 2, feed it
+[21:47] CL's prompt into GPT image 2, feed it the character sheet plus the sneakers,
+[21:49] the character sheet plus the sneakers, [music]
+[21:49] [music] and generate a few solid consistent
+[21:51] and generate a few solid consistent options. Let's see what we got.
+[21:54] options. Let's see what we got. All right, I'm going to choose this blue
+[21:56] All right, I'm going to choose this blue outfit. That's my dry athletic [music]
+[21:59] outfit. That's my dry athletic [music] hero into elements as as
+[22:03] hero into elements as as S hero. Now, here's the move that saves
+[22:07] S hero. Now, here's the move that saves me 10 minutes [music] from now. I'll
+[22:08] me 10 minutes [music] from now. I'll create a second sheet. Same guy, same
+[22:11] create a second sheet. Same guy, same outfit, soaked because he's about to
+[22:13] outfit, soaked because he's about to [music] sprint. And by the finish, he
+[22:15] [music] sprint. And by the finish, he needs to be drenched. And if I take a
+[22:17] needs to be drenched. And if I take a dry reference and askens to sweat him up
+[22:20] dry reference and askens to sweat him up with words, it starts improvising and
+[22:22] with words, it starts improvising and the face drips off of him. So, I'm going
+[22:24] the face drips off of him. So, I'm going to make the wet version now on purpose.
+[22:26] to make the wet version now on purpose. I'll attach the character sheet and ask
+[22:30] I'll attach the character sheet and ask same character sheet postrun sweaty
+[22:33] same character sheet postrun sweaty chest sweat stains on the shirt. Let's
+[22:36] chest sweat stains on the shirt. Let's save it as ask hero wet. Two sheets, one
+[22:41] save it as ask hero wet. Two sheets, one dry, one wet. That's the rule. If your
+[22:44] dry, one wet. That's the rule. If your character has to [music] change mid
+[22:45] character has to [music] change mid sentence, don't fight one reference.
+[22:48] sentence, don't fight one reference. Build a second because images are cheap,
+[22:50] Build a second because images are cheap, [music]
+[22:50] [music] videos aren't. Then I tell Claude when
+[22:53] videos aren't. Then I tell Claude when to use which. So for 2 A, use the dry S
+[22:57] to use which. So for 2 A, use the dry S hero for the warm-up and run cuts.
+[23:00] hero for the warm-up and run cuts. Switch to S hero wet for the final test
+[23:03] Switch to S hero wet for the final test on [music] stop. That's the only cut
+[23:06] on [music] stop. That's the only cut where he's soaked.
+[23:09] where he's soaked. All right, now I run to A. Okay, [music]
+[23:12] All right, now I run to A. Okay, [music] first thing, the light. Remember that
+[23:14] first thing, the light. Remember that lighting fix I made to the prefix in
+[23:16] lighting fix I made to the prefix in scene one? That was perfect for [music]
+[23:18] scene one? That was perfect for [music] the kitchen, but it's not fantastic
+[23:20] the kitchen, but it's not fantastic here. A stadium at midday should be
+[23:23] here. A stadium at midday should be harsh. Blazing sun, harsh shadows on the
+[23:26] harsh. Blazing sun, harsh shadows on the track, [music] saturated color, the
+[23:28] track, [music] saturated color, the prefix is just a default. When one scene
+[23:31] prefix is just a default. When one scene needs its own look, I override just that
+[23:33] needs its own look, I override just that scene. For scene two only, override the
+[23:37] scene. For scene two only, override the prefix lighting, bright, genuinely sunny
+[23:39] prefix lighting, bright, genuinely sunny midday, strong direct sun, high and
+[23:42] midday, strong direct sun, high and frontal behind the camera, deep blue
+[23:45] frontal behind the camera, deep blue sky, [music] crisp, hard edge shadows on
+[23:48] sky, [music] crisp, hard edge shadows on the track, saturated color. Okay,
+[23:51] the track, saturated color. Okay, better. Now, two quick [music] fixes.
+[23:53] better. Now, two quick [music] fixes. One, the warm-up. I don't want him
+[23:56] One, the warm-up. I don't want him stretching. I want it dynamic from the
+[23:58] stretching. I want it dynamic from the very first frame. Two, and this one's
+[24:00] very first frame. Two, and this one's easy to miss. The opening cut into scene
+[24:03] easy to miss. The opening cut into scene one, the hand tap doesn't match. It's a
+[24:05] one, the hand tap doesn't match. It's a different hand, and the [music] motion
+[24:07] different hand, and the [music] motion is slightly off. So, I'm going to send
+[24:08] is slightly off. So, I'm going to send it back and ask Claw to fix it. Rework
+[24:12] it back and ask Claw to fix it. Rework to A. Uh, kill the warm-up. Match the
+[24:15] to A. Uh, kill the warm-up. Match the opening tap to the closing tap of
+[24:17] opening tap to the closing tap of [music] 1 C. Exactly. same hand, same
+[24:20] [music] 1 C. Exactly. same hand, same motion so it match cuts clean. To make
+[24:23] motion so it match cuts clean. To make the ad interesting to watch, I'll also
+[24:26] the ad interesting to watch, I'll also ask, [music] give me broadcast style
+[24:28] ask, [music] give me broadcast style wides from the stands, tight tracking
+[24:31] wides from the stands, tight tracking shots of his legs [music] driving, and a
+[24:33] shots of his legs [music] driving, and a worm's eye view right from the track
+[24:36] worm's eye view right from the track level where he spins [music] straight
+[24:38] level where he spins [music] straight over the lens. And save that as 2B.
+[24:42] over the lens. And save that as 2B. Okay, now it moves [music] here. I'm
+[24:45] Okay, now it moves [music] here. I'm going to keep the opening. I'm going to
+[24:46] going to keep the opening. I'm going to keep the finish. The tracking, leg
+[24:49] keep the finish. The tracking, leg shots, and the white shots. All good.
+[24:51] shots, and the white shots. All good. But the scene's still missing one thing,
+[24:54] But the scene's still missing one thing, a real product shot. [music] This whole
+[24:56] a real product shot. [music] This whole ad is the headphones. I want one cut
+[24:59] ad is the headphones. I want one cut that's nothing but them. So add a
+[25:02] that's nothing but them. So add a version 2C. Keep the same opening and
+[25:05] version 2C. Keep the same opening and closing tab. Swap the middle for a
+[25:08] closing tab. Swap the middle for a single body rig Snory Cam locked [music]
+[25:11] single body rig Snory Cam locked [music] on the right ear cup. Camera bolted to
+[25:13] on the right ear cup. Camera bolted to his body. the Huntton's rock [music]
+[25:15] his body. the Huntton's rock [music] solid dead center. Everything behind him
+[25:18] solid dead center. Everything behind him ripping past in motion blur.
+[25:20] ripping past in motion blur. And let's copy and paste it into seed
+[25:22] And let's copy and paste it into seed dance and hit generate.
+[25:25] dance and hit generate. Oh yeah, look at that. The headphones
+[25:27] Oh yeah, look at that. The headphones sit dead center locked while the whole
+[25:29] sit dead center locked while the whole track tears pass behind them. That's the
+[25:31] track tears pass behind them. That's the shot your eye goes straight [music] to.
+[25:33] shot your eye goes straight [music] to. And normally a move like that means a
+[25:36] And normally a move like that means a body rig, a camera operator, [music]
+[25:38] body rig, a camera operator, [music] a day on location, a few thousand before
+[25:41] a day on location, a few thousand before anyone ever hits record. Here I just
+[25:44] anyone ever hits record. Here I just generated it. Three prompts, six [music]
+[25:47] generated it. Three prompts, six [music] videos pulled into the cut. The dynamic
+[25:49] videos pulled into the cut. The dynamic wide and the warm's eye from one,
+[25:51] wide and the warm's eye from one, [music] the body rig shot from another,
+[25:53] [music] the body rig shot from another, the finish of a couple more. Stitch the
+[25:56] the finish of a couple more. Stitch the [music] best seconds. And that's the
+[25:57] [music] best seconds. And that's the stadium.
+[26:05] &gt;&gt; Okay, this is the hard one. The most
+[26:07] &gt;&gt; Okay, this is the hard one. The most dancing in the whole ad and a ton of
+[26:09] dancing in the whole ad and a ton of stuff that has to stay locked frame to
+[26:11] stuff that has to stay locked frame to [music] frame. the corner, the props,
+[26:13] [music] frame. the corner, the props, the sky dancer. Let's run the starting
+[26:15] the sky dancer. Let's run the starting prompt and see what we get. Okay, I
+[26:17] prompt and see what we get. Okay, I already see what's breaking. So, there
+[26:19] already see what's breaking. So, there are three problems. One, the lights off.
+[26:22] are three problems. One, the lights off. The whole ad plays out as one continuous
+[26:24] The whole ad plays out as one continuous midday, [music] so it has to read that
+[26:26] midday, [music] so it has to read that way. Sun straight overhead. Two, my hero
+[26:30] way. Sun straight overhead. Two, my hero walks a different direction every single
+[26:32] walks a different direction every single [music] generation. And three, the sky
+[26:34] [music] generation. And three, the sky dancer, watch it, huge in one take, tiny
+[26:37] dancer, watch it, huge in one take, tiny in the next, jumps to a different spot
+[26:39] in the next, jumps to a different spot every time. Now, the fix here isn't
+[26:42] every time. Now, the fix here isn't words. [music] Text just can't pin a
+[26:44] words. [music] Text just can't pin a location down. So, I give the model a

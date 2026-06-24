@@ -1,0 +1,185 @@
+# -scKERL7PK0 window 16 | 2:31:50–2:45:00 | Editing Hacks: Frame-by-Frame Continuity Fix (pt3) | density=high
+
+[2:31:51] Okay, it's a little weird where he
+[2:31:53] Okay, it's a little weird where he touches it first.
+[2:31:56] touches it first. But overall, this isn't bad either.
+[2:31:59] But overall, this isn't bad either. I'm going to save both options and then
+[2:32:01] I'm going to save both options and then send them both to our lead editor and he
+[2:32:03] send them both to our lead editor and he can make a decision uh [music] when he
+[2:32:05] can make a decision uh [music] when he makes the final cut which one makes it.
+[2:32:08] makes the final cut which one makes it. I think this one is the winner, though.
+[2:32:11] I think this one is the winner, though. All right, let's watch that. Let's
+[2:32:12] All right, let's watch that. Let's switch the whole thing one more time.
+[2:32:37] Okay.
+[2:32:41] All
+[2:32:55] right, so that's shot 21D done. Onto the
+[2:32:58] right, so that's shot 21D done. Onto the next one. All right, so now shot 21E.
+[2:33:00] next one. All right, so now shot 21E. Let's see what this prompt looks like.
+[2:33:05] Let's see what this prompt looks like. Paste that in.
+[2:33:07] Paste that in. We need Roco the Polaroid.
+[2:33:11] We need Roco the Polaroid. What about the location
+[2:33:15] and shot [music] 21E?
+[2:33:19] and shot [music] 21E? Keep the reference
+[2:33:22] Keep the reference of the location
+[2:33:25] of the location so that we keep
+[2:33:27] so that we keep the same style.
+[2:33:30] the same style. Okay, we got the new prompt, but I just
+[2:33:32] Okay, we got the new prompt, but I just realized [music] that the fridge is
+[2:33:33] realized [music] that the fridge is going to be really close in the frame.
+[2:33:35] going to be really close in the frame. So, I kind of want to upload a reference
+[2:33:37] So, I kind of want to upload a reference of it, too, to keep it consistent. Now,
+[2:33:39] of it, too, to keep it consistent. Now, we want to make sure that we're using
+[2:33:41] we want to make sure that we're using the fridge without the Polaroid on it.
+[2:33:43] the fridge without the Polaroid on it. So, the initial one since he's already
+[2:33:46] So, the initial one since he's already grabbed it. So, I'm going to say also
+[2:33:48] grabbed it. So, I'm going to say also add a reference [music]
+[2:33:51] add a reference [music] of the fridge.
+[2:33:58] All right. And here's our new prompt.
+[2:34:00] All right. And here's our new prompt. Let's grab it.
+[2:34:03] Let's grab it. 21E
+[2:34:10] and let's run it.
+[2:34:16] Okay, I like this angle, but I want him
+[2:34:18] Okay, I like this angle, but I want him to be doing something like you can't
+[2:34:20] to be doing something like you can't just have this for 15 seconds. Also,
+[2:34:22] just have this for 15 seconds. Also, he's dripping wet. Uh maybe
+[2:34:27] he's dripping wet. Uh maybe same angle. He's holding it by both
+[2:34:29] same angle. He's holding it by both hands and then he
+[2:34:32] hands and then he slides his finger uh further up. Um and
+[2:34:37] slides his finger uh further up. Um and maybe let's do multi-shot. The second
+[2:34:38] maybe let's do multi-shot. The second shot is a closeup of him. [music] So
+[2:34:41] shot is a closeup of him. [music] So back in Claude
+[2:34:43] back in Claude uh for shot
+[2:34:45] uh for shot 21E,
+[2:34:48] right? 21E.
+[2:34:53] The first angle
+[2:34:56] The first angle should be
+[2:35:00] reverse
+[2:35:02] reverse or over the shoulder shot
+[2:35:08] of him holding the picture
+[2:35:12] of him holding the picture with both hands.
+[2:35:16] slide
+[2:35:19] slide his thumb,
+[2:35:21] his thumb, his left thumb
+[2:35:25] his left thumb um over the image
+[2:35:29] um over the image um
+[2:35:31] um and the second shot
+[2:35:34] and the second shot there's a closeup
+[2:35:36] there's a closeup of him
+[2:35:39] of him with a Polaroid visible.
+[2:35:46] All right, got the new prompt. Let's
+[2:35:47] All right, got the new prompt. Let's test it out. So, 21E.
+[2:35:53] There we go.
+[2:35:56] There we go. And run it.
+[2:36:01] All right, our videos are ready, but I
+[2:36:03] All right, our videos are ready, but I just realized that I forgot to get rid
+[2:36:04] just realized that I forgot to get rid of the photo wall. And also, the fridge
+[2:36:06] of the photo wall. And also, the fridge that we're using is the wrong one. So,
+[2:36:09] that we're using is the wrong one. So, as you can see here, the Polaroid is on
+[2:36:11] as you can see here, the Polaroid is on it. So, we're going to have to
+[2:36:12] it. So, we're going to have to regenerate with the new assets. [music]
+[2:36:14] regenerate with the new assets. [music] But first, let's take a look and see
+[2:36:17] But first, let's take a look and see what it's looking like.
+[2:36:28] Okay, this not bad.
+[2:36:45] Okay, I think it's something we can work
+[2:36:47] Okay, I think it's something we can work with. As long as we fix the fridge in
+[2:36:48] with. As long as we fix the fridge in the background, we should be okay.
+[2:36:55] And I'm going to get rid of the photo
+[2:36:56] And I'm going to get rid of the photo wall just so it doesn't confuse the
+[2:36:58] wall just so it doesn't confuse the model further.
+[2:37:04] Okay. So, minus the photo wall. And here
+[2:37:09] Okay. So, minus the photo wall. And here we want to upload.
+[2:37:13] Is it this one? Yeah. So, this fridge
+[2:37:17] Is it this one? Yeah. So, this fridge and the prompt again.
+[2:37:21] and the prompt again. And I'm going to do like three batches
+[2:37:23] And I'm going to do like three batches at once. All right. Now, we're ready.
+[2:37:25] at once. All right. Now, we're ready. Let's have a look.
+[2:37:35] Okay. Well, the B rate itself broke a
+[2:37:38] Okay. Well, the B rate itself broke a little bit. That's not what it's
+[2:37:39] little bit. That's not what it's supposed to look like.
+[2:37:45] Okay. This one's closed.
+[2:37:52] And now he's super far from the fridge.
+[2:37:55] And now he's super far from the fridge. Can't have that.
+[2:38:11] Where is he looking?
+[2:38:14] Where is he looking? Okay, so the shot right here, the
+[2:38:16] Okay, so the shot right here, the previous one was from the side of the
+[2:38:18] previous one was from the side of the fridge. So, I would like to move the uh
+[2:38:20] fridge. So, I would like to move the uh the camera on [music] the other side. Uh
+[2:38:22] the camera on [music] the other side. Uh let's check out the other bachelors.
+[2:38:33] So the image doubled. So this is a no.
+[2:38:36] So the image doubled. So this is a no. That's a no
+[2:38:46] again. Wrong side.
+[2:38:57] He picked it up over there, but now he's
+[2:38:58] He picked it up over there, but now he's here, which doesn't work for us either.
+[2:39:18] I like the emotions here.
+[2:39:24] Except I think it would make sense for
+[2:39:26] Except I think it would make sense for him to do that to Lulu than himself.
+[2:39:33] The picture broke.
+[2:39:43] Okay, this one has potential.
+[2:39:50] All right, let's see.
+[2:39:53] All right, let's see. Oh, I like this angle a lot better.
+[2:39:58] Oh, I like this angle a lot better. Okay. And he's like right next to the
+[2:39:59] Okay. And he's like right next to the fridge, right where he picked it up.
+[2:40:12] Okay, I think I'm going to go with this
+[2:40:13] Okay, I think I'm going to go with this one.
+[2:40:17] Uh, that was 21
+[2:40:20] Uh, that was 21 D E. Okay,
+[2:40:24] D E. Okay, let's see it play out on the timeline.
+[2:40:54] Oh yeah, that's nice. But I think we
+[2:40:56] Oh yeah, that's nice. But I think we could cut it
+[2:40:57] could cut it before he turns and that's when the
+[2:41:00] before he turns and that's when the flashbacks will start.
+[2:41:02] flashbacks will start. So like right here.
+[2:41:08] Okay, let's swatch the whole thing.
+[2:41:56] Okay. It's a tiny bit of a rough cut
+[2:41:58] Okay. It's a tiny bit of a rough cut like right
+[2:42:01] like right right here. So, he's pulling it to the
+[2:42:03] right here. So, he's pulling it to the side and then here he's picking it up
+[2:42:06] side and then here he's picking it up upwards. So, I kind of want to add an
+[2:42:09] upwards. So, I kind of want to add an intermediate shot here. just a couple of
+[2:42:11] intermediate shot here. just a couple of seconds. Uh maybe a wider shot from this
+[2:42:16] seconds. Uh maybe a wider shot from this angle like from this side of him picking
+[2:42:19] angle like from this side of him picking up the Polaroid uh before we see it up
+[2:42:22] up the Polaroid uh before we see it up close. So let's try that.
+[2:42:26] close. So let's try that. So between
+[2:42:28] So between 21D and [music] 21E,
+[2:42:33] 21D and [music] 21E, I want to add
+[2:42:36] or you know what?
+[2:42:39] or you know what? Give me a second version of 21E
+[2:42:44] Give me a second version of 21E except at the beginning
+[2:42:49] he picks up
+[2:42:52] he picks up or um we get it.
+[2:42:55] or um we get it. medium shot
+[2:42:59] of him picking up
+[2:43:03] of him picking up the Polaroid
+[2:43:06] the Polaroid and turning to the side.
+[2:43:10] Um, [music] the camera is to the left
+[2:43:13] Um, [music] the camera is to the left from the fridge.
+[2:43:19] All right. So, we got 21E second
+[2:43:21] All right. So, we got 21E second version,
+[2:43:23] version, which is right [music] here.
+[2:43:26] which is right [music] here. So, I'm going to copy that over,
+[2:43:30] So, I'm going to copy that over, paste that in,
+[2:43:32] paste that in, and generate once more.
+[2:43:35] and generate once more. I'll do a couple batches again.
+[2:43:40] So, with this video, I'm looking for a
+[2:43:42] So, with this video, I'm looking for a three shot. In the first one, he picks
+[2:43:43] three shot. In the first one, he picks it up from the side. We get a medium
+[2:43:45] it up from the side. We get a medium shot. Uh, the second one is going to be
+[2:43:49] shot. Uh, the second one is going to be the closeup of the Polaroid. And then
+[2:43:50] the closeup of the Polaroid. And then the third one is the close-up of him. I
+[2:43:53] the third one is the close-up of him. I don't like the angle at the beginning.
+[2:43:55] don't like the angle at the beginning. I'd rather have him on the other side.
+[2:43:56] I'd rather have him on the other side. He needs to be further in uh to the left
+[2:44:00] He needs to be further in uh to the left from the fridge.
+[2:44:02] from the fridge. No. Nope.
+[2:44:06] Not quite.
+[2:44:09] Not quite. No. No.
+[2:44:14] Okay, this one's better
+[2:44:25] and the picture broke.
+[2:44:29] Okay, this one looks promising. Wait,
+[2:44:31] Okay, this one looks promising. Wait, the beginning again.
+[2:44:35] Okay, I like that.
+[2:44:48] That's pretty nice, actually. Let's
+[2:44:49] That's pretty nice, actually. Let's Let's take that. [music]
+[2:44:54] Uh, what do we call this? 21
+[2:44:57] Uh, what do we call this? 21 E2.

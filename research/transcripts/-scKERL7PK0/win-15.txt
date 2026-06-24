@@ -1,0 +1,155 @@
+# -scKERL7PK0 window 15 | 2:18:40–2:31:50 | Editing Hacks: Frame-by-Frame Continuity Fix (pt2) | density=high
+
+[2:18:41] It broke the faces again. So, I'm going to have to add the photo wall separately
+[2:18:43] to have to add the photo wall separately so that I can keep um the existing
+[2:18:46] so that I can keep um the existing polaroids on it intact. Actually, let me
+[2:18:49] polaroids on it intact. Actually, let me try GPT image here.
+[2:18:53] try GPT image here. It's actually pretty good at making
+[2:18:55] It's actually pretty good at making edits [music] to an existing image. So,
+[2:18:59] edits [music] to an existing image. So, it might work here.
+[2:19:01] it might work here. All right.
+[2:19:04] All right. It just didn't add it here.
+[2:19:09] Ooh. Ooh.
+[2:19:12] Ooh. Ooh. Okay. The faces broke a little bit, but
+[2:19:14] Okay. The faces broke a little bit, but Cedas might be able to handle this if we
+[2:19:17] Cedas might be able to handle this if we add the Polaroid as well. So, you know
+[2:19:20] add the Polaroid as well. So, you know what? I'm going to try this.
+[2:19:24] All right. Let's try
+[2:19:27] All right. Let's try this one again.
+[2:19:30] this one again. Except now we add the new fridge.
+[2:19:34] Except now we add the new fridge. So, this one here.
+[2:19:38] And
+[2:19:40] And let's give that a go. Okay, these look
+[2:19:42] let's give that a go. Okay, these look promising. Let's see what we got.
+[2:19:48] No
+[2:19:52] morphing.
+[2:19:54] morphing. That fridge is very long.
+[2:20:01] Okay. I don't like that [music] the
+[2:20:03] Okay. I don't like that [music] the magnet is coming off too. So, we'll fix
+[2:20:06] magnet is coming off too. So, we'll fix [snorts] that in the prompt.
+[2:20:24] Not quite.
+[2:20:28] See?
+[2:20:32] Okay.
+[2:20:56] Okay. Okay, I want him to use his right
+[2:20:57] Okay. Okay, I want him to use his right hand. So, we're going to fix that in the
+[2:20:59] hand. So, we're going to fix that in the prompt.
+[2:21:01] prompt. See?
+[2:21:04] See? Oh, hello. Okay,
+[2:21:10] we're losing some frames again.
+[2:21:13] we're losing some frames again. Nope.
+[2:21:15] Nope. What is that?
+[2:21:18] What is that? Okay. Hello.
+[2:21:21] Okay, that looks promising.
+[2:21:26] Dude,
+[2:21:39] god damn it. [music]
+[2:22:03] Who grabs a photo like that?
+[2:22:06] Who grabs a photo like that? Uh
+[2:22:18] well, that's bizarre.
+[2:22:35] Oh, okay. Oh, their faces broke a little
+[2:22:38] Oh, okay. Oh, their faces broke a little bit here.
+[2:22:46] God damn it.
+[2:22:49] God damn it. Okay, this was very close.
+[2:22:53] And this one is not.
+[2:22:57] Who is that?
+[2:23:01] Okay. So, the two main issues he has to
+[2:23:04] Okay. So, the two main issues he has to grab with his right hand. Uh, and the
+[2:23:07] grab with his right hand. Uh, and the magnet needs to stay on the fridge when
+[2:23:09] magnet needs to stay on the fridge when he pulls it. So,
+[2:23:13] maybe let's scrap the whole prompt and
+[2:23:14] maybe let's scrap the whole prompt and start over cuz I think it's getting
+[2:23:16] start over cuz I think it's getting really long and it's just overwhelming
+[2:23:18] really long and it's just overwhelming the model.
+[2:23:21] the model. So, scrap prompt 21D.
+[2:23:26] So, scrap prompt 21D. Let's start from scratch.
+[2:23:30] Let's say we're going to keep the same
+[2:23:31] Let's say we're going to keep the same handles.
+[2:23:36] Um, the camera moves
+[2:23:40] Um, the camera moves moves right to left
+[2:23:44] moves right to left along the fridge
+[2:23:46] along the fridge focusing on the image on the Polaroids
+[2:23:52] along the way.
+[2:23:55] along the way. It ends
+[2:23:57] It ends on the
+[2:24:00] on the Polaroid
+[2:24:03] from image 4.
+[2:24:07] As soon as we reach it,
+[2:24:12] Ro's hand, right hand,
+[2:24:16] Ro's hand, right hand, grabs it
+[2:24:19] grabs it slowly.
+[2:24:21] slowly. Actually, let's get rid of the slowly.
+[2:24:24] Actually, let's get rid of the slowly. Um,
+[2:24:27] what else was wrong? [music]
+[2:24:29] what else was wrong? [music] Oh, the magnet has to stay.
+[2:24:32] Oh, the magnet has to stay. The magnet holding that Polaroid
+[2:24:37] The magnet holding that Polaroid has to stay on the fridge.
+[2:24:41] has to stay on the fridge. Let's say Roco pulls the Polaroid down.
+[2:24:49] All right, we got our new prompt. Let's
+[2:24:51] All right, we got our new prompt. Let's have a look. Uh 21D.
+[2:24:55] have a look. Uh 21D. Okay, it is still very very long.
+[2:24:59] Okay, it is still very very long. Okay, I'm going to give that a go.
+[2:25:06] I'm praying to the prompt gods at this
+[2:25:09] I'm praying to the prompt gods at this point.
+[2:25:14] All right, let's have a look.
+[2:25:18] There's too many pictures here.
+[2:25:21] There's too many pictures here. Got two notes.
+[2:25:34] Also, why is it thumb tags and no
+[2:25:36] Also, why is it thumb tags and no magnets?
+[2:25:47] The fridge doubled.
+[2:26:20] Guess
+[2:26:33] we're doubled.
+[2:26:37] We're losing some frames again. Like
+[2:26:40] We're losing some frames again. Like around 18 fps maybe.
+[2:26:44] around 18 fps maybe. Wrong image, buddy.
+[2:26:48] Okay, I think we're getting pretty close
+[2:26:50] Okay, I think we're getting pretty close with the previous badge.
+[2:26:54] I kind of want to just
+[2:26:57] I kind of want to just batch a ton and I feel like we're going
+[2:26:59] batch a ton and I feel like we're going to get there. All right, so this prompt
+[2:27:01] to get there. All right, so this prompt didn't work. I think with this one,
+[2:27:03] didn't work. I think with this one, we're getting pretty close. Um, the
+[2:27:06] we're getting pretty close. Um, the picture's all in the right place. It's
+[2:27:08] picture's all in the right place. It's just the the moment of him grabbing it.
+[2:27:11] just the the moment of him grabbing it. Uh, maybe I'm just going to badge a 10
+[2:27:13] Uh, maybe I'm just going to badge a 10 and hopefully we'll get something.
+[2:27:16] and hopefully we'll get something. Let's see.
+[2:27:19] Let's see. I'm going to do four badges.
+[2:27:34] All right, let's have a look.
+[2:27:39] Who are those people?
+[2:27:42] Who are those people? Nope.
+[2:27:58] I'm losing some frames here.
+[2:28:02] And yeah, no.
+[2:28:12] Okay, this was close, but I need the
+[2:28:13] Okay, this was close, but I need the right hand to pick up the Polaroid.
+[2:28:26] The morphed.
+[2:28:30] Yeah, can't have that.
+[2:28:36] Wrong picture.
+[2:28:44] Not quite.
+[2:28:51] That was weird.
+[2:28:55] Okay, we lost the magnet.
+[2:29:06] This one.
+[2:29:08] This one. [laughter]
+[2:29:12] That [snorts] was terrible.
+[2:29:19] Nope.
+[2:29:21] Nope. Wait. This one.
+[2:29:28] That's weird.
+[2:29:37] Wait, this one's close.
+[2:29:40] Wait, this one's close. Okay, we got some morphing at the
+[2:29:41] Okay, we got some morphing at the beginning, but I think we can cut it
+[2:29:43] beginning, but I think we can cut it here. Yeah, we can start here.
+[2:29:53] Okay, I think that will do.
+[2:29:57] Okay, I think that will do. Let's take this one.
+[2:29:59] Let's take this one. 21D.
+[2:30:02] Let's just wash the other two as well.
+[2:30:10] Okay, that was a little weird how he
+[2:30:12] Okay, that was a little weird how he touched it first and then pulled it, but
+[2:30:15] touched it first and then pulled it, but overall it's not bad, I think.
+[2:30:28] Okay, I'm going to download both and
+[2:30:29] Okay, I'm going to download both and then see how they play out on the
+[2:30:31] then see how they play out on the timeline.
+[2:30:33] timeline. So, 21D 2. [music]
+[2:30:44] Who is that?
+[2:30:48] And they're moving. All right, let's
+[2:30:50] And they're moving. All right, let's take those two videos.
+[2:31:02] So, here we can cut it.
+[2:31:31] Honestly, that's not bad. Okay, let's
+[2:31:33] Honestly, that's not bad. Okay, let's check out the second one.

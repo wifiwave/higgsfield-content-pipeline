@@ -12,7 +12,9 @@ UNINSTALL=false
 [ "$1" = "--uninstall" ] && UNINSTALL=true
 
 count=0
-# Every directory containing a SKILL.md is a skill. Skip zh-CN translation subfolders.
+# Every directory containing a SKILL.md is a skill, so this auto-discovers all 21:
+# the 4 higgsfield-* skills, the 15 in skills/seedance/, and the 2 director skills
+# (seedance-director-shotlist, seedance-director). Skip zh-CN translation subfolders.
 while IFS= read -r skill_md; do
   skill_dir="$(dirname "$skill_md")"
   case "$skill_dir" in */zh-CN*) continue ;; esac

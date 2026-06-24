@@ -1,0 +1,196 @@
+# -scKERL7PK0 window 11 | 1:31:10–1:42:40 | Meet the Team: Specialized Roles & DOPs (pt1) | density=normal
+
+[1:31:11] generate, I wanted to quickly introduce the team. Now, I know I said only 15
+[1:31:13] the team. Now, I know I said only 15 people, but that's 15 people generating.
+[1:31:15] people, but that's 15 people generating. That's professional doss, directors,
+[1:31:17] That's professional doss, directors, [music] but we also have screenwriters,
+[1:31:20] [music] but we also have screenwriters, sound designers, editors, and they've
+[1:31:22] sound designers, editors, and they've been putting in a lot of effort, barely
+[1:31:24] been putting in a lot of effort, barely getting any [music] sleep. So, big shout
+[1:31:26] getting any [music] sleep. So, big shout out to them. I left their Instagram
+[1:31:28] out to them. I left their Instagram handles. Definitely go check them out.
+[1:31:30] handles. Definitely go check them out. All right, our videos are ready. I can
+[1:31:31] All right, our videos are ready. I can already tell that the prompt was off
+[1:31:33] already tell that the prompt was off because the angle is wrong, but let's
+[1:31:35] because the angle is wrong, but let's see if it got the rest right.
+[1:31:38] see if it got the rest right. like you walked in out of nowhere.
+[1:31:43] But the walk itself and the camera move,
+[1:31:46] But the walk itself and the camera move, I like that much better.
+[1:31:49] I like that much better. I think I would also like to have him
+[1:31:51] I think I would also like to have him like stop here somewhere and then turn
+[1:31:54] like stop here somewhere and then turn around instead of looking out the
+[1:31:56] around instead of looking out the window. He's reminiscing about their
+[1:31:58] window. He's reminiscing about their past inside the [music] room, not
+[1:32:00] past inside the [music] room, not outside.
+[1:32:03] outside. Let's see the other ones.
+[1:32:07] All right, walking faster here. Not
+[1:32:09] All right, walking faster here. Not ideal.
+[1:32:21] Okay, we nailed the camera move. I think
+[1:32:23] Okay, we nailed the camera move. I think if we have him turn around earlier and
+[1:32:26] if we have him turn around earlier and also place the camera correctly at the
+[1:32:28] also place the camera correctly at the beginning, this is going to be a golden
+[1:32:29] beginning, this is going to be a golden shot.
+[1:32:32] No. Okay.
+[1:32:36] All right. So, back in Claude. Um, I
+[1:32:40] All right. So, back in Claude. Um, I want the camera
+[1:32:42] want the camera placed further in,
+[1:32:46] placed further in, right before the fridge.
+[1:32:50] And Roco needs to stop before reaching
+[1:32:55] And Roco needs to stop before reaching the window.
+[1:32:58] the window. How do I describe this relative to the
+[1:32:59] How do I describe this relative to the couch? Like halfway through reaching the
+[1:33:01] couch? Like halfway through reaching the couch.
+[1:33:03] couch. Yeah, I'm just going to skip that. um
+[1:33:05] Yeah, I'm just going to skip that. um needs to stop before reaching the window
+[1:33:08] needs to stop before reaching the window and [music] walk around
+[1:33:11] and [music] walk around very slowly.
+[1:33:13] very slowly. Let's try that.
+[1:33:15] Let's try that. All right. So, we changed the camera
+[1:33:16] All right. So, we changed the camera position from near the hallway opening 2
+[1:33:19] position from near the hallway opening 2 m back to right beside the fridge deep
+[1:33:22] m back to right beside the fridge deep inside the apartment. That's exactly
+[1:33:23] inside the apartment. That's exactly what I was looking for. Uh Ro was
+[1:33:26] what I was looking for. Uh Ro was blocking.
+[1:33:28] blocking. He stopped in the middle of the living
+[1:33:29] He stopped in the middle of the living room near the coffee table between the
+[1:33:31] room near the coffee table between the sofa and the window.
+[1:33:35] Okay, this might actually do it. Let's
+[1:33:38] Okay, this might actually do it. Let's see.
+[1:33:39] see. There's our new prompt.
+[1:33:42] There's our new prompt. Oh, I lost it. Copy that over
+[1:33:47] Oh, I lost it. Copy that over and do a new batch.
+[1:33:49] and do a new batch. All right, we got four new videos. The
+[1:33:51] All right, we got four new videos. The same issue still persists. We still have
+[1:33:53] same issue still persists. We still have the wrong uh angle, but let's see if the
+[1:33:56] the wrong uh angle, but let's see if the rest makes sense.
+[1:34:13] Nope.
+[1:34:16] Nope. Okay, he's walking way too fast.
+[1:34:21] Okay, but I kind of like where he
+[1:34:23] Okay, but I kind of like where he stopped.
+[1:34:26] stopped. I think I would rather have him turn
+[1:34:28] I think I would rather have him turn around the other way.
+[1:34:31] around the other way. just to have like continuity of him
+[1:34:33] just to have like continuity of him walking.
+[1:34:37] Let's see here.
+[1:34:44] Nope.
+[1:34:51] Okay, there's something here.
+[1:34:59] All right, the camera's doing too much.
+[1:35:01] All right, the camera's doing too much. And at the end, I don't know if you
+[1:35:03] And at the end, I don't know if you noticed, but the fridge became white.
+[1:35:07] noticed, but the fridge became white. Actually, it's a new fridge cuz
+[1:35:09] Actually, it's a new fridge cuz initially the fridge should have been
+[1:35:10] initially the fridge should have been here.
+[1:35:13] here. Okay, but we still need to fight um the
+[1:35:15] Okay, but we still need to fight um the angle issue. So, I'm going to try to be
+[1:35:17] angle issue. So, I'm going to try to be more specific about exactly where I want
+[1:35:19] more specific about exactly where I want the camera placed.
+[1:35:22] the camera placed. Be super specific
+[1:35:25] Be super specific about where the camera starts from.
+[1:35:30] about where the camera starts from. It's right next to the fridge.
+[1:35:36] It's right next to the fridge. We can barely see
+[1:35:38] We can barely see the fridge
+[1:35:40] the fridge on the right side of the frame.
+[1:35:45] on the right side of the frame. And it's deep inside the room.
+[1:35:50] And it's deep inside the room. Yeah, let's try that. All right, we got
+[1:35:52] Yeah, let's try that. All right, we got the new prompt. Please work.
+[1:35:55] the new prompt. Please work. Let's see. [music] 21C.
+[1:35:58] Let's see. [music] 21C. Going to copy that over. Man, this
+[1:36:00] Going to copy that over. Man, this prompt is getting longer and longer.
+[1:36:05] All right,
+[1:36:08] All right, if you're new here, this is like 90% of
+[1:36:10] if you're new here, this is like 90% of AI film making. You just have one little
+[1:36:12] AI film making. You just have one little issue and spend 15 batches trying to fix
+[1:36:14] issue and spend 15 batches trying to fix it. All right, we're doing a lot better
+[1:36:17] it. All right, we're doing a lot better already with the angles. Let's see.
+[1:36:25] Oh man, I think instead of moving the
+[1:36:27] Oh man, I think instead of moving the camera closer to the fridge, it moved
+[1:36:29] camera closer to the fridge, it moved the fridge closer to the camera.
+[1:36:36] The acting is not bad, though.
+[1:36:41] Yeah. So, the fridge is right here where
+[1:36:42] Yeah. So, the fridge is right here where it should have been down there.
+[1:36:48] That's inconsistency that we just can't
+[1:36:50] That's inconsistency that we just can't have.
+[1:36:55] Okay. [music]
+[1:37:20] Okay, one issue I have with his acting
+[1:37:22] Okay, one issue I have with his acting is that he looks more confused than
+[1:37:25] is that he looks more confused than [music] heartbroken.
+[1:37:28] [music] heartbroken. It might just be me, though. Let's see.
+[1:37:35] Yeah, it's like he's here for the first
+[1:37:36] Yeah, it's like he's here for the first time.
+[1:37:48] This one's better. The ending feels a
+[1:37:51] This one's better. The ending feels a little off, though.
+[1:37:57] Oh, wait. That was the wrong dash. Okay,
+[1:37:59] Oh, wait. That was the wrong dash. Okay, let's try that again. Um, [music]
+[1:38:04] the camera is still on the same place.
+[1:38:10] You just moved [music]
+[1:38:13] the fridge.
+[1:38:17] I need the camera
+[1:38:20] I need the camera to be deeper in the room.
+[1:38:24] to be deeper in the room. Uh, right next right by the hallway.
+[1:38:29] Uh, right next right by the hallway. Let's say this is critical
+[1:38:33] and
+[1:38:35] and broker looks more confused
+[1:38:38] broker looks more confused than heartbroken.
+[1:38:44] Can
+[1:38:47] Can this is his old room
+[1:38:50] this is his old room so everything feels familiar
+[1:38:57] and he is
+[1:38:59] and he is nostalgic [music]
+[1:39:01] nostalgic [music] about the past as he looks around.
+[1:39:07] So, as you might have noticed with
+[1:39:09] So, as you might have noticed with characters, I'm not describing the exact
+[1:39:11] characters, I'm not describing the exact actions, but rather the emotions that
+[1:39:13] actions, but rather the emotions that they should be feeling uh when they
+[1:39:15] they should be feeling uh when they perform those actions. All right, and
+[1:39:17] perform those actions. All right, and let's try that one more time
+[1:39:20] let's try that one more time again. 21C.
+[1:39:26] Paste it in and generate.
+[1:39:29] Paste it in and generate. I'm praying this works.
+[1:39:32] I'm praying this works. Oh god, I completely broke the prompt.
+[1:39:38] So that's not right.
+[1:39:41] So that's not right. Nope.
+[1:39:49] What?
+[1:39:51] What? Nope.
+[1:39:58] Nope. Okay. How do we define this? I think
+[1:40:00] Okay. How do we define this? I think because it's adding on to an existing
+[1:40:03] because it's adding on to an existing prompt, there are some things that are
+[1:40:04] prompt, there are some things that are clashing with each other. Um, so maybe
+[1:40:07] clashing with each other. Um, so maybe I'm going to tell it to
+[1:40:09] I'm going to tell it to for prompt 21C
+[1:40:12] for prompt 21C scrap the whole prompt
+[1:40:18] and start from scratch.
+[1:40:22] and start from scratch. I need a continuous shot.
+[1:40:27] shot where Roco
+[1:40:31] walks into the room.
+[1:40:35] He's
+[1:40:37] He's heartbroken.
+[1:40:39] heartbroken. The place is familiar.
+[1:40:44] He walks very slowly
+[1:40:48] to the middle of the room.
+[1:40:54] stops and looks around.
+[1:41:00] The camera
+[1:41:03] The camera starts from next to the window on the
+[1:41:05] starts from next to the window on the right
+[1:41:09] on the right.
+[1:41:12] on the right. um pans left following Roco
+[1:41:18] um pans left following Roco and then
+[1:41:21] and then pushes in towards him.
+[1:41:25] I think that might do it. Am I missing
+[1:41:28] I think that might do it. Am I missing anything?
+[1:41:31] Okay, let's try that.
+[1:41:33] Okay, let's try that. All right, I think we got the whole
+[1:41:35] All right, I think we got the whole thing rebuilt. So,
+[1:41:37] thing rebuilt. So, let's take that new prompt
+[1:41:40] let's take that new prompt and see how that holds up.
+[1:41:54] All right, our batches are ready. Let's
+[1:41:55] All right, our batches are ready. Let's take a look.
+[1:42:00] Okay, so that's wrong immediately.
+[1:42:08] Nope.
+[1:42:16] That doesn't work.
+[1:42:21] Where is he coming from?
+[1:42:27] Man, this is so frustrating. This is
+[1:42:29] Man, this is so frustrating. This is like the easiest shot ever. Ever. just
+[1:42:32] like the easiest shot ever. Ever. just one continuous pan and then push. But
+[1:42:34] one continuous pan and then push. But sometimes it's shots like this that will
+[1:42:36] sometimes it's shots like this that will eat up the most of your time and it's
+[1:42:38] eat up the most of your time and it's just so annoying.

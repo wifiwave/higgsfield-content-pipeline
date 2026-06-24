@@ -1,0 +1,75 @@
+# PsQovs2FwqQ window 03 | 07:54–11:34 | Fights + Animation + Recap | density=high
+
+[07:54] stopped me mid-scroll. Format four, fights.
+[07:57] Format four, fights. Fights are where Cidence does something
+[07:58] Fights are where Cidence does something that catches most people off guard.
+[08:01] that catches most people off guard. It doesn't just generate the hits, it
+[08:02] It doesn't just generate the hits, it generates the style, the tension, the
+[08:04] generates the style, the tension, the choreography. The camera work reads like
+[08:07] choreography. The camera work reads like someone actually shot this.
+[08:09] someone actually shot this. The first one is a fight between these
+[08:11] The first one is a fight between these two characters I generated in Soul
+[08:12] two characters I generated in Soul Cinema on a train. I'm looking for a
+[08:15] Cinema on a train. I'm looking for a very intense six-shot action sequence.
+[08:18] very intense six-shot action sequence. The prompt for this one is ridiculously
+[08:20] The prompt for this one is ridiculously long so that you can see the level of
+[08:22] long so that you can see the level of prompt following that Cidence has.
+[08:39] Oh, yeah.
+[08:41] Oh, yeah. All of that happened in 15 seconds in a
+[08:43] All of that happened in 15 seconds in a single generation. This is absolutely
+[08:45] single generation. This is absolutely next level.
+[08:46] next level. The choreography, the camera work, the
+[08:49] The choreography, the camera work, the physics, I mean,
+[08:51] physics, I mean, nothing broke.
+[08:52] nothing broke. Okay, for the next one,
+[08:54] Okay, for the next one, no location, just actors.
+[08:56] no location, just actors. I want her to kick his ass.
+[09:14] There we go. The contrast here, lollipop
+[09:16] There we go. The contrast here, lollipop girl versus this enormous fighter,
+[09:19] girl versus this enormous fighter, that's the whole joke. And
+[09:21] that's the whole joke. And Cidence committed to it completely.
+[09:23] Cidence committed to it completely. The camera treats her as the dominant
+[09:25] The camera treats her as the dominant force from the very first frame.
+[09:27] force from the very first frame. This is the kind of stuff you doomscroll
+[09:29] This is the kind of stuff you doomscroll at 4:00 in the morning, or at least I
+[09:32] at 4:00 in the morning, or at least I do. Anyways, one more format, and I
+[09:34] do. Anyways, one more format, and I saved the most insane one for last. Fair
+[09:37] saved the most insane one for last. Fair warning, the input on the last one is
+[09:39] warning, the input on the last one is going to absolutely blow your mind.
+[09:41] going to absolutely blow your mind. Format five, animations. For the first
+[09:44] Format five, animations. For the first one, I have a start frame I generated
+[09:45] one, I have a start frame I generated with Soul Cinema, and I'm looking for a
+[09:47] with Soul Cinema, and I'm looking for a dynamic action sequence.
+[10:04] Yep. Take a look at that. That's
+[10:06] Yep. Take a look at that. That's production-level animation. And like
+[10:09] production-level animation. And like what, 5 minutes?
+[10:10] what, 5 minutes? If I have any animators over here,
+[10:12] If I have any animators over here, please let me know in the comments how
+[10:14] please let me know in the comments how long something like this would take to
+[10:15] long something like this would take to make by hand. Now, I'm going to show you
+[10:17] make by hand. Now, I'm going to show you the next animation, and I want you to
+[10:19] the next animation, and I want you to guess what the input was.
+[10:35] All right, what do we think? A super
+[10:37] All right, what do we think? A super long prompt? Multiple reference images?
+[10:40] long prompt? Multiple reference images? Nope. Brace yourself. The prompt was
+[10:44] Nope. Brace yourself. The prompt was fight over 3D person with a TV person.
+[10:47] fight over 3D person with a TV person. That's it.
+[10:48] That's it. The fight choreography, the style, the
+[10:51] The fight choreography, the style, the characters, the location, even the
+[10:53] characters, the location, even the slow-mo impact. Cidentist came up with
+[10:55] slow-mo impact. Cidentist came up with all of it on its own. Isn't that insane?
+[10:58] all of it on its own. Isn't that insane? All right, so five formats, all going
+[11:00] All right, so five formats, all going viral right now for the same reason.
+[11:02] viral right now for the same reason. They're short, rewatchable, and
+[11:04] They're short, rewatchable, and Cidentist took my local and executed
+[11:06] Cidentist took my local and executed them in a single generation.
+[11:08] them in a single generation. The workflow is pretty straightforward.
+[11:09] The workflow is pretty straightforward. Drop in the idea into Claude, refine if
+[11:12] Drop in the idea into Claude, refine if necessary, and generate on Kickfield.
+[11:14] necessary, and generate on Kickfield. This is the easiest way to go viral
+[11:16] This is the easiest way to go viral right now.
+[11:17] right now. The prompts are in the description. Make
+[11:19] The prompts are in the description. Make sure to go test them out yourself.
+[11:20] sure to go test them out yourself. And as always, if you found this video
+[11:22] And as always, if you found this video helpful, hit the like button, subscribe,
+[11:24] helpful, hit the like button, subscribe, and I'll see you guys in the next one.

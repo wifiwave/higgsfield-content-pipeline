@@ -1,0 +1,178 @@
+# -scKERL7PK0 window 18 | 2:55:00–3:05:51 | Scene 21 Complete + Final Status: 4.4M Credits | density=normal
+
+[2:55:02] really like it. It's like we're pulling back away from these memories and
+[2:55:04] back away from these memories and letting them settle and land, if that
+[2:55:06] letting them settle and land, if that makes sense. Um,
+[2:55:10] makes sense. Um, definitely keeping that camera moved.
+[2:55:12] definitely keeping that camera moved. Let's see.
+[2:55:16] Okay, we'll [music] tweak the prompt.
+[2:55:18] Okay, we'll [music] tweak the prompt. So, again, mention that the camera is on
+[2:55:23] So, again, mention that the camera is on the left side [music]
+[2:55:26] of the fridge.
+[2:55:30] What else is wrong? Where was it?
+[2:55:34] What else is wrong? Where was it? before.
+[2:55:40] Also, this cut here.
+[2:55:44] Also, this cut here. I think it would be nice to have like
+[2:55:47] I think it would be nice to have like add a cut but from a different angle.
+[2:55:49] add a cut but from a different angle. So, maybe
+[2:55:51] So, maybe [laughter]
+[2:55:52] [laughter] he leans his head down
+[2:55:55] he leans his head down and then at that moment we cut [music]
+[2:55:56] and then at that moment we cut [music] to a different shot. Um, but I don't
+[2:55:59] to a different shot. Um, but I don't want to cram it into one prompt here.
+[2:56:00] want to cram it into one prompt here. So, we're just going to do a separate
+[2:56:02] So, we're just going to do a separate prompt for the second shot. All right.
+[2:56:04] prompt for the second shot. All right. And let's try that one more time.
+[2:56:18] And I'll do four batches this time.
+[2:56:22] All right, let's have a look.
+[2:56:35] &gt;&gt; [laughter]
+[2:56:36] &gt;&gt; [laughter] &gt;&gt; Okay, the location was wrong [music]
+[2:56:38] &gt;&gt; Okay, the location was wrong [music] again.
+[2:56:41] again. [snorts]
+[2:56:44] I'm down.
+[2:57:02] Okay, this [music] is close but not
+[2:57:04] Okay, this [music] is close but not quite it.
+[2:57:07] quite it. Okay, the image is broken.
+[2:57:10] Okay, the image is broken. Wrong side.
+[2:57:13] Wrong side. Oh man.
+[2:57:17] [laughter]
+[2:57:18] [laughter] Okay, lost me there.
+[2:57:43] Hey,
+[2:57:49] hey, hey.
+[2:57:52] Oh, I like that.
+[2:57:57] Oh, I like that. [laughter]
+[2:57:59] Okay, it added music in the background
+[2:58:01] Okay, it added music in the background even though the prompt specifically
+[2:58:02] even though the prompt specifically asked not to, but I think we can work
+[2:58:05] asked not to, but I think we can work with that. Like, we only need the sound
+[2:58:06] with that. Like, we only need the sound of him
+[2:58:09] of him right here.
+[2:58:16] [laughter]
+[2:58:18] Okay, this is a great shot. I think I'm
+[2:58:21] Okay, this is a great shot. I think I'm taking [music] this.
+[2:58:25] Uh, this is 23A.
+[2:58:39] And you're going to tell me AI emotions
+[2:58:40] And you're going to tell me AI emotions aren't real? I mean, how could you not
+[2:58:44] aren't real? I mean, how could you not feel that? [laughter]
+[2:58:48] All right, let's bring it to our
+[2:58:49] All right, let's bring it to our timeline. [music] So, 23A.
+[2:58:54] I'm going to leave a little gap for
+[2:58:56] I'm going to leave a little gap for [music] scene 22.
+[2:59:12] &gt;&gt; [snorts]
+[2:59:14] &gt;&gt; Okay, that works. We might cut it like
+[2:59:18] &gt;&gt; Okay, that works. We might cut it like before the camera moves back, but the
+[2:59:21] before the camera moves back, but the beginning is great. So, let's keep it
+[2:59:22] beginning is great. So, let's keep it for now. And [music] now 23B. All right.
+[2:59:26] for now. And [music] now 23B. All right. So, for shot 23B, I'm going to say I
+[2:59:30] So, for shot 23B, I'm going to say I also want
+[2:59:32] also want shot 23B.
+[2:59:34] shot 23B. Now, for this, I want the camera to be
+[2:59:36] Now, for this, I want the camera to be on the other side of the room. So, on
+[2:59:37] on the other side of the room. So, on the right side. Uh, and I want to give a
+[2:59:40] the right side. Uh, and I want to give a little beat for him to completely break
+[2:59:44] little beat for him to completely break down. Like, he looks at the picture,
+[2:59:45] down. Like, he looks at the picture, [music] sobs a little bit, and then just
+[2:59:47] [music] sobs a little bit, and then just curls up and starts crying. And then
+[2:59:50] curls up and starts crying. And then we're going to pull the camera back. Uh,
+[2:59:52] we're going to pull the camera back. Uh, this is a pretty common technique in
+[2:59:53] this is a pretty common technique in cinematography where it's like you're
+[2:59:56] cinematography where it's like you're leaving the character alone, giving them
+[2:59:58] leaving the character alone, giving them some space to really feel their
+[3:00:00] some space to really feel their emotions. So let's try [music] to convey
+[3:00:02] emotions. So let's try [music] to convey that through the generation. So I'm
+[3:00:05] that through the generation. So I'm going to say the camera
+[3:00:08] going to say the camera is now
+[3:00:11] is now on the right side.
+[3:00:15] It pulls back. Actually it starts with a
+[3:00:20] It pulls back. Actually it starts with a closeup
+[3:00:22] closeup on him.
+[3:00:27] Roco
+[3:00:29] Roco sobs and then completely breaks down
+[3:00:36] sobs and then completely breaks down and curls up.
+[3:00:39] and curls up. As he does so,
+[3:00:42] As he does so, the camera pulls back.
+[3:00:49] Yeah, that should be good. All right, so
+[3:00:51] Yeah, that should be good. All right, so now shot 23B.
+[3:00:54] now shot 23B. Let's copy it over.
+[3:01:00] and see what we get. All right, let's
+[3:01:03] and see what we get. All right, let's have a look.
+[3:01:20] Okay, not quite it.
+[3:01:24] Okay, not quite it. Don't we need him to be sitting already?
+[3:01:26] Don't we need him to be sitting already? [gasps and laughter]
+[3:01:26] [gasps and laughter] The image is broken.
+[3:01:32] [laughter]
+[3:01:36] [gasps]
+[3:01:37] [gasps] [laughter]
+[3:01:46] &gt;&gt; [laughter]
+[3:01:51] &gt;&gt; Yeah, this one is the best one in terms
+[3:01:52] &gt;&gt; Yeah, this one is the best one in terms of the acting. So again, the womb itself
+[3:01:55] of the acting. So again, the womb itself broke. Um,
+[3:02:00] I think we [snorts] might be able to
+[3:02:01] I think we [snorts] might be able to just badge of a ton.
+[3:02:04] just badge of a ton. [laughter] Like the the motion is good,
+[3:02:06] [laughter] Like the the motion is good, the actions are good. We just need to
+[3:02:07] the actions are good. We just need to nail the the location itself. So, I'm
+[3:02:11] nail the the location itself. So, I'm going to do four more batches.
+[3:02:14] going to do four more batches. Okay, we're ready. Let's see.
+[3:02:18] Okay, we're ready. Let's see. Nope.
+[3:02:20] Nope. Nope.
+[3:02:24] Why can't it handle the Polaroid
+[3:02:26] Why can't it handle the Polaroid properly?
+[3:02:28] properly? Okay, this is nice, but wrong angle.
+[3:02:36] Okay, we're killing somewhere wrong
+[3:02:38] Okay, we're killing somewhere wrong though.
+[3:02:40] though. Not quite it.
+[3:02:43] Not quite it. There should be a hallway here.
+[3:02:48] [snorts]
+[3:02:55] This is kind of what we're looking for,
+[3:02:56] This is kind of what we're looking for, except the Polaroid needs to be fixed.
+[3:03:01] except the Polaroid needs to be fixed. [snorts]
+[3:03:06] Not quite.
+[3:03:08] Not quite. Okay. I like this one. [laughter]
+[3:03:13] I think if we cut
+[3:03:17] I think if we cut like when he's about to uh put his head
+[3:03:19] like when he's about to uh put his head down
+[3:03:22] down [snorts]
+[3:03:23] [snorts] like somewhere here.
+[3:03:25] like somewhere here. This could be nice. All right, let's
+[3:03:27] This could be nice. All right, let's take this one. [snorts]
+[3:03:29] take this one. [snorts] Um
+[3:03:32] Um 23 beat. Yeah.
+[3:03:35] 23 beat. Yeah. [snorts] All right. And on the timeline,
+[3:03:42] see
+[3:03:44] see [music]
+[3:03:50] like right here.
+[3:03:58] Okay. So, here I want to cut it
+[3:04:01] Okay. So, here I want to cut it as he brings his head down like hereish.
+[3:04:07] And then
+[3:04:19] does that work?
+[3:04:21] does that work? [music]
+[3:04:24] I think it kind of works. A source of
+[3:04:26] I think it kind of works. A source of yum.
+[3:04:40] [music]
+[3:04:44] Yeah, it's pretty nice. I think I'm
+[3:04:46] Yeah, it's pretty nice. I think I'm quite happy with that.
+[3:04:56] Yeah, nothing bothers me. I think we can
+[3:04:58] Yeah, nothing bothers me. I think we can work with this. [music] Okay, so that's
+[3:05:00] work with this. [music] Okay, so that's team scene 23 complete. All right,
+[3:05:02] team scene 23 complete. All right, that's day four. Let's see where we are.
+[3:05:04] that's day four. Let's see where we are. So over the 4 days in total, the team
+[3:05:07] So over the 4 days in total, the team spent 4,441,352 [music]
+[3:05:11] credits, generated 48,336
+[3:05:15] credits, generated 48,336 images [music] and videos. That's about
+[3:05:17] images [music] and videos. That's about $260,000
+[3:05:19] $260,000 over the 4 days. I'm beginning to think
+[3:05:21] over the 4 days. I'm beginning to think that [music] 10 millions might not be
+[3:05:23] that [music] 10 millions might not be enough. During the shooting, I generated
+[3:05:25] enough. During the shooting, I generated nearly 800 assets and only eight of them
+[3:05:27] nearly 800 assets and only eight of them made the final cut. Now, it took a lot
+[3:05:29] made the final cut. Now, it took a lot of effort. So, if you learned something
+[3:05:30] of effort. So, if you learned something new today, please give us a follow. That
+[3:05:32] new today, please give us a follow. That would mean a lot. And also, let me know
+[3:05:34] would mean a lot. And also, let me know in the comments if this is the kind of
+[3:05:35] in the comments if this is the kind of content you would want to see more on
+[3:05:36] content you would want to see more on the channel. Now, by episode 3, we'll
+[3:05:39] the channel. Now, by episode 3, we'll have already finished the first draft of
+[3:05:40] have already finished the first draft of the full film, and we'll have a lot to
+[3:05:42] the full film, and we'll have a lot to [music] share with you guys. But until
+[3:05:44] [music] share with you guys. But until then, stay tuned.

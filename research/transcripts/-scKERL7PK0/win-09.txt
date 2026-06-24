@@ -1,0 +1,228 @@
+# -scKERL7PK0 window 09 | 1:09:10–1:20:20 | Day 2: Scrapping Scenes & Credit Burn (pt2) | density=normal
+
+[1:09:11] front of the directors, but um I'm making my own director's call. Let's try
+[1:09:13] making my own director's call. Let's try a shot where he doesn't turn on the
+[1:09:15] a shot where he doesn't turn on the lamp. [music] Um,
+[1:09:18] lamp. [music] Um, what do we have here?
+[1:09:22] He stares forward.
+[1:09:26] Where is he? Where is he in the room?
+[1:09:33] Okay, I think with this prompt, he's
+[1:09:35] Okay, I think with this prompt, he's already like deep in the room. Uh, but
+[1:09:37] already like deep in the room. Uh, but since the the music is really slow, um,
+[1:09:40] since the the music is really slow, um, and we want to really feel this moment,
+[1:09:42] and we want to really feel this moment, I want to follow him like all the way
+[1:09:44] I want to follow him like all the way through. In the last shot here,
+[1:09:47] through. In the last shot here, the camera was facing him.
+[1:09:51] the camera was facing him. So, I think for continuity, uh, the
+[1:09:53] So, I think for continuity, uh, the camera should be positioned behind him
+[1:09:55] camera should be positioned behind him so we don't have
+[1:09:57] so we don't have the camera the two shots clashing with
+[1:09:59] the camera the two shots clashing with each other.
+[1:10:01] each other. So in Claude for prompt
+[1:10:06] 21B
+[1:10:08] 21B um
+[1:10:10] um I want a shot
+[1:10:13] I want a shot behind Roco
+[1:10:16] behind Roco as he is entering the room. The camera
+[1:10:20] as he is entering the room. The camera follows him.
+[1:10:24] um let's say in the first shot and then
+[1:10:26] um let's say in the first shot and then the second shot can stay the same
+[1:10:31] and he doesn't turn on the lamp.
+[1:10:37] All right, now we got our prompt.
+[1:10:40] All right, now we got our prompt. So 21B.
+[1:10:42] So 21B. Oh, there's a new tag. So image one is
+[1:10:46] Oh, there's a new tag. So image one is Roco. Image two is the location. What's
+[1:10:49] Roco. Image two is the location. What's image three?
+[1:10:52] image three? Excuse
+[1:10:55] me.
+[1:10:59] Oh, the Polaroid or the photo wall.
+[1:11:05] The photo wall. Okay,
+[1:11:07] The photo wall. Okay, so this is a bit of a downside when the
+[1:11:10] so this is a bit of a downside when the prompt is in. Oh,
+[1:11:12] prompt is in. Oh, never mind. All the handles are here.
+[1:11:14] never mind. All the handles are here. So, this third one should be the photo
+[1:11:16] So, this third one should be the photo wall. Now, before pasting in the prompt,
+[1:11:18] wall. Now, before pasting in the prompt, I'm going to upload the picture of the
+[1:11:20] I'm going to upload the picture of the Polaroid. Oh, sorry. Photo wall. That
+[1:11:22] Polaroid. Oh, sorry. Photo wall. That way when I paste in the prompt, the
+[1:11:24] way when I paste in the prompt, the handle gets tagged in automatically.
+[1:11:27] handle gets tagged in automatically. All right, there we go. And the prompt.
+[1:11:32] All right, there we go. And the prompt. All right, so we're done generating one
+[1:11:34] All right, so we're done generating one of them. We lost. I'm going to keep it
+[1:11:36] of them. We lost. I'm going to keep it in because I like to have [music] like
+[1:11:39] in because I like to have [music] like one row per badge. Uh, so if I delete
+[1:11:42] one row per badge. Uh, so if I delete this, it's going to throw me off for the
+[1:11:43] this, it's going to throw me off for the next generations. [music]
+[1:11:44] next generations. [music] Let's just leave it in for now.
+[1:11:48] Let's just leave it in for now. Okay, I didn't actually understand
+[1:11:49] Okay, I didn't actually understand what's happening. So, he was supposed to
+[1:11:51] what's happening. So, he was supposed to be walking in from there.
+[1:11:57] Oh, that's terrible.
+[1:12:00] Oh, that's terrible. Okay, they're probably all going to be
+[1:12:02] Okay, they're probably all going to be the same.
+[1:12:11] Okay.
+[1:12:15] So, the main issues here are well, first
+[1:12:18] So, the main issues here are well, first he's not walking in from the right side.
+[1:12:20] he's not walking in from the right side. He needs to be walking in from the
+[1:12:21] He needs to be walking in from the hallway. And then
+[1:12:25] hallway. And then the photo wall.
+[1:12:27] the photo wall. Yeah, it just doesn't work. Maybe let's
+[1:12:29] Yeah, it just doesn't work. Maybe let's do one continue shot of him just walking
+[1:12:32] do one continue shot of him just walking in.
+[1:12:34] in. So in Claude um for prompt
+[1:12:39] So in Claude um for prompt 21B
+[1:12:42] 21B I want just one
+[1:12:48] continuous shot.
+[1:12:52] continuous shot. Um
+[1:12:55] camera follows
+[1:12:57] camera follows him from behind
+[1:13:01] that he walks in.
+[1:13:04] that he walks in. Um
+[1:13:06] Um in the current version,
+[1:13:10] he is not walking in
+[1:13:13] he is not walking in from the right place. Maybe I'll upload
+[1:13:17] from the right place. Maybe I'll upload the location one more time.
+[1:13:26] Okay. So, I need to describe that it's
+[1:13:27] Okay. So, I need to describe that it's that hallway. Um,
+[1:13:32] the hallway.
+[1:13:38] Oh my god.
+[1:13:41] Oh my god. It's a hallway. The whole
+[1:13:45] It's a hallway. The whole the hallway is
+[1:13:48] the hallway is in the top right corner
+[1:13:53] in the top right corner of the top
+[1:13:55] of the top panel.
+[1:13:59] Describe it in detail.
+[1:14:02] Describe it in detail. And the prompt
+[1:14:04] And the prompt needs to be walking into the room
+[1:14:10] from that place.
+[1:14:13] from that place. The camera follows him
+[1:14:16] The camera follows him from behind.
+[1:14:18] from behind. Very dark.
+[1:14:21] Very dark. All right. So, it included a new spatial
+[1:14:24] All right. So, it included a new spatial layout block [music] which describes uh
+[1:14:26] layout block [music] which describes uh the layout of the room and where we want
+[1:14:29] the layout of the room and where we want the camera to be positioned.
+[1:14:32] the camera to be positioned. Hopefully that helps. Okay. The shot is
+[1:14:35] Hopefully that helps. Okay. The shot is split into
+[1:14:38] split into five shots. Is it? Walker walks to the
+[1:14:41] five shots. Is it? Walker walks to the hallway.
+[1:14:44] hallway. He drifts left through the window. You
+[1:14:46] He drifts left through the window. You stop here. What the Oh, no. It's
+[1:14:49] stop here. What the Oh, no. It's one continuous shot.
+[1:14:51] one continuous shot. It's just describing what's happening at
+[1:14:53] It's just describing what's happening at each phase here. So, that'll do. Let's
+[1:14:56] each phase here. So, that'll do. Let's copy that in.
+[1:14:59] copy that in. And that is one long prompt. And let's
+[1:15:01] And that is one long prompt. And let's try generating.
+[1:15:04] try generating. I'm only doing one batch here. Uh we're
+[1:15:06] I'm only doing one batch here. Uh we're trying to nail the camera positioning.
+[1:15:08] trying to nail the camera positioning. And you can usually tell if it's off
+[1:15:10] And you can usually tell if it's off with just a couple generations and then
+[1:15:12] with just a couple generations and then you have to tweak your prompt. While
+[1:15:14] you have to tweak your prompt. While we're waiting again, let's [music] read
+[1:15:15] we're waiting again, let's [music] read some of the comments in YouTube. See
+[1:15:17] some of the comments in YouTube. See what you guys are saying.
+[1:15:21] Unlimited credits is the only factor
+[1:15:23] Unlimited credits is the only factor here. Yep, pretty much. The person on
+[1:15:27] here. Yep, pretty much. The person on staff who recommended teaching us
+[1:15:28] staff who recommended teaching us exactly how to use Hixel deserves a
+[1:15:30] exactly how to use Hixel deserves a raise. and get so discouraged with it
+[1:15:32] raise. and get so discouraged with it and was thinking about canceling it
+[1:15:34] and was thinking about canceling it until I figured things out because I was
+[1:15:36] until I figured things out because I was tired of burning through credits. Keep
+[1:15:38] tired of burning through credits. Keep doing this, please. Thank you.
+[1:15:41] doing this, please. Thank you. I really hope that my tutorials help you
+[1:15:43] I really hope that my tutorials help you guys. Uh, if there are any things that
+[1:15:46] guys. Uh, if there are any things that are unclear after each video, feel free
+[1:15:48] are unclear after each video, feel free to comment. I usually go through at
+[1:15:50] to comment. I usually go through at least in the first couple days and try
+[1:15:52] least in the first couple days and try to answer all of them.
+[1:15:54] to answer all of them. I'm not questioning the budget because
+[1:15:56] I'm not questioning the budget because for a full VFX film like this one, it's
+[1:15:58] for a full VFX film like this one, it's incredibly low. But why make it in 14
+[1:16:00] incredibly low. But why make it in 14 days? That is nuts. [music] You can
+[1:16:02] days? That is nuts. [music] You can still prove your point taking even 6
+[1:16:03] still prove your point taking even 6 months and produce something really
+[1:16:05] months and produce something really compelling and entertaining. Creativity
+[1:16:07] compelling and entertaining. Creativity needs time. That is true. Creativity
+[1:16:10] needs time. That is true. Creativity does need time. Uh the reason we're
+[1:16:13] does need time. Uh the reason we're doing this in 14 days was because last
+[1:16:15] doing this in 14 days was because last week someone on our team had this idea
+[1:16:18] week someone on our team had this idea of making a full feature film and going
+[1:16:20] of making a full feature film and going to Can. So that's where the deadline of
+[1:16:22] to Can. So that's where the deadline of 14 days came in and that's why we had to
+[1:16:25] 14 days came in and that's why we had to involve a lot of people um 15 people
+[1:16:28] involve a lot of people um 15 people working on this. I know that's really
+[1:16:30] working on this. I know that's really low for traditional film making but um
+[1:16:33] low for traditional film making but um for AI production usually you only work
+[1:16:36] for AI production usually you only work in teams of three to four people max.
+[1:16:38] in teams of three to four people max. [music] Uh so this is a big experiment
+[1:16:41] [music] Uh so this is a big experiment not only for us but I think for the
+[1:16:43] not only for us but I think for the entire industry. We'll see how we do.
+[1:16:45] entire industry. We'll see how we do. Okay. I think it is working. He's in the
+[1:16:47] Okay. I think it is working. He's in the right place. That what's that called?
+[1:16:49] right place. That what's that called? The spatial layout block definitely
+[1:16:51] The spatial layout block definitely worked. Uh, let's see.
+[1:16:56] Oh, okay. That's not supposed to happen.
+[1:17:01] Oh, okay. That's not supposed to happen. I think it might be because in the
+[1:17:04] I think it might be because in the prompt here, it's splitting the shot
+[1:17:06] prompt here, it's splitting the shot into [music]
+[1:17:08] into [music] um subshots. So, the first 3 seconds uh
+[1:17:11] um subshots. So, the first 3 seconds uh is defining what happens in the first 3
+[1:17:13] is defining what happens in the first 3 seconds, in the next 3 seconds, in the
+[1:17:15] seconds, in the next 3 seconds, in the next 3 seconds. [music] That's why we
+[1:17:17] next 3 seconds. [music] That's why we got this weird cut.
+[1:17:21] Wait, where was it?
+[1:17:24] Wait, where was it? Right here.
+[1:17:31] Oh, okay.
+[1:17:36] Yeah, it's happening for all of them.
+[1:17:41] Okay. So,
+[1:17:44] Okay. So, [clears throat]
+[1:17:45] [clears throat] Okay. Okay. So, back in cloud, I'm going
+[1:17:47] Okay. Okay. So, back in cloud, I'm going to tell it to get rid of this.
+[1:17:50] to tell it to get rid of this. Maybe I'll just select this.
+[1:17:53] Maybe I'll just select this. Uh, defining
+[1:17:55] Uh, defining what happens at each second
+[1:17:59] what happens at each second is forcing [music]
+[1:18:01] is forcing [music] tense to do cuts.
+[1:18:05] tense to do cuts. Just define it as one continuous shot.
+[1:18:12] All right. So, the prompt is fixed.
+[1:18:14] All right. So, the prompt is fixed. [music] Uh, let's try running that one
+[1:18:16] [music] Uh, let's try running that one more time.
+[1:18:30] Oh, and one more thing I didn't like in
+[1:18:32] Oh, and one more thing I didn't like in these generations, aside from the cuts,
+[1:18:34] these generations, aside from the cuts, [music] is that he's walking too fast.
+[1:18:36] [music] is that he's walking too fast. It doesn't match our mood or our music.
+[1:18:40] It doesn't match our mood or our music. Uh, so I'm probably gonna have to tweak
+[1:18:42] Uh, so I'm probably gonna have to tweak the prompt again, but we'll see what we
+[1:18:44] the prompt again, but we'll see what we get first. [music] All right, let's take
+[1:18:45] get first. [music] All right, let's take a look.
+[1:18:48] a look. Okay, this one's not Oh,
+[1:18:52] Okay, this one's not Oh, let's close. [music]
+[1:18:54] let's close. [music] It was starting good, though.
+[1:18:56] It was starting good, though. Okay, this is not usable.
+[1:18:59] Okay, this is not usable. That doesn't work.
+[1:19:06] Nope.
+[1:19:08] Nope. It's still doing that cut thing.
+[1:19:16] Okay, this one's the closest one. The
+[1:19:18] Okay, this one's the closest one. The room [music] broke completely though.
+[1:19:22] room [music] broke completely though. Okay, back in cloud. Um
+[1:19:26] Okay, back in cloud. Um um it needs to be
+[1:19:30] um it needs to be one continuous
+[1:19:32] one continuous chart.
+[1:19:37] Don't split it
+[1:19:40] Don't split it or define
+[1:19:44] different beats.
+[1:19:48] I think that's what's
+[1:19:51] I think that's what's confusing.
+[1:19:53] confusing. He dance
+[1:19:54] He dance also he is walking
+[1:19:57] also he is walking very slowly.
+[1:20:00] very slowly. Um and we only
+[1:20:02] Um and we only see the full room reveal
+[1:20:05] see the full room reveal at the very end.
+[1:20:09] All right. So our prompt is updated. Uh
+[1:20:12] All right. So our prompt is updated. Uh now [music] it's described as one
+[1:20:14] now [music] it's described as one continuous motion. That's exactly what
+[1:20:15] continuous motion. That's exactly what we need. And
+[1:20:19] we need. And yeah, here's slow down too.

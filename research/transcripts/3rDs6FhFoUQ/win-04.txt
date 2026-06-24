@@ -1,0 +1,83 @@
+# 3rDs6FhFoUQ window 04 | 12:16–15:08 | Stage2 shotlist & Claude skill + style prefix/named prompts + Stage3 start | density=high
+
+[12:17] it into videos. Stage two, the shot list. Stage one gave
+[12:20] Stage two, the shot list. Stage one gave me a pile of locked assets. [music]
+[12:22] me a pile of locked assets. [music] Stage two turns them into actual
+[12:24] Stage two turns them into actual prompts. And this is where most people
+[12:26] prompts. And this is where most people bleed credits. Here's a trap. You open C
+[12:29] bleed credits. Here's a trap. You open C dance, you start typing a prompt from
+[12:31] dance, you start typing a prompt from scratch, you overload it, you hate the
+[12:33] scratch, you overload it, you hate the result, tweak it, run it [music] again,
+[12:35] result, tweak it, run it [music] again, and 20 generations later, you spend a
+[12:37] and 20 generations later, you spend a fortune, and your initial idea is a
+[12:40] fortune, and your initial idea is a mess. Let me show you how to fix that.
+[12:42] mess. Let me show you how to fix that. [music]
+[12:42] [music] First, I never write prompts by hand. I
+[12:45] First, I never write prompts by hand. I use a skill I built in Cloud. Quickly on
+[12:47] use a skill I built in Cloud. Quickly on what that does [music] since it's the
+[12:49] what that does [music] since it's the engine of the whole stage. A skill is a
+[12:51] engine of the whole stage. A skill is a file you load into Claude that teaches
+[12:54] file you load into Claude that teaches [music] it to do one job exactly your
+[12:56] [music] it to do one job exactly your way. This one does a single thing. It
+[12:58] way. This one does a single thing. It writes shot lists with prompts tailored
+[13:00] writes shot lists with prompts tailored for Cance 2.0. [music] Everything we
+[13:02] for Cance 2.0. [music] Everything we learned making our last film, how Cance
+[13:05] learned making our last film, how Cance wants a shot described, what holds
+[13:07] wants a shot described, what holds character consistency, what breaks it,
+[13:09] character consistency, what breaks it, all of it is packed [music] into this
+[13:11] all of it is packed [music] into this one file. It's in the description.
+[13:13] one file. It's in the description. Follow it once and Claude stops guessing
+[13:15] Follow it once and Claude stops guessing [music] and starts writing prompts like
+[13:17] [music] and starts writing prompts like we would. New chat. Now I give it
+[13:19] we would. New chat. Now I give it [music] three things. First, the script.
+[13:22] [music] three things. First, the script. I wrote the whole ad out beforehand.
+[13:24] I wrote the whole ad out beforehand. [music]
+[13:24] [music] And the idea behind it is super simple.
+[13:27] And the idea behind it is super simple. You know that feeling when everything is
+[13:29] You know that feeling when everything is loud at once, the mower outside, the
+[13:32] loud at once, the mower outside, the traffic, [music]
+[13:32] traffic, [music] your boss. This is the ad. A guy is
+[13:35] your boss. This is the ad. A guy is morning and one tap on his headphones
+[13:37] morning and one tap on his headphones switches the whole world off. [music]
+[13:39] switches the whole world off. [music] One beat per scene. Second, every locked
+[13:42] One beat per scene. Second, every locked asset. This is the part most people
+[13:44] asset. This is the part most people skip, and it's why their prompts come
+[13:46] skip, and it's why their prompts come out generic. I [music] don't just
+[13:47] out generic. I [music] don't just describe the assets to Claude. I upload
+[13:49] describe the assets to Claude. I upload them, all of them, straight from the
+[13:51] them, all of them, straight from the [music] canvas. The more you can
+[13:53] [music] canvas. The more you can actually see, the better it writes. And
+[13:55] actually see, the better it writes. And third, I name each one so Claude [music]
+[13:58] third, I name each one so Claude [music] knows exactly what it's looking at. Now,
+[14:00] knows exactly what it's looking at. Now, it cooks every scene broken into
+[14:03] it cooks every scene broken into prompts, each [music] one written for C
+[14:05] prompts, each [music] one written for C dance. And here's the thing I want you
+[14:06] dance. And here's the thing I want you to understand before we touch it because
+[14:08] to understand before we touch it because [music] it changes how you work. This
+[14:10] [music] it changes how you work. This isn't a pile of separate prompts. It's a
+[14:13] isn't a pile of separate prompts. It's a short [music] list. One connected
+[14:14] short [music] list. One connected document is connected two ways that
+[14:17] document is connected two ways that matter. This block at the top is [music]
+[14:19] matter. This block at the top is [music] the style prefix. Lighting, camera,
+[14:21] the style prefix. Lighting, camera, color, the whole look. It's glued to
+[14:24] color, the whole look. It's glued to every single prompt in the document. You
+[14:26] every single prompt in the document. You change it [music] once and it changes
+[14:28] change it [music] once and it changes everywhere. You'll watch me do exactly
+[14:30] everywhere. You'll watch me do exactly that in a minute. And every prompt has a
+[14:32] that in a minute. And every prompt has a name. [music] So I can talk to Claude
+[14:34] name. [music] So I can talk to Claude like an editor and say edit prompt 1 a
+[14:37] like an editor and say edit prompt 1 a do this and only that one changes.
+[14:40] do this and only that one changes. Everything else stays locked. [music]
+[14:41] Everything else stays locked. [music] That's the whole advantage over
+[14:43] That's the whole advantage over prompting one at a time. You're not
+[14:45] prompting one at a time. You're not juggling 20 [music] loose chats. You're
+[14:47] juggling 20 [music] loose chats. You're editing one connected thing. That's the
+[14:49] editing one connected thing. That's the framework. Now let's generate and watch
+[14:52] framework. Now let's generate and watch it break [music] and watch me fix it.
+[14:54] it break [music] and watch me fix it. Stage three, scene generation.
+[14:57] Stage three, scene generation. Now, I'm not going to say that the first
+[14:59] Now, I'm not going to say that the first try works because it rarely does. So,
+[15:01] try works because it rarely does. So, I'm going [music] to run each prompt,
+[15:03] I'm going [music] to run each prompt, tell you exactly what's wrong, and show
+[15:05] tell you exactly what's wrong, and show you what I'm typing back to Quad [music]
+[15:06] you what I'm typing back to Quad [music] to fix it. So, I'm grabbing the first

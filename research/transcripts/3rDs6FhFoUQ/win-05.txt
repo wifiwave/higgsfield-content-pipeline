@@ -1,0 +1,140 @@
+# 3rDs6FhFoUQ window 05 | 15:08–20:54 | Scene 1 — Kitchen (generate + iterate) | density=high
+
+[15:09] to fix it. So, I'm grabbing the first prompt. Now, before I generate it,
+[15:11] prompt. Now, before I generate it, here's [music] what I'm going to do in
+[15:12] here's [music] what I'm going to do in my project. I'm saving all the assets
+[15:15] my project. I'm saving all the assets that I've locked, the characters,
+[15:17] that I've locked, the characters, locations, props [music] as elements.
+[15:19] locations, props [music] as elements. And I'm going to name each one the same
+[15:21] And I'm going to name each one the same way I did in Clive. And now, watch this.
+[15:24] way I did in Clive. And now, watch this. I'm going paste in the first prompt
+[15:25] I'm going paste in the first prompt [music] the shot list gave me and all
+[15:28] [music] the shot list gave me and all the required images get attached
+[15:29] the required images get attached automatically. So I don't have to do
+[15:31] automatically. So I don't have to do anything separately. [music]
+[15:32] anything separately. [music] All right, let's run it in C dance and
+[15:34] All right, let's run it in C dance and see what we get. H I see what's wrong
+[15:37] see what we get. H I see what's wrong here. So first the light. This
+[15:40] here. So first the light. This commercial needs bright [music] clean
+[15:42] commercial needs bright [music] clean morning energy. Second the camera. It's
+[15:45] morning energy. Second the camera. It's just sitting there [music] static. I
+[15:47] just sitting there [music] static. I want it moving from frame one. And three
+[15:50] want it moving from frame one. And three the coffee is crammed into the end of
+[15:52] the coffee is crammed into the end of the same shot. It's just doing too much.
+[15:54] the same shot. It's just doing too much. I want to tease the coffee here and give
+[15:57] I want to tease the coffee here and give it its own prompt after. So, here's how
+[15:59] it its own prompt after. So, here's how we fix it. And clude, I'm [music] going
+[16:02] we fix it. And clude, I'm [music] going to say change the style prefix for the
+[16:04] to say change the style prefix for the whole shot list. Kill the contraure and
+[16:08] whole shot list. Kill the contraure and shadow side framing.
+[16:10] shadow side framing. Uh, let's go soft even daylight from the
+[16:14] Uh, let's go soft even daylight from the camera site, bright and clean. And I'm
+[16:17] camera site, bright and clean. And I'm going to say apply to every prompt. This
+[16:20] going to say apply to every prompt. This will fix the lighting in all scenes
+[16:22] will fix the lighting in all scenes right away. Now the 1A prompt specific
+[16:25] right away. Now the 1A prompt specific stuff. Edit prompt 1A. Uh I want the
+[16:30] stuff. Edit prompt 1A. Uh I want the shot [music] opened behind him and ease
+[16:33] shot [music] opened behind him and ease around to profile as he walks to the
+[16:35] around to profile as he walks to the stove. No static white. And cut the
+[16:40] stove. No static white. And cut the coffee down to a quick three-stage jump
+[16:43] coffee down to a quick three-stage jump cut tease. Set the mocha. It gurgles. He
+[16:46] cut tease. Set the mocha. It gurgles. He pours and [music] sips. Now Cloud is
+[16:49] pours and [music] sips. Now Cloud is giving me the updated shot list. The
+[16:50] giving me the updated shot list. The light is fixed in every scene and 1A is
+[16:53] light is fixed in every scene and 1A is rewritten. I'm going to copy the new 1A
+[16:55] rewritten. I'm going to copy the new 1A and paste it into C dance. Let's see
+[16:56] and paste it into C dance. Let's see what we get. Okay, better. The camera is
+[16:59] what we get. Okay, better. The camera is moving now and [music] that bright clean
+[17:02] moving now and [music] that bright clean light is exactly the morning feel I
+[17:04] light is exactly the morning feel I wanted from all the 1A runs. I grabbed
+[17:07] wanted from all the 1A runs. I grabbed the slices that work. The walk-in from
+[17:09] the slices that work. The walk-in from one, the headphones on beat from
+[17:11] one, the headphones on beat from another. But the coffee making, it just
+[17:13] another. But the coffee making, it just looks bad. It's [music] rushed, flat,
+[17:16] looks bad. It's [music] rushed, flat, there's no weight to it. So, let's pull
+[17:18] there's no weight to it. So, let's pull that moment out on its own. Its own
+[17:20] that moment out on its own. Its own shot, its own prompt. I'm going to call
+[17:22] shot, its own prompt. I'm going to call it 1B. We built it from scratch. I want
+[17:25] it 1B. We built it from scratch. I want a [music] fast, snappy edit of the
+[17:27] a [music] fast, snappy edit of the coffee making process. But first, props.
+[17:30] coffee making process. But first, props. The mocha and the mug came out different
+[17:32] The mocha and the mug came out different in every take, drifting cut to cut. And
+[17:35] in every take, drifting cut to cut. And in a tight close-up, that's the first
+[17:37] in a tight close-up, that's the first thing your eye sees. So, I'm going to
+[17:39] thing your eye sees. So, I'm going to lock them. One clean reference each. In
+[17:42] lock them. One clean reference each. In Claude, I'm asking create the prompts
+[17:44] Claude, I'm asking create the prompts for a mocha pod and a mug that match the
+[17:47] for a mocha pod and a mug that match the kitchen.
+[17:49] kitchen. Couple seconds and here's what it gives
+[17:51] Couple seconds and here's what it gives me. The mug and the mocha prompts. I'm
+[17:54] me. The mug and the mocha prompts. I'm going to paste those into GPT image 2.
+[17:56] going to paste those into GPT image 2. Roll a bunch of options and grab the
+[18:00] Roll a bunch of options and grab the cream colored ones. They match the
+[18:02] cream colored ones. They match the product. Now, I'm going to add them to
+[18:04] product. Now, I'm going to add them to my elements.
+[18:06] my elements. Let's name them mocha cream and mug
+[18:09] Let's name them mocha cream and mug cream.
+[18:11] cream. Now they'll autoattach same as
+[18:14] Now they'll autoattach same as everything else. And let's go back to CL
+[18:17] everything else. And let's go back to CL and ask for the new prompt. Add an
+[18:20] and ask for the new prompt. Add an intermediate prompt 1B. Turn the coffee
+[18:22] intermediate prompt 1B. Turn the coffee into [music] a fast cut montage. High
+[18:25] into [music] a fast cut montage. High angle close-up. Straight down on the
+[18:27] angle close-up. Straight down on the bone. Uh I want a warm's eye from
+[18:30] bone. Uh I want a warm's eye from [music]
+[18:31] [music] the burner looking up as the flame
+[18:33] the burner looking up as the flame catches. Uh tight on the pour the sip.
+[18:38] catches. Uh tight on the pour the sip. Cut fast. make him feel [music] the
+[18:40] Cut fast. make him feel [music] the music. And I'm also gonna attach my
+[18:45] music. And I'm also gonna attach my elements and say lock mocha cream and
+[18:47] elements and say lock mocha cream and the mug cream [music] as exact
+[18:49] the mug cream [music] as exact references. Okay, now that's a
+[18:51] references. Okay, now that's a commercial coffee shop like a car ad. I
+[18:55] commercial coffee shop like a car ad. I rolled it a bunch and pulled [music]
+[18:56] rolled it a bunch and pulled [music] keeper phases of four different videos.
+[18:58] keeper phases of four different videos. The spoon from one, the flank from
+[19:00] The spoon from one, the flank from [music] another, the pour from a third,
+[19:02] [music] another, the pour from a third, the sip from a fourth. Okay, now the
+[19:05] the sip from a fourth. Okay, now the last beat, the exit. This is the old 1B
+[19:08] last beat, the exit. This is the old 1B from the original shot list. So now
+[19:10] from the original shot list. So now [music] it slides down to one scene. Let
+[19:12] [music] it slides down to one scene. Let me run the original prompt first. H I
+[19:15] me run the original prompt first. H I don't like his moves.
+[19:17] don't like his moves. Him just walking out like that. Too
+[19:19] Him just walking out like that. Too boring. I want him enjoying the music.
+[19:21] boring. I want him enjoying the music. [music] You know that feeling when you
+[19:23] [music] You know that feeling when you leave the house still dancing a little?
+[19:25] leave the house still dancing a little? That kind of move. And here's a pro tip.
+[19:28] That kind of move. And here's a pro tip. This is a big one. You don't just write
+[19:30] This is a big one. You don't just write he dances or type a generic [music]
+[19:32] he dances or type a generic [music] description of motion. That means
+[19:34] description of motion. That means nothing to se dance. You have to spell
+[19:36] nothing to se dance. You have to spell it out move by move. So, I'm asking
+[19:39] it out move by move. So, I'm asking Claude to add a more detailed
+[19:41] Claude to add a more detailed choreography without changing the story.
+[19:43] choreography without changing the story. Rewrite prompt 1C, the exit. He packs
+[19:46] Rewrite prompt 1C, the exit. He packs the sneakers into the back, zips it,
+[19:48] the sneakers into the back, zips it, [music]
+[19:49] [music] then dances to the door. Add dance
+[19:52] then dances to the door. Add dance moves. Um, [music] I'm going to be very
+[19:55] moves. Um, [music] I'm going to be very specific here. So, I want two head
+[19:56] specific here. So, I want two head knots, shoulder rolling one at a time, a
+[20:00] knots, shoulder rolling one at a time, a knee dip, a finger snap, a quarter spin
+[20:03] knee dip, a finger snap, a quarter spin at [music] the door. Uh, I'm also going
+[20:05] at [music] the door. Uh, I'm also going to say keep it loose, keep it fun, and
+[20:07] to say keep it loose, keep it fun, and on a tap of the ear cup
+[20:11] on a tap of the ear cup and run it. Now, here we also do the
+[20:15] and run it. Now, here we also do the edit. So, pulling phases from three
+[20:17] edit. So, pulling phases from three different takes, the zip from one, the
+[20:20] different takes, the zip from one, the dance from another, the tap from a
+[20:21] dance from another, the tap from a third, and that tap at the [music] end.
+[20:23] third, and that tap at the [music] end. We're going to use the same motion,
+[20:25] We're going to use the same motion, basically cutting on action most of the
+[20:27] basically cutting on action most of the time. Now, let's [music] watch what
+[20:29] time. Now, let's [music] watch what scene one looks like edited. [snorts]
+[20:38] Well, you're
+[20:39] Well, you're [music]
+[20:40] [music] going
+[20:47] &gt;&gt; three prompts, nine generations, keeper
+[20:50] &gt;&gt; three prompts, nine generations, keeper phases of nine different 15-second
+[20:52] phases of nine different 15-second clips. That's scene one. Now, the

@@ -1,0 +1,19 @@
+FORMAT: Transformation (3-act, numbered shots)
+WHAT IT DOES: A person eating a burger on a truck hood transforms into a massive creature to devour an approaching attacker, then returns to human form and keeps eating. Dark comedy pacing with horror undertones.
+INPUT IMAGES: 4 (person, truck, location, attacker reference)
+TOTAL SETTINGS: 15s / 6 shots / 16:9 / Seedance 2.0
+SKELETON: see ../SKELETONS.md (Skeleton 1 — Transformations)
+
+SANITIZED: this file was edited from the verbatim source. Removed the blood clause ("blood-stained white shirt"). Removed age markers (the source said "girl"); the subject is labeled by clothing/role/action instead. The attacker (source said "zombie") is relabeled "pale attacker". Everything else is verbatim.
+
+---
+
+Montage, multi-shot action Hollywood movie, don't use one camera angle or single cut, cinematic lighting, photorealistic, 35mm film quality, professional color grading, sharp focus, high detail texture, film grain, depth of field mastery, ARRI ALEXA aesthetic
+A pink-haired person with glasses, cream top and jeans sits on the hood of a white pickup truck under a concrete overpass at dusk, casually eating a burger. A shallow river channel stretches behind, power lines and distant bridges framing the golden sky. A pale attacker with wet dark hair and bruised eyes sprints toward the truck from the shadows of the channel. The figure calmly sets down the burger, the body erupts into a massive pale tusked creature with elongated limbs and clawed hands, devours the attacker whole, then shrinks back to human form and picks up the burger. Handheld shake throughout, dark comedy pacing with horror undertones.
+Shot 1: Medium shot of the figure sitting cross-legged on the truck hood, chewing the burger lazily, golden dusk light catching the glasses and pink hair. Camera sways gently, ambient and calm.
+Shot 2: Wide shot of the concrete channel as the attacker bursts from the shadows under the bridge, sprinting with jerky unnatural strides across the dry riverbed toward the truck. Camera shakes tracking the approaching threat.
+Shot 3: Close-up on the face as the attacker is noticed, chewing slows, eyebrows rise with mild annoyance rather than fear. The burger is set down on the hood beside the figure.
+Shot 4: Medium shot as the figure drops off the hood and the body violently expands and twists upward into the massive pale tusked creature, spine cracking, limbs stretching, jaws splitting open wide, towering over the truck. Camera jolts with each bone-snap of the transformation.
+Shot 5: Wide low-angle as the creature lunges forward and catches the charging attacker in its enormous clawed hand, lifts it off the ground and swallows it whole in one grotesque bite, jaw unhinging. Camera shudders with the impact.
+Shot 6: Medium shot as the creature rapidly shrinks back into the figure, standing calmly beside the truck. The figure hops back onto the hood, picks up the burger, takes another bite and keeps chewing as if nothing happened.
+Total: 15s / 6 shots / 16:9

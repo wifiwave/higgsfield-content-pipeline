@@ -1,0 +1,12 @@
+FORMAT: POV (locked first-person, negative-camera lock)
+WHAT IT DOES: First-person arena-fighter perspective in the Colosseum. An enemy warrior charges, gets slammed into the sand, and full arena chaos erupts around the camera. One continuous shot.
+INPUT IMAGES: 1 (start frame from Soul Cinema)
+TOTAL SETTINGS: 15s / 1 shot / 16:9 / Seedance 2.0
+SKELETON: see ../SKELETONS.md (Skeleton 3 — POVs)
+
+NOT SANITIZED: no blood, franchise, celebrity, or age terms present in the source. Reproduced verbatim.
+
+---
+
+One continuous shot, POV gladiator perspective in the Colosseum arena, no cuts, no zoom, natural head movement, a furious enemy warrior sprints straight toward the camera through thick dust and sunlight, heavy footsteps shaking the ground, as he reaches close the POV character reacts instantly — grabs him mid-charge and slams him violently onto the sand, powerful impact, dust explosion, no pause, immediate chaos erupts all around, multiple gladiators fighting simultaneously, intense close combat everywhere, swords clashing, shields smashing, bodies colliding, archers releasing arrows overhead, a chariot bursts through the scene, fighters falling and getting back up, constant aggressive motion, POV character fights barehanded with raw force — blocking strikes, grabbing opponents, throwing them aside, fast reactions, heavy hits, kinetic movement, camera shaking from impacts, breath sounds, dust in the air, dramatic sunlight beams cutting through shadows, epic scale, high intensity battlefield, cinematic, photorealistic, ultra detailed, motion blur on hits
+Total: 15s / 1 shot / 16:9

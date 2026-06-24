@@ -1,0 +1,117 @@
+# 3rDs6FhFoUQ window 03 | 07:46–12:16 | Erasing face for consistency + wardrobe/outfit edit + props | density=high
+
+[07:47] location is locked. And one more very important thing before we make the next
+[07:49] important thing before we make the next location. After enough generations, you
+[07:51] location. After enough generations, you start spotting the same problem before
+[07:53] start spotting the same problem before it bites [music] you. And here's one pro
+[07:55] it bites [music] you. And here's one pro tip learned the hard way. Look at this
+[07:57] tip learned the hard way. Look at this character sheet. Multiple faces in one
+[07:59] character sheet. Multiple faces in one image. Looks fine now, but when we
+[08:01] image. Looks fine now, but when we animate later, the video model [music]
+[08:03] animate later, the video model [music] doesn't know which face to grab, so it
+[08:05] doesn't know which face to grab, so it drifts. There's an easy and a very
+[08:07] drifts. There's an easy and a very effective solution. I'm going to bring
+[08:10] effective solution. I'm going to bring my character sheet over to GPD image 2.0
+[08:12] my character sheet over to GPD image 2.0 and say erase [music] the face from the
+[08:15] and say erase [music] the face from the full body shot on the right panel. And
+[08:18] full body shot on the right panel. And just like that, one face [music] to lock
+[08:20] just like that, one face [music] to lock onto and he's all set. And I'm going to
+[08:22] onto and he's all set. And I'm going to quickly do the same for the boss as
+[08:24] quickly do the same for the boss as well. Attach the image and do it again.
+[08:26] well. Attach the image and do it again. Now both faces are locked. All right,
+[08:29] Now both faces are locked. All right, let's keep building. Now the other
+[08:31] let's keep building. Now the other locations, [music] same way. Generate,
+[08:33] locations, [music] same way. Generate, keep the best onto the cannibus. the
+[08:36] keep the best onto the cannibus. the stadium. I'll be honest, I didn't want
+[08:38] stadium. I'll be honest, I didn't want to handwrite a prompt [music] for a
+[08:39] to handwrite a prompt [music] for a cinematic stadium from scratch, so I
+[08:41] cinematic stadium from scratch, so I didn't. I'm giving Claw three things.
+[08:44] didn't. I'm giving Claw three things. Running track, 3/4 view, sunny day. And
+[08:48] Running track, 3/4 view, sunny day. And notice the 3/4 view. Same trick as the
+[08:50] notice the 3/4 view. Same trick as the kitchen. I generate the location at an
+[08:52] kitchen. I generate the location at an angle to have a better hit rate. [music]
+[08:54] angle to have a better hit rate. [music] Now, let it cook. And it came back with
+[08:56] Now, let it cook. And it came back with a full detailed prompt with a track, the
+[08:59] a full detailed prompt with a track, the [music] field, and the light
+[09:00] [music] field, and the light description. And the result is exactly
+[09:04] description. And the result is exactly what I wanted. Perfect green [music]
+[09:06] what I wanted. Perfect green [music] field, red track, clean light. I'm also
+[09:09] field, red track, clean light. I'm also going to bring two options [music] that
+[09:11] going to bring two options [music] that I like to the canvas.
+[09:13] I like to the canvas. And just like the kitchen, I don't trust
+[09:15] And just like the kitchen, I don't trust the still. I test them. Same character
+[09:17] the still. I test them. Same character [music] sheet, both stadiums, one simple
+[09:20] [music] sheet, both stadiums, one simple line. He runs along the track and
+[09:22] line. He runs along the track and headphones.
+[09:24] headphones. All right, this one's clear. I'm going
+[09:26] All right, this one's clear. I'm going to go with the first one. The light's
+[09:28] to go with the first one. The light's just way better for what I need. It's
+[09:30] just way better for what I need. It's brighter. [music]
+[09:31] brighter. [music] And this is a morning scene, so it has
+[09:34] And this is a morning scene, so it has to feel like morning. Again, winner to
+[09:36] to feel like morning. Again, winner to [music] the top. Locked.
+[09:39] [music] the top. Locked. Then the street corner and the office.
+[09:42] Then the street corner and the office. Same [music] process for each. Generate
+[09:44] Same [music] process for each. Generate a couple options. Keep my favorites on
+[09:46] a couple options. Keep my favorites on the canvas. Test them, see what works
+[09:48] the canvas. Test them, see what works best, and finally lock them. [music]
+[09:51] best, and finally lock them. [music] Here, testing every single location
+[09:52] Here, testing every single location might feel slow, but it's not. This is
+[09:55] might feel slow, but it's not. This is exactly how you avoid wasting a ton of
+[09:57] exactly how you avoid wasting a ton of credits later trying to generate [music]
+[09:58] credits later trying to generate [music] full scenes with the wrong assets. Last
+[10:01] full scenes with the wrong assets. Last thing, through every one of these tests,
+[10:03] thing, through every one of these tests, my hero's been in a plain black outfit.
+[10:05] my hero's been in a plain black outfit. [music] And that's fine for tests, but
+[10:07] [music] And that's fine for tests, but now that everything is logged, let's
+[10:09] now that everything is logged, let's give him a real look. And here's how.
+[10:11] give him a real look. And here's how. [music] I'm going to open up Claude,
+[10:14] [music] I'm going to open up Claude, drop in an image of our character, and
+[10:16] drop in an image of our character, and say, "Give me 10 casual outfit ideas for
+[10:20] say, "Give me 10 casual outfit ideas for this character. Write each as a prompt."
+[10:24] this character. Write each as a prompt." Now it's giving me super detailed
+[10:26] Now it's giving me super detailed [music] prompts for each outfit. I run
+[10:29] [music] prompts for each outfit. I run all 10 in GPT image 2.0 and compare.
+[10:33] all 10 in GPT image 2.0 and compare. Okay,
+[10:34] Okay, so many decent looks. Honestly,
+[10:39] so many decent looks. Honestly, I probably wear half of these myself.
+[10:41] I probably wear half of these myself. Here, I love the top in one and the
+[10:45] Here, I love the top in one and the jeans in another. So, I'm not going to
+[10:47] jeans in another. So, I'm not going to settle. [music] I'll ask. Take the shirt
+[10:49] settle. [music] I'll ask. Take the shirt from the second look, make it pink, and
+[10:52] from the second look, make it pink, and keep the jeans from the first. Combine
+[10:54] keep the jeans from the first. Combine them into one prompt and run that again.
+[10:59] them into one prompt and run that again. All right, so we have a pink shirt,
+[11:00] All right, so we have a pink shirt, white tea, the jeans. Now here's the
+[11:03] white tea, the jeans. Now here's the guy. And one last pro tip, and trust me,
+[11:06] guy. And one last pro tip, and trust me, [music] this one is a lifesaver for your
+[11:08] [music] this one is a lifesaver for your credits. Every time you edit an asset,
+[11:10] credits. Every time you edit an asset, the quality takes a hit. We built this
+[11:12] the quality takes a hit. We built this character in Soul Cinema, and the
+[11:14] character in Soul Cinema, and the quality came out crisp, right down to
+[11:16] quality came out crisp, right down to the skin texture. But when we ran it
+[11:18] the skin texture. But when we ran it through GBT image for the edits, it
+[11:21] through GBT image for the edits, it softened everything up. And that's
+[11:22] softened everything up. And that's exactly how you get that flat plastic AI
+[11:25] exactly how you get that flat plastic AI slop look, which we definitely don't
+[11:27] slop look, which we definitely don't want. Goal is keeping it looking [music]
+[11:28] want. Goal is keeping it looking [music] real. So here's the play. You take your
+[11:31] real. So here's the play. You take your original highdetailed soul cinema
+[11:34] original highdetailed soul cinema [music] shot and your newly edited GPT
+[11:36] [music] shot and your newly edited GPT image version and you pull them both
+[11:38] image version and you pull them both into a photo editor. Any basic editor
+[11:41] into a photo editor. Any basic editor works just fine. Soul shot on top,
+[11:43] works just fine. Soul shot on top, edited version underneath. Mask out the
+[11:46] edited version underneath. Mask out the old outfit on top. The new one [music]
+[11:48] old outfit on top. The new one [music] shows through from below. The face, the
+[11:50] shows through from below. The face, the skin, the background, all from the
+[11:52] skin, the background, all from the original stay. So, only the outfit comes
+[11:55] original stay. So, only the outfit comes from the edit. And lastly, the props.
+[11:57] from the edit. And lastly, the props. The sky dancer, the sneakers, the
+[11:59] The sky dancer, the sneakers, the backpack. They repeat across scenes. So,
+[12:02] backpack. They repeat across scenes. So, each gets a clean reference sheet in
+[12:04] each gets a clean reference sheet in 2.0. No motion twist on these. They're
+[12:07] 2.0. No motion twist on these. They're objects. They don't perform. The prop
+[12:09] objects. They don't perform. The prop sheets enough. That's everything built,
+[12:12] sheets enough. That's everything built, tested, [music] and locked. Now we turn
+[12:15] tested, [music] and locked. Now we turn it into videos.

@@ -1,0 +1,11 @@
+FORMAT: Animation (minimalist text-to-video concept)
+WHAT IT DOES: A 3D-rendered person fights a 2D-drawn character. The shortest prompt in the library, no image input and no setup, just a concept handed to the model to self-direct. Worth trying exactly as written.
+INPUT IMAGES: 0 (text only)
+TOTAL SETTINGS: none stated / Seedance 2.0
+SKELETON: see ../SKELETONS.md (Skeleton 5 — Animation, minimalist variant)
+
+NOT SANITIZED: no blood, franchise, celebrity, or age terms present in the source. Reproduced verbatim.
+
+---
+
+Fight of a 3D person with 2D

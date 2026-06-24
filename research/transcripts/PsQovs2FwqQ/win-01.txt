@@ -1,0 +1,123 @@
+# PsQovs2FwqQ window 01 | 00:00–04:29 | Intro + Transformations (burger, bus) | density=high
+
+[00:00] These videos keep blowing up. Millions
+[00:03] These videos keep blowing up. Millions of views with no cameras and no crews
+[00:05] of views with no cameras and no crews involved. Every single one was made with
+[00:07] involved. Every single one was made with C that's 2.0.
+[00:09] C that's 2.0. Today, I'm showing you how you can do
+[00:10] Today, I'm showing you how you can do the same.
+[00:14] C that's 2.0 is finally alive,
+[00:16] C that's 2.0 is finally alive, exclusively on K Field. I've been
+[00:18] exclusively on K Field. I've been waiting to say that for quite some time
+[00:19] waiting to say that for quite some time now. This is the most anticipated model
+[00:22] now. This is the most anticipated model of the year.
+[00:23] of the year. And the first thing I wanted to do with
+[00:24] And the first thing I wanted to do with it was throw the hardest content at it
+[00:26] it was throw the hardest content at it as possible.
+[00:28] as possible. So, I went out and found the most viral
+[00:30] So, I went out and found the most viral video formats on the internet right now.
+[00:32] video formats on the internet right now. Transformations, monster fights, sword
+[00:35] Transformations, monster fights, sword duels, POV battles, the stuff that
+[00:38] duels, POV battles, the stuff that breaks every other model. Five formats,
+[00:40] breaks every other model. Five formats, and for each one, I'm giving you the
+[00:41] and for each one, I'm giving you the generations, the exact prompts behind
+[00:43] generations, the exact prompts behind them, and some pro tips I picked up
+[00:46] them, and some pro tips I picked up along the way.
+[00:47] along the way. By the end of this video, you'll know
+[00:48] By the end of this video, you'll know exactly how to recreate all of it
+[00:50] exactly how to recreate all of it yourself.
+[00:51] yourself. And one more thing before we start, some
+[00:53] And one more thing before we start, some of the prompts that produce results like
+[00:54] of the prompts that produce results like this are long and complicated. Most
+[00:57] this are long and complicated. Most people don't write that way, and
+[00:58] people don't write that way, and honestly, you shouldn't have to. So, I
+[01:01] honestly, you shouldn't have to. So, I built a cloth skill that does it all for
+[01:02] built a cloth skill that does it all for you. You type in plain English and get a
+[01:05] you. You type in plain English and get a cinematic prompt out.
+[01:06] cinematic prompt out. Link is in the description, completely
+[01:08] Link is in the description, completely free. All right, let's get into it.
+[01:11] free. All right, let's get into it. Format one, transformations.
+[01:14] Format one, transformations. This is the format. If something blew up
+[01:16] This is the format. If something blew up on your feed recently, it's probably one
+[01:17] on your feed recently, it's probably one of these. It follows an abnormal
+[01:20] of these. It follows an abnormal three-act structure. Normal, chaos, back
+[01:23] three-act structure. Normal, chaos, back to normal.
+[01:24] to normal. It could be a girl eating a burger, then
+[01:26] It could be a girl eating a burger, then a monster attacks, and then the girl is
+[01:28] a monster attacks, and then the girl is eating a burger again, completely
+[01:30] eating a burger again, completely unbothered.
+[01:31] unbothered. That's the whole thing. That roller
+[01:32] That's the whole thing. That roller coaster is what makes it all work. You
+[01:35] coaster is what makes it all work. You set up a threat, the viewer braces, and
+[01:37] set up a threat, the viewer braces, and then you cut it with someone picking up
+[01:39] then you cut it with someone picking up a lollipop like nothing happened. It's
+[01:41] a lollipop like nothing happened. It's funny, it's weird, and it's short enough
+[01:43] funny, it's weird, and it's short enough that people watch it multiple times. And
+[01:46] that people watch it multiple times. And that goes a long way for social media
+[01:47] that goes a long way for social media algorithms. I'm going to show you two
+[01:49] algorithms. I'm going to show you two transformations. For each one, I'll run
+[01:51] transformations. For each one, I'll run a side-by-side, image to video and text
+[01:53] a side-by-side, image to video and text to video, so that you can see exactly
+[01:55] to video, so that you can see exactly what you're trading off between the two
+[01:56] what you're trading off between the two of them. All right, The first one is
+[01:58] of them. All right, The first one is image to video. I generated the
+[02:00] image to video. I generated the pink-haired girl, the location, the
+[02:02] pink-haired girl, the location, the secondary character, and the monster
+[02:05] secondary character, and the monster separately in Soul Cinema.
+[02:07] separately in Soul Cinema. Then, I uploaded everything to Claude
+[02:08] Then, I uploaded everything to Claude and sent this.
+[02:10] and sent this. Enhance this prompt. The pink-haired
+[02:12] Enhance this prompt. The pink-haired girl turns into a monster,
+[02:14] girl turns into a monster, eats the girl running by, and turns back
+[02:16] eats the girl running by, and turns back into herself, and continues eating the
+[02:18] into herself, and continues eating the burger.
+[02:19] burger. And my Claude skill is running in the
+[02:20] And my Claude skill is running in the background.
+[02:36] All right, there we go.
+[02:38] All right, there we go. Left is image to video, and right is
+[02:40] Left is image to video, and right is pure text to video.
+[02:42] pure text to video. Same scene, but no Soul Cinema assets.
+[02:45] Same scene, but no Soul Cinema assets. For a one-off viral video, both work.
+[02:48] For a one-off viral video, both work. But if you want a recurring character,
+[02:50] But if you want a recurring character, image to video is definitely worth the
+[02:51] image to video is definitely worth the extra steps.
+[02:53] extra steps. Oh, and here's a pro tip. For monsters
+[02:55] Oh, and here's a pro tip. For monsters and anything that's supposed to feel
+[02:57] and anything that's supposed to feel real, if the skin looks too smooth and
+[03:00] real, if the skin looks too smooth and plasticky, add no 3D, no cartoon, no VFX
+[03:05] plasticky, add no 3D, no cartoon, no VFX to the prompt. This forces Seederns into
+[03:07] to the prompt. This forces Seederns into ultrarealism.
+[03:08] ultrarealism. All right. And for the second one, I
+[03:10] All right. And for the second one, I have an image for the main character,
+[03:12] have an image for the main character, the bus, and the monster.
+[03:14] the bus, and the monster. The prompts and the images will be left
+[03:15] The prompts and the images will be left in the description if you want to try
+[03:17] in the description if you want to try them out yourself.
+[03:18] them out yourself. I want the bus to be attacked by the
+[03:20] I want the bus to be attacked by the monster, then the girl climbs out the
+[03:23] monster, then the girl climbs out the window, gets on the roof, defeats the
+[03:25] window, gets on the roof, defeats the monster, and then gets back in like
+[03:27] monster, and then gets back in like nothing happened.
+[03:28] nothing happened. I got Claude to enhance that idea, and
+[03:31] I got Claude to enhance that idea, and then just popped it into Seederns, and
+[03:33] then just popped it into Seederns, and here's what we got.
+[03:49] Oh, yeah. We We the full sequence.
+[03:52] Oh, yeah. We We the full sequence. Kaiju attacks outside, she climbs out,
+[03:55] Kaiju attacks outside, she climbs out, transforms, destroys it, and then
+[03:58] transforms, destroys it, and then gets back in with her headphones on.
+[04:00] gets back in with her headphones on. I love the reaction of the passengers in
+[04:01] I love the reaction of the passengers in the background.
+[04:03] the background. It makes our character look so
+[04:04] It makes our character look so nonchalant and badass.
+[04:07] nonchalant and badass. One thing I really like about SD nuns is
+[04:09] One thing I really like about SD nuns is that it's fantastic at adding genre
+[04:11] that it's fantastic at adding genre appropriate details on its own. For
+[04:13] appropriate details on its own. For example, if you're doing a comedy scene,
+[04:15] example, if you're doing a comedy scene, write out a visual gag in the
+[04:16] write out a visual gag in the background, and it will invent one
+[04:18] background, and it will invent one without you describing it.
+[04:20] without you describing it. Okay, transformation's done, but the
+[04:23] Okay, transformation's done, but the next format
+[04:24] next format is even more rewatchable, and it's a lot
+[04:26] is even more rewatchable, and it's a lot more personal.
+[04:28] more personal. Format two, orbs.

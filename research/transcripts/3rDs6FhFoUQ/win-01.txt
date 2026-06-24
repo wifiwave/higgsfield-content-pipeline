@@ -1,0 +1,115 @@
+# 3rDs6FhFoUQ window 01 | 00:00–04:31 | Finished ad + 3-step overview + Stage1 product sheet (GPT Image 2.0) + hero (Soul Cinema) | density=high
+
+[00:06] Well, you're begging me to stay, but
+[00:08] Well, you're begging me to stay, but [music] I'm going my own
+[00:11] [music] I'm going my own looking cloud away. I [music] won't even
+[00:15] looking cloud away. I [music] won't even roll the dice so that you can't blame me
+[00:17] roll the dice so that you can't blame me twice. No blame. Who do you think I am?
+[00:21] twice. No blame. Who do you think I am? Well, I'm going [music] to take my own
+[00:23] Well, I'm going [music] to take my own road.
+[00:25] road. I'm sorry, baby. You can't go. [music]
+[00:28] I'm sorry, baby. You can't go. [music] Got to hit the ground running.
+[00:34] &gt;&gt; I'm on my way.
+[00:37] &gt;&gt; I'm on my way. &gt;&gt; Where the hell have you been?
+[00:39] &gt;&gt; Where the hell have you been? &gt;&gt; This is the third time this weekend
+[00:42] &gt;&gt; This is the third time this weekend in here whenever.
+[00:54] &gt;&gt; Hi, I'm Adil. What you just watched is
+[00:56] &gt;&gt; Hi, I'm Adil. What you just watched is the full commercial I made completely
+[00:58] the full commercial I made completely with AI on this laptop. And [music]
+[01:00] with AI on this laptop. And [music] here's why you'll want to stick around.
+[01:02] here's why you'll want to stick around. By the end of this video, you'll be able
+[01:03] By the end of this video, you'll be able to make one of these yourself for your
+[01:05] to make one of these yourself for your product, your brand, or just an idea
+[01:07] product, your brand, or just an idea you've been sitting on for years.
+[01:09] you've been sitting on for years. [music] A real cinematic ad. And
+[01:11] [music] A real cinematic ad. And honestly, it's way simpler than it
+[01:13] honestly, it's way simpler than it looks. [music] And the skill that built
+[01:15] looks. [music] And the skill that built the whole thing free in the description.
+[01:17] the whole thing free in the description. You walk away with everything I use
+[01:19] You walk away with everything I use here. It's three simple steps. Step one,
+[01:22] here. It's three simple steps. Step one, the assets, product, characters, [music]
+[01:24] the assets, product, characters, [music] locations, props, install cinema and GPT
+[01:27] locations, props, install cinema and GPT image 2.0. Step two, the cloth skill
+[01:30] image 2.0. Step two, the cloth skill that turns your [music] story into
+[01:32] that turns your [music] story into prompts. Step three, generating the
+[01:34] prompts. Step three, generating the scenes in CS 2.0, all inside Kixel AI.
+[01:37] scenes in CS 2.0, all inside Kixel AI. All right, let's get right into it.
+[01:40] All right, let's get right into it. Stage one, creating the assets.
+[01:44] Stage one, creating the assets. Here's how we'll [music] do this. I'm
+[01:46] Here's how we'll [music] do this. I'm going to generate different options for
+[01:47] going to generate different options for the characters and the locations, test
+[01:49] the characters and the locations, test them, and lock [music] the ones that
+[01:51] them, and lock [music] the ones that perform best. You will see why this
+[01:53] perform best. You will see why this matters later. But before we generate
+[01:55] matters later. But before we generate anything, we have to get organized.
+[01:57] anything, we have to get organized. You're about [music] to make a ton of
+[01:58] You're about [music] to make a ton of files, and if they're scattered
+[02:00] files, and if they're scattered everywhere, you'll waste half your day
+[02:02] everywhere, you'll waste half your day digging through the images mid-edit.
+[02:04] digging through the images mid-edit. I've got one image of the headphones,
+[02:06] I've got one image of the headphones, [music] and one isn't enough. The model
+[02:08] [music] and one isn't enough. The model needs to see them from every angle, or
+[02:11] needs to see them from every angle, or it'll hallucinate halfway through a
+[02:12] it'll hallucinate halfway through a scene. So, I'm going to drop my image
+[02:15] scene. So, I'm going to drop my image into GPD image 2.0. This is the best
+[02:18] into GPD image 2.0. This is the best model right now for [music] product
+[02:19] model right now for [music] product editing. And I'm going to ask for a
+[02:21] editing. And I'm going to ask for a clean product sheet. So, I'm just saying
+[02:23] clean product sheet. So, I'm just saying make a product sheet with front [music]
+[02:25] make a product sheet with front [music] and 3/4 perspective use of the
+[02:28] and 3/4 perspective use of the headphones from image one. And [music]
+[02:30] headphones from image one. And [music] I'm attaching the image. All right, we
+[02:33] I'm attaching the image. All right, we got our product sheet. Now, Cedus
+[02:35] got our product sheet. Now, Cedus [music] knows the product from all
+[02:36] [music] knows the product from all different sides. My story has one main
+[02:39] different sides. My story has one main character, one guy, and he's in every
+[02:41] character, one guy, and he's in every single scene. the kitchen, the stadium,
+[02:43] single scene. the kitchen, the stadium, the street, [music] even the office.
+[02:45] the street, [music] even the office. Headphones on the whole time, always
+[02:47] Headphones on the whole time, always locked into the music. So, to bring this
+[02:49] locked into the music. So, to bring this whole thing to life, I need to [music]
+[02:51] whole thing to life, I need to [music] build his character sheet, plus all the
+[02:53] build his character sheet, plus all the locations and all the props. Let's start
+[02:56] locations and all the props. Let's start with him. So, for the hero, I'm using
+[02:59] with him. So, for the hero, I'm using Soul Cinema. This is the best model for
+[03:02] Soul Cinema. This is the best model for photorealistic looks. I'm going to go
+[03:04] photorealistic looks. I'm going to go over to Claude and ask for character
+[03:06] over to Claude and ask for character sheet. And we're saying, create a prompt
+[03:09] sheet. And we're saying, create a prompt for a character sheet of a young man
+[03:11] for a character sheet of a young man with an expressive face, two panels,
+[03:14] with an expressive face, two panels, [music] closeup and full body, front and
+[03:17] [music] closeup and full body, front and back on a gray background. I'm using
+[03:19] back on a gray background. I'm using Claude because it writes the whole
+[03:20] Claude because it writes the whole detail prompt for me. And here's [music]
+[03:22] detail prompt for me. And here's [music] the point. The close-up gives the model
+[03:24] the point. The close-up gives the model the exact face to log onto, and the full
+[03:27] the exact face to log onto, and the full body gives its [music] height and the
+[03:28] body gives its [music] height and the build. One clean reference for exactly
+[03:31] build. One clean reference for exactly who the guy is right from the start.
+[03:33] who the guy is right from the start. Also, the gray background is very
+[03:35] Also, the gray background is very important. We found [music] that the win
+[03:37] important. We found [music] that the win rate is just way higher on gray because
+[03:40] rate is just way higher on gray because there's zero background clutter
+[03:42] there's zero background clutter competing with a character. More of what
+[03:44] competing with a character. More of what you generate comes back [music] usable.
+[03:46] you generate comes back [music] usable. Eight images cost only one credit in
+[03:48] Eight images cost only one credit in Soul Cinema. So, I go wild, run a bunch
+[03:51] Soul Cinema. So, I go wild, run a bunch of batches, and scroll until the face
+[03:53] of batches, and scroll until the face stops me. And [music] here's a very
+[03:55] stops me. And [music] here's a very important tip. Don't pick just one. Grab
+[03:57] important tip. Don't pick just one. Grab a couple you like and test them. Why?
+[04:00] a couple you like and test them. Why? Because a face that looks great as a
+[04:02] Because a face that looks great as a still [music] might fall apart the
+[04:04] still [music] might fall apart the moment it moves. and I won't know which
+[04:06] moment it moves. and I won't know which one holds up until I test them. [music]
+[04:08] one holds up until I test them. [music] So, I'm going to keep these two and
+[04:10] So, I'm going to keep these two and decide later with actual footage. For
+[04:12] decide later with actual footage. For now, I drag both onto my canvas. Quick
+[04:15] now, I drag both onto my canvas. Quick note on the canvas since I'm using it
+[04:17] note on the canvas since I'm using it the whole time. It's basically just my
+[04:19] the whole time. It's basically just my workspace. I lay every candidate side by
+[04:22] workspace. I lay every candidate side by side, compare them, and drag the winner
+[04:24] side, compare them, and drag the winner to the top to lock it. Everything is
+[04:26] to the top to lock it. Everything is right there in the view, so nothing
+[04:28] right there in the view, so nothing [music] gets lost. Let's move on to the
+[04:30] [music] gets lost. Let's move on to the next asset. The hero is the one that has

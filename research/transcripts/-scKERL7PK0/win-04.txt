@@ -1,0 +1,251 @@
+# -scKERL7PK0 window 04 | 13:01–25:01 | Set Refinement & Set Dressing | density=high
+
+[13:03] do some more adjustments. Um, I want the front wall
+[13:05] front wall to be red, the couch blue. Um,
+[13:13] to be red, the couch blue. Um, and maybe [music] let's change the
+[13:14] and maybe [music] let's change the fridge to yellow.
+[13:16] fridge to yellow. The fridge,
+[13:23] yellow. Um,
+[13:26] colder.
+[13:27] colder. Um,
+[13:29] Um, light
+[13:31] light atmospheric
+[13:35] haze.
+[13:40] And here's a new prompt. Let's try
+[13:41] And here's a new prompt. Let's try running it again.
+[13:49] All right, let's see what we got. We're
+[13:52] All right, let's see what we got. We're making some progress here, except
+[13:54] making some progress here, except [music] we lost the hallway again. So,
+[13:56] [music] we lost the hallway again. So, we're going to have to tweak that. Ooh,
+[13:59] we're going to have to tweak that. Ooh, this one has the best lighting so far.
+[14:02] this one has the best lighting so far. Uh, we just have to bring back the
+[14:03] Uh, we just have to bring back the hallway.
+[14:05] hallway. This wall looks a little empty, so maybe
+[14:07] This wall looks a little empty, so maybe I'll add a couple posters here as well.
+[14:10] I'll add a couple posters here as well. Um the floor too.
+[14:13] Um the floor too. Yeah, it's a little boring. So maybe the
+[14:15] Yeah, it's a little boring. So maybe the carpet. Yeah, carpet should do it. Um so
+[14:20] carpet. Yeah, carpet should do it. Um so you lost the hallway.
+[14:24] you lost the hallway. Um on the right side
+[14:27] Um on the right side also add carpet
+[14:31] also add carpet under the table and the couch.
+[14:37] and add
+[14:40] and add just a couple posters
+[14:45] and the wall on the left
+[14:49] and the wall on the left between the windows.
+[14:54] All right. Now, we're going to take this
+[14:55] All right. Now, we're going to take this new prompt, bring it back to Nana Banana
+[14:57] new prompt, bring it back to Nana Banana Pro, paste it in, and run another batch.
+[15:02] Pro, paste it in, and run another batch. Now, you might have noticed that I'm not
+[15:04] Now, you might have noticed that I'm not even reading these prompts. The main
+[15:06] even reading these prompts. The main reason is that they're pretty long. So,
+[15:08] reason is that they're pretty long. So, it would have taken forever to go
+[15:09] it would have taken forever to go through them and [music] make sure that
+[15:11] through them and [music] make sure that I got all the details right. It's easier
+[15:13] I got all the details right. It's easier to just batch a couple images. And if
+[15:15] to just batch a couple images. And if there are any parts I don't like, I'm
+[15:17] there are any parts I don't like, I'm just going to ask Claude to fix those. I
+[15:18] just going to ask Claude to fix those. I can already tell that we're going to
+[15:19] can already tell that we're going to have to tweak the prompt again. We lost
+[15:21] have to tweak the prompt again. We lost all the posters here. I'm not a big fan
+[15:23] all the posters here. I'm not a big fan of this arc on the hallway. Uh the
+[15:27] of this arc on the hallway. Uh the lighting was definitely better on this
+[15:29] lighting was definitely better on this one. Um
+[15:33] one. Um let's [music] see here.
+[15:34] let's [music] see here. Okay, that's a no. This one's not bad,
+[15:38] Okay, that's a no. This one's not bad, but it painted this wall as well, which
+[15:40] but it painted this wall as well, which we [music] don't want.
+[15:43] we [music] don't want. Okay, you know what? Let's go back to
+[15:44] Okay, you know what? Let's go back to the cloud and say edit the previous
+[15:50] the cloud and say edit the previous prompt again. So, now we're going to be
+[15:52] prompt again. So, now we're going to be working with this one. Uh, let's ask it
+[15:55] working with this one. Uh, let's ask it to bring the hallway again.
+[15:58] to bring the hallway again. Add a hallway
+[16:00] Add a hallway on the right side.
+[16:04] Two doors on the left,
+[16:07] Two doors on the left, three doors
+[16:10] three doors on the right along the hallway.
+[16:17] We want to add some posters here. So,
+[16:21] We want to add some posters here. So, add a couple posters
+[16:24] add a couple posters on the wall on the left
+[16:28] on the wall on the left between
+[16:30] between the windows.
+[16:33] Let's also add some curtains by the
+[16:36] Let's also add some curtains by the windows over here.
+[16:40] Add [music] really small
+[16:43] Add [music] really small curtains
+[16:45] curtains on each window.
+[16:49] on each window. Am I forgetting something? Find the rug.
+[16:53] Am I forgetting something? Find the rug. Add a gray rug under the table and the
+[16:59] Add a gray rug under the table and the couch.
+[17:04] and keep the rest the same.
+[17:07] and keep the rest the same. Let's try that.
+[17:09] Let's try that. All right, let's try this new prompt.
+[17:12] All right, let's try this new prompt. This is the closest image so far to what
+[17:14] This is the closest image so far to what I have in mind for the final room. So,
+[17:16] I have in mind for the final room. So, if this prompt doesn't work, we might
+[17:17] if this prompt doesn't work, we might have to bring this to GPT image and edit
+[17:20] have to bring this to GPT image and edit this. [music] Uh, but first, let's see
+[17:21] this. [music] Uh, but first, let's see what we get. Actually, I think we're
+[17:23] what we get. Actually, I think we're getting pretty close here, too. Uh, my
+[17:26] getting pretty close here, too. Uh, my only issues are again [music] the arc on
+[17:28] only issues are again [music] the arc on the hallway. Uh, we need to bring back
+[17:30] the hallway. Uh, we need to bring back the posters.
+[17:32] the posters. The windows aren't bad. I like the new
+[17:35] The windows aren't bad. I like the new rug. And I think the hallway needs to be
+[17:37] rug. And I think the hallway needs to be a little darker. Uh, so let's try
+[17:39] a little darker. Uh, so let's try editing this prompt now. I want the
+[17:41] editing this prompt now. I want the hallway.
+[17:45] Are they all this wide?
+[17:48] Are they all this wide? More narrow. Um,
+[17:51] More narrow. Um, and [music] up to the ceiling
+[17:55] and [music] up to the ceiling without the arc
+[17:58] without the arc on the front wall.
+[18:01] on the front wall. Add the posters.
+[18:08] The hallway
+[18:11] The hallway should be darker.
+[18:14] should be darker. Um,
+[18:18] I don't like the curtains halfway. So,
+[18:20] I don't like the curtains halfway. So, let's also ask. And the curtains
+[18:25] let's also ask. And the curtains should be full length.
+[18:29] should be full length. Now, we're going to take this new
+[18:30] Now, we're going to take this new prompt, try running it again. So, back
+[18:32] prompt, try running it again. So, back in Dab Banana Pro, [music] going to do
+[18:34] in Dab Banana Pro, [music] going to do another batch. We are doing a lot better
+[18:37] another batch. We are doing a lot better already from where we started. Uh, like
+[18:39] already from where we started. Uh, like take this image for example. Looks very
+[18:42] take this image for example. Looks very plasticky. The textures are off. The
+[18:44] plasticky. The textures are off. The layout is wrong. And [music]
+[18:46] layout is wrong. And [music] compared to even this one or
+[18:51] compared to even this one or this one, the light already feels a lot
+[18:54] this one, the light already feels a lot more [music] viby and moody. So, this is
+[18:57] more [music] viby and moody. So, this is exactly what we're looking for. All
+[18:58] exactly what we're looking for. All right. And here are the new four images.
+[19:01] right. And here are the new four images. I think we're getting pretty close. I
+[19:04] I think we're getting pretty close. I like this one much better already.
+[19:08] like this one much better already. Okay. Now, let's make our edits on this
+[19:10] Okay. Now, let's make our edits on this image. So, I'm going to download this.
+[19:14] image. So, I'm going to download this. I'm going to name it apartment one. Now,
+[19:18] I'm going to name it apartment one. Now, I'm going to bring it over to Claude
+[19:20] I'm going to bring it over to Claude and say we'll be editing this image.
+[19:25] and say we'll be editing this image. So, what do I not like about it? It
+[19:28] So, what do I not like about it? It looks a little too new for an old lived
+[19:31] looks a little too new for an old lived in apartment. So, we need to make it a
+[19:33] in apartment. So, we need to make it a little older. Uh maybe let's add some
+[19:38] little older. Uh maybe let's add some add some [music]
+[19:40] um revealed pipes on the ceiling
+[19:46] um revealed pipes on the ceiling to make it
+[19:48] to make it look lived in.
+[19:52] look lived in. Um
+[19:53] Um it's still too bright outside.
+[19:56] it's still too bright outside. It's darker outside. And let's make it
+[19:59] It's darker outside. And let's make it grungier. So, um, atmospheric
+[20:06] haze,
+[20:08] haze, um, film grain.
+[20:11] um, film grain. Let's add some shadow depth to make the
+[20:13] Let's add some shadow depth to make the composition more interesting. So, we're
+[20:15] composition more interesting. So, we're going to crush these blacks. Um, it
+[20:17] going to crush these blacks. Um, it might just work if I say crush the
+[20:19] might just work if I say crush the blacks.
+[20:20] blacks. To add shadow depth,
+[20:23] To add shadow depth, give me the prompt for this edit.
+[20:27] give me the prompt for this edit. the image will be attached
+[20:31] the image will be attached as reference.
+[20:33] as reference. All right. Now, I'm going to take this
+[20:34] All right. Now, I'm going to take this edit prompt back in Kicksfield. I'm
+[20:37] edit prompt back in Kicksfield. I'm going to drag in this image and paste in
+[20:40] going to drag in this image and paste in that prompt.
+[20:42] that prompt. I'm going to try generating a Nanaban
+[20:44] I'm going to try generating a Nanaban Pro and also in GBT image 2.0. It does
+[20:47] Pro and also in GBT image 2.0. It does pretty well with edits. [music] So,
+[20:48] pretty well with edits. [music] So, let's see how it does here.
+[20:52] let's see how it does here. Oh, I only did a batch of one. So let's
+[20:54] Oh, I only did a batch of one. So let's do three more and then change it to
+[20:57] do three more and then change it to four. I prefer working in batches of
+[20:59] four. I prefer working in batches of four. Uh that way in a single row I have
+[21:02] four. Uh that way in a single row I have the exact same prompt. All right. So
+[21:04] the exact same prompt. All right. So over here we have the N of another pro
+[21:05] over here we have the N of another pro images.
+[21:08] images. And these are GPT image 2. Okay. I think
+[21:11] And these are GPT image 2. Okay. I think with GPT image uh the picture looks a
+[21:13] with GPT image uh the picture looks a little too dark for me.
+[21:16] little too dark for me. These aren't terrible,
+[21:18] These aren't terrible, but but I definitely don't like the
+[21:21] but but I definitely don't like the pipes here. Uh, so we're going to have
+[21:23] pipes here. Uh, so we're going to have to move those maybe along the [music]
+[21:24] to move those maybe along the [music] ceiling over here. I want to push the
+[21:27] ceiling over here. I want to push the fridge further in instead of the stove
+[21:30] fridge further in instead of the stove over here. And also, let's add some lore
+[21:32] over here. And also, let's add some lore to the room. Uh, since it's their
+[21:34] to the room. Uh, since it's their apartment, they are skaters. So, maybe
+[21:36] apartment, they are skaters. So, maybe add a skateboard here. Um, [music] back
+[21:39] add a skateboard here. Um, [music] back in Claude. Let's make those edits. So,
+[21:42] in Claude. Let's make those edits. So, add a skateboard [music]
+[21:46] to the left of the couch. Place the
+[21:50] to the left of the couch. Place the fridge
+[21:52] fridge instead of the stove and make the pipes
+[21:59] thinner and running.
+[22:03] thinner and running. Wait, that was horizontally, right?
+[22:09] Yeah. [music] So, those are horizontal.
+[22:11] Yeah. [music] So, those are horizontal. Let's do vertical.
+[22:13] Let's do vertical. Vertically
+[22:16] Vertically on the right hand side.
+[22:20] All right. The prompt that it gave us is
+[22:22] All right. The prompt that it gave us is a new edit on this image. So, I'm going
+[22:25] a new edit on this image. So, I'm going to copy this. Uh, pick the one that I
+[22:28] to copy this. Uh, pick the one that I like the most. [music] It's probably
+[22:29] like the most. [music] It's probably going to be one of the Nano Banana Pro
+[22:31] going to be one of the Nano Banana Pro ones.
+[22:36] Maybe this one.
+[22:39] Maybe this one. Let's bring that over.
+[22:42] Let's bring that over. I'm going to paste the prompt and hit
+[22:43] I'm going to paste the prompt and hit generate.
+[22:54] All right. And here's our new room.
+[22:56] All right. And here's our new room. Okay. The pipes should have been on the
+[22:58] Okay. The pipes should have been on the ceiling, so we're going to have to fix
+[22:59] ceiling, so we're going to have to fix that. The skateboard, I think I want it
+[23:02] that. The skateboard, I think I want it on the wall and not on the couch. It
+[23:04] on the wall and not on the couch. It kind of stands out a little too much
+[23:07] kind of stands out a little too much here. Um, [music]
+[23:09] here. Um, [music] overall, the composition is not bad,
+[23:11] overall, the composition is not bad, though. Yeah, let's make those edits.
+[23:14] though. Yeah, let's make those edits. Uh, [music]
+[23:14] Uh, [music] I don't want to keep editing the same
+[23:16] I don't want to keep editing the same picture over and over again because
+[23:17] picture over and over again because we're going to keep losing little
+[23:18] we're going to keep losing little details as we do so. So, I'd prefer to
+[23:21] details as we do so. So, I'd prefer to edit the previous image. So, in cloud
+[23:24] edit the previous image. So, in cloud I'm going to say [music]
+[23:26] I'm going to say [music] um edit the previous
+[23:30] um edit the previous image again.
+[23:32] image again. Um, the skateboard [music]
+[23:38] should be leaning against the wall.
+[23:43] should be leaning against the wall. and not the couch.
+[23:46] and not the couch. The pipes
+[23:50] should be on the ceiling
+[23:55] and not the wall.
+[23:57] and not the wall. And I didn't move the fridge. So, we'll
+[23:59] And I didn't move the fridge. So, we'll have to reiterate that and
+[24:05] swap the fridge
+[24:08] swap the fridge with a stove.
+[24:11] further down.
+[24:13] further down. It ended up giving us a prompt to edit
+[24:15] It ended up giving us a prompt to edit the last image. So, I guess I'm just
+[24:17] the last image. So, I guess I'm just going to go with it. [music] Um, so the
+[24:19] going to go with it. [music] Um, so the one I liked the most was this one. Get
+[24:22] one I liked the most was this one. Get rid of that.
+[24:24] rid of that. All right. These are new images.
+[24:27] All right. These are new images. I think because we keep making more and
+[24:29] I think because we keep making more and more edits, [music] it's having a hard
+[24:32] more edits, [music] it's having a hard time understanding uh the spatial
+[24:34] time understanding uh the spatial layout. Like, I'm trying to place the
+[24:35] layout. Like, I'm trying to place the skateboard on the left, but it's just
+[24:37] skateboard on the left, but it's just refusing to do that. And the pipes
+[24:39] refusing to do that. And the pipes should be running along the ceiling um
+[24:42] should be running along the ceiling um above the hallway here. It did move the
+[24:45] above the hallway here. It did move the fridge, which is nice. Also, the color
+[24:48] fridge, which is nice. Also, the color way
+[24:49] way looks a little bit plasticky. I want
+[24:53] looks a little bit plasticky. I want [music] like colder greenish color, if
+[24:56] [music] like colder greenish color, if that makes sense. So, I think instead of
+[24:59] that makes sense. So, I think instead of editing and iterating on the same image,

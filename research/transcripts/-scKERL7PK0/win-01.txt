@@ -1,0 +1,156 @@
+# -scKERL7PK0 window 01 | 00:00–05:27 | Intro + Plot + Building the Shot List in Claude | density=high
+
+[00:00] We're presenting a full feature film in
+[00:02] We're presenting a full feature film in can [music] in less than a month. 80
+[00:04] can [music] in less than a month. 80 minutes long, fully AI generated. Now,
+[00:07] minutes long, fully AI generated. Now, the issue [music]
+[00:08] the issue [music] is that we don't have the film yet. But
+[00:10] is that we don't have the film yet. But what we do have is 10 million credits, a
+[00:12] what we do have is 10 million credits, a team of 15 people, [music] 14 days, and
+[00:15] team of 15 people, [music] 14 days, and no clip will make it. Welcome to episode
+[00:18] no clip will make it. Welcome to episode 2.
+[00:21] [music]
+[00:22] [music] Hi, I'm Adil. If you're new here, here's
+[00:24] Hi, I'm Adil. If you're new here, here's what's happening. We're making the
+[00:26] what's happening. We're making the [music] first fully AI generated feature
+[00:29] [music] first fully AI generated feature film. It premieres a can in less than a
+[00:31] film. It premieres a can in less than a month and we have 14 days to finish the
+[00:33] month and we have 14 days to finish the whole thing. [music] We started with 10
+[00:34] whole thing. [music] We started with 10 million credits and we have 15 people on
+[00:36] million credits and we have 15 people on the team. If you want to know what
+[00:38] the team. If you want to know what happened in the first [music] episode,
+[00:39] happened in the first [music] episode, check it out right here. Today is day
+[00:41] check it out right here. Today is day four and today's going to be a little
+[00:43] four and today's going to be a little different. I'll be honest with you, in
+[00:45] different. I'll be honest with you, in my videos [music] on YouTube, I usually
+[00:46] my videos [music] on YouTube, I usually get everything right basically first try
+[00:48] get everything right basically first try with the magic of editing. That's done
+[00:50] with the magic of editing. That's done to keep the video [music] tight and easy
+[00:52] to keep the video [music] tight and easy to digest. But today, you're going to
+[00:54] to digest. But today, you're going to see the entire process start to finish.
+[00:56] see the entire process start to finish. No cuts to finish shot. No. And here's
+[00:59] No cuts to finish shot. No. And here's the one I prepared earlier. I'm going to
+[01:01] the one I prepared earlier. I'm going to fail like a lot. But most importantly,
+[01:03] fail like a lot. But most importantly, I'm going to teach you the exact
+[01:04] I'm going to teach you the exact frameworks I use to turn those failures
+[01:06] frameworks I use to turn those failures into cinematic shots. So good, [music]
+[01:08] into cinematic shots. So good, [music] they might premiere a can someday.
+[01:11] they might premiere a can someday. Specifically, here's what's happening
+[01:12] Specifically, here's what's happening today. I'm generating scenes 21 [music]
+[01:14] today. I'm generating scenes 21 [music] and 23. My co-workers working on scene
+[01:17] and 23. My co-workers working on scene 22. And by the end of this episode, what
+[01:19] 22. And by the end of this episode, what I make has to get the director's
+[01:21] I make has to get the director's approval or it doesn't make the film.
+[01:23] approval or it doesn't make the film. &gt;&gt; [music]
+[01:23] &gt;&gt; [music] &gt;&gt; You'll learn how to create locations,
+[01:25] &gt;&gt; You'll learn how to create locations, props, and how to bring all of it to
+[01:27] props, and how to bring all of it to life with Cedus 2.0. You'll also learn
+[01:29] life with Cedus 2.0. You'll also learn how to tell slop from cinema, which
+[01:32] how to tell slop from cinema, which sounds obvious, but I learned the hard
+[01:34] sounds obvious, but I learned the hard way. It's not. And at the very end, I'll
+[01:36] way. It's not. And at the very end, I'll show [music] you exactly where we are in
+[01:38] show [music] you exactly where we are in terms of credits and exactly how much
+[01:40] terms of credits and exactly how much usable footage we've actually built
+[01:42] usable footage we've actually built across the whole team in 4 days. Let's
+[01:44] across the whole team in 4 days. Let's get into it. All right, so the first
+[01:47] get into it. All right, so the first thing we're going to need is [music] the
+[01:48] thing we're going to need is [music] the script for scenes 21 and 23. So, we're
+[01:51] script for scenes 21 and 23. So, we're going to start with the script. Here I
+[01:52] going to start with the script. Here I have the script for scenes 21 through
+[01:54] have the script for scenes 21 through 23. I've cut the rest out as to not
+[01:56] 23. I've cut the rest out as to not spoil the whole plot this earlier on.
+[01:59] spoil the whole plot this earlier on. Today we'll be working on the scenes
+[02:00] Today we'll be working on the scenes [music]
+[02:00] [music] 21 and 23. And my coworker will be
+[02:04] 21 and 23. And my coworker will be handling scene 22. Now I know it sounds
+[02:07] handling scene 22. Now I know it sounds like very little text, but promise you
+[02:10] like very little text, but promise you it's going to take quite a bit of time
+[02:11] it's going to take quite a bit of time to complete. So brace yourselves. So for
+[02:14] to complete. So brace yourselves. So for context, these scenes will take place
+[02:15] context, these scenes will take place after the first episode. So if you
+[02:17] after the first episode. So if you haven't seen it yet, go check it out
+[02:18] haven't seen it yet, go check it out here first. And here's what's happening.
+[02:20] here first. And here's what's happening. In the last scene of episode 1, Lulu
+[02:22] In the last scene of episode 1, Lulu [music] gets taken away. Now, here we
+[02:24] [music] gets taken away. Now, here we have Roko back in their old apartment
+[02:26] have Roko back in their old apartment reminiscing about their past. Uh he
+[02:29] reminiscing about their past. Uh he walks in, looks around the room. There's
+[02:31] walks in, looks around the room. There's a bunch of pictures of the whole crew uh
+[02:34] a bunch of pictures of the whole crew uh goofing around in the past [music] and
+[02:36] goofing around in the past [music] and then we get the flashback scenes from
+[02:39] then we get the flashback scenes from the past and then closing of Ro upset in
+[02:43] the past and then closing of Ro upset in the [music] same room. Um he breaks down
+[02:46] the [music] same room. Um he breaks down and starts crying. It's a very emotional
+[02:48] and starts crying. It's a very emotional moment. So, it's very important for us
+[02:49] moment. So, it's very important for us to land this because we have to convey
+[02:51] to land this because we have to convey to the viewers that they aren't just
+[02:53] to the viewers that they aren't just friends, they're family. Now, to get
+[02:55] friends, they're family. Now, to get started, we're going to head over to
+[02:56] started, we're going to head over to Claude and upload a custom skill. So,
+[02:58] Claude and upload a custom skill. So, here, click customize. Create new
+[03:00] here, click customize. Create new skills. Click this plus button. Upload a
+[03:04] skills. Click this plus button. Upload a skill and drag and drop this zip file,
+[03:07] skill and drag and drop this zip file, which I left in the caption. This is a
+[03:09] which I left in the caption. This is a custom skill that our directors build.
+[03:10] custom skill that our directors build. It has pretty much all the knowledge
+[03:11] It has pretty much all the knowledge that they've acquired throughout the
+[03:13] that they've acquired throughout the series. [music] And to use it in a new
+[03:16] series. [music] And to use it in a new chat, we're just going to invoke it. So,
+[03:18] chat, we're just going to invoke it. So, short list builder. Next, we need to
+[03:20] short list builder. Next, we need to upload
+[03:22] upload the script for scenes that we're working
+[03:24] the script for scenes that we're working on. Now, I'm going to give it context.
+[03:26] on. Now, I'm going to give it context. Um, I want a shot list for scenes
+[03:31] Um, I want a shot list for scenes 21 and 23.
+[03:33] 21 and 23. Um, skip 22.
+[03:38] And next, we're going to head over to
+[03:39] And next, we're going to head over to our canvas, which has all of our assets,
+[03:41] our canvas, which has all of our assets, our locations, characters, and over here
+[03:44] our locations, characters, and over here we have the style prefix. So this is
+[03:45] we have the style prefix. So this is going to define the style, lighting,
+[03:47] going to define the style, lighting, color, uh composition, audio. These are
+[03:51] color, uh composition, audio. These are all very important especially when
+[03:53] all very important especially when working in a big team. Uh so 15 people
+[03:55] working in a big team. Uh so 15 people generating the same film. We have to
+[03:56] generating the same film. We have to make sure that everything stays
+[03:57] make sure that everything stays consistent and the style prefer lets us
+[03:59] consistent and the style prefer lets us do just that. Uh one of the most
+[04:01] do just that. Uh one of the most important parts here is lighting. So
+[04:04] important parts here is lighting. So natural light only, uh key light coming
+[04:06] natural light only, uh key light coming from sky and windows only. And also
+[04:08] from sky and windows only. And also audio. When generating with Cance 2.0,
+[04:11] audio. When generating with Cance 2.0, you only get one audio track. And if
+[04:12] you only get one audio track. And if your characters are speaking, uh,
+[04:14] your characters are speaking, uh, sometimes students has a tendency,
+[04:16] sometimes students has a tendency, especially in emotional moments, to add
+[04:18] especially in emotional moments, to add music. And in post-production, it's
+[04:20] music. And in post-production, it's really difficult to separate those audio
+[04:21] really difficult to separate those audio tracks. So, it's important that we tell
+[04:23] tracks. So, it's important that we tell it to only add environmental sound
+[04:25] it to only add environmental sound effects, no music, no subtitles. We'll
+[04:28] effects, no music, no subtitles. We'll be adding our own music when we edit the
+[04:30] be adding our own music when we edit the full film. Now, I'm going to copy the
+[04:31] full film. Now, I'm going to copy the style prefix, bring it back to Claude.
+[04:35] style prefix, bring it back to Claude. Um,
+[04:38] here's my style prefix.
+[04:44] and run it.
+[04:48] and run it. The skill is going to take the scenes
+[04:49] The skill is going to take the scenes and split them up into 15-second shots.
+[04:51] and split them up into 15-second shots. And the prompts will be tailored for the
+[04:53] And the prompts will be tailored for the video model that we'll be using. [music]
+[04:54] video model that we'll be using. [music] So, uploading the script was phase one.
+[04:56] So, uploading the script was phase one. Phase two is it's going to ask us for
+[04:58] Phase two is it's going to ask us for the assets that it needs. So, the
+[05:00] the assets that it needs. So, the characters, locations, props. Uh, as you
+[05:03] characters, locations, props. Uh, as you can see, we need a character sheet of
+[05:04] can see, we need a character sheet of Roko. Uh, then the location, the old
+[05:07] Roko. Uh, then the location, the old apartment, and for props, we need the
+[05:09] apartment, and for props, we need the photo wall arrangement, uh, the little
+[05:11] photo wall arrangement, uh, the little note that says food in the fridge, and
+[05:13] note that says food in the fridge, and the Polaroid of Ro and Lulu. We already
+[05:16] the Polaroid of Ro and Lulu. We already have the character sheet for Roco, which
+[05:17] have the character sheet for Roco, which we used in the previous scenes. Uh, it
+[05:19] we used in the previous scenes. Uh, it would be this one right here.
+[05:23] would be this one right here. So, now we need the location. So, the
+[05:24] So, now we need the location. So, the old apartment. Now, the apartment has to
+[05:27] old apartment. Now, the apartment has to be in the same city as [music] where the

@@ -1,0 +1,19 @@
+FORMAT: Transformation (3-act, numbered shots)
+WHAT IT DOES: A passenger on a bus transforms into a green-armored robo-figure, destroys a colossal creature rampaging outside, then drops back into the seat as a human. Escalation arc from calm to explosive to calm.
+INPUT IMAGES: 3
+TOTAL SETTINGS: 15s / 6 shots / 16:9 / Seedance 2.0
+SKELETON: see ../SKELETONS.md (Skeleton 1 — Transformations)
+
+SANITIZED: this file was edited from the verbatim source. Removed age markers (the source said "girl" and "robo-girl"); the subject is labeled by clothing/role/action instead ("red-haired passenger", "green-armored robo-figure"). Everything else is verbatim.
+
+---
+
+Montage, multi-shot action Hollywood movie, don't use one camera angle or single cut, cinematic lighting, photorealistic, 35mm film quality, professional color grading, sharp focus, high detail texture, film grain, depth of field mastery, ARRI ALEXA aesthetic
+Inside a suburban bus packed with passengers, a red-haired passenger in white tank top, cat-eye sunglasses, cross necklace and headphones sits unbothered while outside a colossal dark-blue rocky creature with sharp shoulder horns and wide jagged teeth rampages through the street, smashing buildings. All passengers press against the left windows in terror. The red-haired passenger calmly opens the right window, climbs onto the roof, transforms into a green-armored robo-figure, destroys the creature with one massive blast, then drops back inside as a human. Handheld shake throughout, escalation arc from calm to explosive to calm.
+Shot 1: Wide shot inside the bus, passengers screaming and pressing against left windows, the massive creature visible through glass crushing a building. The red-haired passenger sits on the right side, headphones on, bobbing along. Camera shakes from the creature's footsteps.
+Shot 2: Close-up on the passenger glancing left, lowering the sunglasses slightly, then calmly sliding open the window alongside. Wind catches the red hair. Camera trembles with the bus vibration.
+Shot 3: Medium shot from outside as the passenger pulls through the window and onto the bus roof, hair whipping in the wind, the creature towering in the background demolishing a storefront.
+Shot 4: Medium close-up on the roof as green energy ribbons spiral up the body, armor plates snapping onto the limbs and torso piece by piece, visor locking over the eyes, cannon assembling on one arm. Camera circles tight, jolting with each plate impact.
+Shot 5: Wide low-angle as the green robo-figure stands on the bus roof, plants both feet, and fires a devastating energy beam at the creature in slow motion, the blast punching through its chest, chunks of rocky hide exploding outward against the cloudy sky. Camera shudders with the recoil.
+Shot 6: Medium shot inside the bus as the figure drops through the window, green armor dissolving into particles mid-fall, landing back in the seat as a human, putting the headphones back on. Passengers stare. The figure looks out the window.
+Total: 15s / 6 shots / 16:9

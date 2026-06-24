@@ -1,0 +1,270 @@
+[00:00] These videos keep blowing up. Millions
+[00:03] These videos keep blowing up. Millions of views with no cameras and no crews
+[00:05] of views with no cameras and no crews involved. Every single one was made with
+[00:07] involved. Every single one was made with C that's 2.0.
+[00:09] C that's 2.0. Today, I'm showing you how you can do
+[00:10] Today, I'm showing you how you can do the same.
+[00:14] C that's 2.0 is finally alive,
+[00:16] C that's 2.0 is finally alive, exclusively on K Field. I've been
+[00:18] exclusively on K Field. I've been waiting to say that for quite some time
+[00:19] waiting to say that for quite some time now. This is the most anticipated model
+[00:22] now. This is the most anticipated model of the year.
+[00:23] of the year. And the first thing I wanted to do with
+[00:24] And the first thing I wanted to do with it was throw the hardest content at it
+[00:26] it was throw the hardest content at it as possible.
+[00:28] as possible. So, I went out and found the most viral
+[00:30] So, I went out and found the most viral video formats on the internet right now.
+[00:32] video formats on the internet right now. Transformations, monster fights, sword
+[00:35] Transformations, monster fights, sword duels, POV battles, the stuff that
+[00:38] duels, POV battles, the stuff that breaks every other model. Five formats,
+[00:40] breaks every other model. Five formats, and for each one, I'm giving you the
+[00:41] and for each one, I'm giving you the generations, the exact prompts behind
+[00:43] generations, the exact prompts behind them, and some pro tips I picked up
+[00:46] them, and some pro tips I picked up along the way.
+[00:47] along the way. By the end of this video, you'll know
+[00:48] By the end of this video, you'll know exactly how to recreate all of it
+[00:50] exactly how to recreate all of it yourself.
+[00:51] yourself. And one more thing before we start, some
+[00:53] And one more thing before we start, some of the prompts that produce results like
+[00:54] of the prompts that produce results like this are long and complicated. Most
+[00:57] this are long and complicated. Most people don't write that way, and
+[00:58] people don't write that way, and honestly, you shouldn't have to. So, I
+[01:01] honestly, you shouldn't have to. So, I built a cloth skill that does it all for
+[01:02] built a cloth skill that does it all for you. You type in plain English and get a
+[01:05] you. You type in plain English and get a cinematic prompt out.
+[01:06] cinematic prompt out. Link is in the description, completely
+[01:08] Link is in the description, completely free. All right, let's get into it.
+[01:11] free. All right, let's get into it. Format one, transformations.
+[01:14] Format one, transformations. This is the format. If something blew up
+[01:16] This is the format. If something blew up on your feed recently, it's probably one
+[01:17] on your feed recently, it's probably one of these. It follows an abnormal
+[01:20] of these. It follows an abnormal three-act structure. Normal, chaos, back
+[01:23] three-act structure. Normal, chaos, back to normal.
+[01:24] to normal. It could be a girl eating a burger, then
+[01:26] It could be a girl eating a burger, then a monster attacks, and then the girl is
+[01:28] a monster attacks, and then the girl is eating a burger again, completely
+[01:30] eating a burger again, completely unbothered.
+[01:31] unbothered. That's the whole thing. That roller
+[01:32] That's the whole thing. That roller coaster is what makes it all work. You
+[01:35] coaster is what makes it all work. You set up a threat, the viewer braces, and
+[01:37] set up a threat, the viewer braces, and then you cut it with someone picking up
+[01:39] then you cut it with someone picking up a lollipop like nothing happened. It's
+[01:41] a lollipop like nothing happened. It's funny, it's weird, and it's short enough
+[01:43] funny, it's weird, and it's short enough that people watch it multiple times. And
+[01:46] that people watch it multiple times. And that goes a long way for social media
+[01:47] that goes a long way for social media algorithms. I'm going to show you two
+[01:49] algorithms. I'm going to show you two transformations. For each one, I'll run
+[01:51] transformations. For each one, I'll run a side-by-side, image to video and text
+[01:53] a side-by-side, image to video and text to video, so that you can see exactly
+[01:55] to video, so that you can see exactly what you're trading off between the two
+[01:56] what you're trading off between the two of them. All right, The first one is
+[01:58] of them. All right, The first one is image to video. I generated the
+[02:00] image to video. I generated the pink-haired girl, the location, the
+[02:02] pink-haired girl, the location, the secondary character, and the monster
+[02:05] secondary character, and the monster separately in Soul Cinema.
+[02:07] separately in Soul Cinema. Then, I uploaded everything to Claude
+[02:08] Then, I uploaded everything to Claude and sent this.
+[02:10] and sent this. Enhance this prompt. The pink-haired
+[02:12] Enhance this prompt. The pink-haired girl turns into a monster,
+[02:14] girl turns into a monster, eats the girl running by, and turns back
+[02:16] eats the girl running by, and turns back into herself, and continues eating the
+[02:18] into herself, and continues eating the burger.
+[02:19] burger. And my Claude skill is running in the
+[02:20] And my Claude skill is running in the background.
+[02:36] All right, there we go.
+[02:38] All right, there we go. Left is image to video, and right is
+[02:40] Left is image to video, and right is pure text to video.
+[02:42] pure text to video. Same scene, but no Soul Cinema assets.
+[02:45] Same scene, but no Soul Cinema assets. For a one-off viral video, both work.
+[02:48] For a one-off viral video, both work. But if you want a recurring character,
+[02:50] But if you want a recurring character, image to video is definitely worth the
+[02:51] image to video is definitely worth the extra steps.
+[02:53] extra steps. Oh, and here's a pro tip. For monsters
+[02:55] Oh, and here's a pro tip. For monsters and anything that's supposed to feel
+[02:57] and anything that's supposed to feel real, if the skin looks too smooth and
+[03:00] real, if the skin looks too smooth and plasticky, add no 3D, no cartoon, no VFX
+[03:05] plasticky, add no 3D, no cartoon, no VFX to the prompt. This forces Seederns into
+[03:07] to the prompt. This forces Seederns into ultrarealism.
+[03:08] ultrarealism. All right. And for the second one, I
+[03:10] All right. And for the second one, I have an image for the main character,
+[03:12] have an image for the main character, the bus, and the monster.
+[03:14] the bus, and the monster. The prompts and the images will be left
+[03:15] The prompts and the images will be left in the description if you want to try
+[03:17] in the description if you want to try them out yourself.
+[03:18] them out yourself. I want the bus to be attacked by the
+[03:20] I want the bus to be attacked by the monster, then the girl climbs out the
+[03:23] monster, then the girl climbs out the window, gets on the roof, defeats the
+[03:25] window, gets on the roof, defeats the monster, and then gets back in like
+[03:27] monster, and then gets back in like nothing happened.
+[03:28] nothing happened. I got Claude to enhance that idea, and
+[03:31] I got Claude to enhance that idea, and then just popped it into Seederns, and
+[03:33] then just popped it into Seederns, and here's what we got.
+[03:49] Oh, yeah. We We the full sequence.
+[03:52] Oh, yeah. We We the full sequence. Kaiju attacks outside, she climbs out,
+[03:55] Kaiju attacks outside, she climbs out, transforms, destroys it, and then
+[03:58] transforms, destroys it, and then gets back in with her headphones on.
+[04:00] gets back in with her headphones on. I love the reaction of the passengers in
+[04:01] I love the reaction of the passengers in the background.
+[04:03] the background. It makes our character look so
+[04:04] It makes our character look so nonchalant and badass.
+[04:07] nonchalant and badass. One thing I really like about SD nuns is
+[04:09] One thing I really like about SD nuns is that it's fantastic at adding genre
+[04:11] that it's fantastic at adding genre appropriate details on its own. For
+[04:13] appropriate details on its own. For example, if you're doing a comedy scene,
+[04:15] example, if you're doing a comedy scene, write out a visual gag in the
+[04:16] write out a visual gag in the background, and it will invent one
+[04:18] background, and it will invent one without you describing it.
+[04:20] without you describing it. Okay, transformation's done, but the
+[04:23] Okay, transformation's done, but the next format
+[04:24] next format is even more rewatchable, and it's a lot
+[04:26] is even more rewatchable, and it's a lot more personal.
+[04:28] more personal. Format two, orbs.
+[04:30] Format two, orbs. Different format, it's first person, and
+[04:33] Different format, it's first person, and your hands are crackling with power. The
+[04:35] your hands are crackling with power. The reason these go viral is the same
+[04:37] reason these go viral is the same instinct as the transformation format.
+[04:39] instinct as the transformation format. It's rewatchable.
+[04:40] It's rewatchable. SD nuns 2.0 is one of the only models
+[04:42] SD nuns 2.0 is one of the only models that holds a consistent first-person
+[04:44] that holds a consistent first-person perspective through chaotic action.
+[04:47] perspective through chaotic action. The hands stay visible, they react
+[04:49] The hands stay visible, they react correctly to the environment,
+[04:51] correctly to the environment, and the scale just reads right. So,
+[04:53] and the scale just reads right. So, let's watch a couple.
+[05:10] All right, yeah, look at that. For
+[05:12] All right, yeah, look at that. For reference, I only added the location
+[05:13] reference, I only added the location here. The rest came from the prompt. We
+[05:16] here. The rest came from the prompt. We got electric powers in a
+[05:19] got electric powers in a post-apocalyptic city. We defeat the
+[05:21] post-apocalyptic city. We defeat the colossal monster with an electrical
+[05:23] colossal monster with an electrical beam.
+[05:24] beam. The fisheye lens was close call, but I
+[05:26] The fisheye lens was close call, but I think it works fantastic here.
+[05:28] think it works fantastic here. Let's watch another one.
+[05:44] Again, just the location for reference
+[05:46] Again, just the location for reference here, but the prompt was quite detailed.
+[05:49] here, but the prompt was quite detailed. We got ice powers, a dragon burst from
+[05:51] We got ice powers, a dragon burst from the ground,
+[05:53] the ground, charges with electrical energy and
+[05:55] charges with electrical energy and fires.
+[05:56] fires. Two completely different worlds, same
+[05:58] Two completely different worlds, same format though. Both work because
+[06:00] format though. Both work because Seederns understands what a first-person
+[06:03] Seederns understands what a first-person power fantasy is supposed to feel like.
+[06:05] power fantasy is supposed to feel like. All right, that's first-person power.
+[06:07] All right, that's first-person power. But what about actually being inside the
+[06:09] But what about actually being inside the scene?
+[06:10] scene? Uh, running, fighting, taking hits.
+[06:13] Uh, running, fighting, taking hits. The next format is the hardest to pull
+[06:14] The next format is the hardest to pull off, and most models completely fail at
+[06:17] off, and most models completely fail at it. Format three, POVs.
+[06:20] it. Format three, POVs. POV is the hardest format to get right.
+[06:23] POV is the hardest format to get right. The camera has to commit to the correct
+[06:25] The camera has to commit to the correct perspective and hold it through chaos,
+[06:27] perspective and hold it through chaos, fast movement, and physical impact. Most
+[06:30] fast movement, and physical impact. Most models drift. The perspective breaks and
+[06:33] models drift. The perspective breaks and you stop believing you're in the scene.
+[06:35] you stop believing you're in the scene. Seederns 2.0 doesn't drift. Let's
+[06:37] Seederns 2.0 doesn't drift. Let's animate this image I got from Soul
+[06:39] animate this image I got from Soul Cinema.
+[06:51] Look at that. It's like we're in the
+[06:52] Look at that. It's like we're in the scene. We've got a Roman Colosseum,
+[06:55] scene. We've got a Roman Colosseum, we're gladiators.
+[06:57] we're gladiators. I described the cloud the scene and
+[06:59] I described the cloud the scene and asked it to give me what the camera
+[07:01] asked it to give me what the camera physically feels like at each beat. And
+[07:03] physically feels like at each beat. And I think that's what made this work.
+[07:05] I think that's what made this work. Let's try another one.
+[07:14] Oh, yeah. We got basically the same
+[07:16] Oh, yeah. We got basically the same scene, just a different environment.
+[07:18] scene, just a different environment. Medieval knight on horseback fighting
+[07:21] Medieval knight on horseback fighting through opponents.
+[07:22] through opponents. I kept this prompt intentionally short,
+[07:24] I kept this prompt intentionally short, single frame POV, and it worked
+[07:27] single frame POV, and it worked fantastic.
+[07:28] fantastic. A little pro tip for POVs, be explicit
+[07:31] A little pro tip for POVs, be explicit about what the camera is not doing. No
+[07:33] about what the camera is not doing. No cuts, no zooms, and maybe natural head
+[07:36] cuts, no zooms, and maybe natural head movement. Those instructions alone is
+[07:38] movement. Those instructions alone is what keeps the perspective locked.
+[07:41] what keeps the perspective locked. Without it, Seederns will default to
+[07:42] Without it, Seederns will default to cutting between angles and the whole
+[07:44] cutting between angles and the whole illusion breaks.
+[07:46] illusion breaks. And if you think pure is impressive,
+[07:47] And if you think pure is impressive, wait until you see what Cidence does
+[07:49] wait until you see what Cidence does with a full fight sequence. The
+[07:51] with a full fight sequence. The choreography on this next one genuinely
+[07:53] choreography on this next one genuinely stopped me mid-scroll.
+[07:54] stopped me mid-scroll. Format four, fights.
+[07:57] Format four, fights. Fights are where Cidence does something
+[07:58] Fights are where Cidence does something that catches most people off guard.
+[08:01] that catches most people off guard. It doesn't just generate the hits, it
+[08:02] It doesn't just generate the hits, it generates the style, the tension, the
+[08:04] generates the style, the tension, the choreography. The camera work reads like
+[08:07] choreography. The camera work reads like someone actually shot this.
+[08:09] someone actually shot this. The first one is a fight between these
+[08:11] The first one is a fight between these two characters I generated in Soul
+[08:12] two characters I generated in Soul Cinema on a train. I'm looking for a
+[08:15] Cinema on a train. I'm looking for a very intense six-shot action sequence.
+[08:18] very intense six-shot action sequence. The prompt for this one is ridiculously
+[08:20] The prompt for this one is ridiculously long so that you can see the level of
+[08:22] long so that you can see the level of prompt following that Cidence has.
+[08:39] Oh, yeah.
+[08:41] Oh, yeah. All of that happened in 15 seconds in a
+[08:43] All of that happened in 15 seconds in a single generation. This is absolutely
+[08:45] single generation. This is absolutely next level.
+[08:46] next level. The choreography, the camera work, the
+[08:49] The choreography, the camera work, the physics, I mean,
+[08:51] physics, I mean, nothing broke.
+[08:52] nothing broke. Okay, for the next one,
+[08:54] Okay, for the next one, no location, just actors.
+[08:56] no location, just actors. I want her to kick his ass.
+[09:14] There we go. The contrast here, lollipop
+[09:16] There we go. The contrast here, lollipop girl versus this enormous fighter,
+[09:19] girl versus this enormous fighter, that's the whole joke. And
+[09:21] that's the whole joke. And Cidence committed to it completely.
+[09:23] Cidence committed to it completely. The camera treats her as the dominant
+[09:25] The camera treats her as the dominant force from the very first frame.
+[09:27] force from the very first frame. This is the kind of stuff you doomscroll
+[09:29] This is the kind of stuff you doomscroll at 4:00 in the morning, or at least I
+[09:32] at 4:00 in the morning, or at least I do. Anyways, one more format, and I
+[09:34] do. Anyways, one more format, and I saved the most insane one for last. Fair
+[09:37] saved the most insane one for last. Fair warning, the input on the last one is
+[09:39] warning, the input on the last one is going to absolutely blow your mind.
+[09:41] going to absolutely blow your mind. Format five, animations. For the first
+[09:44] Format five, animations. For the first one, I have a start frame I generated
+[09:45] one, I have a start frame I generated with Soul Cinema, and I'm looking for a
+[09:47] with Soul Cinema, and I'm looking for a dynamic action sequence.
+[10:04] Yep. Take a look at that. That's
+[10:06] Yep. Take a look at that. That's production-level animation. And like
+[10:09] production-level animation. And like what, 5 minutes?
+[10:10] what, 5 minutes? If I have any animators over here,
+[10:12] If I have any animators over here, please let me know in the comments how
+[10:14] please let me know in the comments how long something like this would take to
+[10:15] long something like this would take to make by hand. Now, I'm going to show you
+[10:17] make by hand. Now, I'm going to show you the next animation, and I want you to
+[10:19] the next animation, and I want you to guess what the input was.
+[10:35] All right, what do we think? A super
+[10:37] All right, what do we think? A super long prompt? Multiple reference images?
+[10:40] long prompt? Multiple reference images? Nope. Brace yourself. The prompt was
+[10:44] Nope. Brace yourself. The prompt was fight over 3D person with a TV person.
+[10:47] fight over 3D person with a TV person. That's it.
+[10:48] That's it. The fight choreography, the style, the
+[10:51] The fight choreography, the style, the characters, the location, even the
+[10:53] characters, the location, even the slow-mo impact. Cidentist came up with
+[10:55] slow-mo impact. Cidentist came up with all of it on its own. Isn't that insane?
+[10:58] all of it on its own. Isn't that insane? All right, so five formats, all going
+[11:00] All right, so five formats, all going viral right now for the same reason.
+[11:02] viral right now for the same reason. They're short, rewatchable, and
+[11:04] They're short, rewatchable, and Cidentist took my local and executed
+[11:06] Cidentist took my local and executed them in a single generation.
+[11:08] them in a single generation. The workflow is pretty straightforward.
+[11:09] The workflow is pretty straightforward. Drop in the idea into Claude, refine if
+[11:12] Drop in the idea into Claude, refine if necessary, and generate on Kickfield.
+[11:14] necessary, and generate on Kickfield. This is the easiest way to go viral
+[11:16] This is the easiest way to go viral right now.
+[11:17] right now. The prompts are in the description. Make
+[11:19] The prompts are in the description. Make sure to go test them out yourself.
+[11:20] sure to go test them out yourself. And as always, if you found this video
+[11:22] And as always, if you found this video helpful, hit the like button, subscribe,
+[11:24] helpful, hit the like button, subscribe, and I'll see you guys in the next one.

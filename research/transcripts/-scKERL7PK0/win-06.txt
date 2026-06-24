@@ -1,0 +1,309 @@
+# -scKERL7PK0 window 06 | 31:50–45:52 | Patrick Kalyn (VFX) reaction + Designing Polaroid & Note Assets | density=normal
+
+[31:50] much out from both images. Do you guys know films like Avatar, Dune, Bladeunner
+[31:53] know films like Avatar, Dune, Bladeunner 2049, Deadpool 2? Well, we managed to
+[31:57] 2049, Deadpool 2? Well, we managed to get a hold of the VFX artist behind
+[31:59] get a hold of the VFX artist behind those films. This is Patrick Kalin,
+[32:01] those films. This is Patrick Kalin, [music] Emmy nominated VES award winner.
+[32:04] [music] Emmy nominated VES award winner. Since Hellg Grind episode 1 is primarily
+[32:06] Since Hellg Grind episode 1 is primarily CGI, we wanted to get a second opinion
+[32:08] CGI, we wanted to get a second opinion on what it would take to make something
+[32:10] on what it would take to make something like that in traditional film making.
+[32:12] like that in traditional film making. So, let's see what he has to say. All
+[32:14] So, let's see what he has to say. All right, I just finished watching
+[32:15] right, I just finished watching Hellgrind by Higsfield and I I mean,
+[32:18] Hellgrind by Higsfield and I I mean, here's a raw reaction. This is an
+[32:19] here's a raw reaction. This is an incredible piece of work. Um, I was
+[32:22] incredible piece of work. Um, I was blown away. I mean, there was times when
+[32:24] blown away. I mean, there was times when I was watching it and I completely
+[32:25] I was watching it and I completely forgot that I was watching something
+[32:27] forgot that I was watching something that was like generated with AI and um I
+[32:30] that was like generated with AI and um I mean that's that's got to be the the
+[32:32] mean that's that's got to be the the highest compliment. I mean coming from
+[32:34] highest compliment. I mean coming from the animation world, we call that the
+[32:36] the animation world, we call that the illusion of life and um I feel that this
+[32:39] illusion of life and um I feel that this was achieved here. You know, I got uh
+[32:41] was achieved here. You know, I got uh drawn into the story and um [music]
+[32:44] drawn into the story and um [music] there was times where I was just like,
+[32:45] there was times where I was just like, man, it's uh I could feel the emotion. I
+[32:47] man, it's uh I could feel the emotion. I could really feel the emotion. If you
+[32:49] could really feel the emotion. If you were to do something like this with a
+[32:50] were to do something like this with a traditional shoot, you know, um, using
+[32:53] traditional shoot, you know, um, using principal photography,
+[32:55] principal photography, um, and a traditional visual effects
+[32:57] um, and a traditional visual effects pipeline, you've got a CG character.
+[33:00] pipeline, you've got a CG character. You've got tons of special effects.
+[33:01] You've got tons of special effects. You'd have lots of practical effects
+[33:03] You'd have lots of practical effects going on, you know, rain and all that. I
+[33:06] going on, you know, rain and all that. I mean, almost every other shot was a
+[33:08] mean, almost every other shot was a visual effects shot. So, you'd be
+[33:10] visual effects shot. So, you'd be looking at like 15 to 20 million US for
+[33:12] looking at like 15 to 20 million US for something like [music] this. Um, it's
+[33:14] something like [music] this. Um, it's pretty crazy what they pulled off. So,
+[33:16] pretty crazy what they pulled off. So, hats off. Okay, so we have the location
+[33:18] hats off. Okay, so we have the location locked. Next, we need the props. [music]
+[33:20] locked. Next, we need the props. [music] So, the photo wall, Polaroid, and a
+[33:23] So, the photo wall, Polaroid, and a little note that says food in the
+[33:25] little note that says food in the fridge. [music]
+[33:26] fridge. [music] I think I'm going to start with a
+[33:27] I think I'm going to start with a Polaroid. And then for the photo wall, I
+[33:29] Polaroid. And then for the photo wall, I want it to be consistent uh and have a
+[33:32] want it to be consistent uh and have a lot of different images on it. Uh
+[33:34] lot of different images on it. Uh Polaroids more specifically. [music] So,
+[33:36] Polaroids more specifically. [music] So, I'm probably going to ask it to give me
+[33:38] I'm probably going to ask it to give me a bunch of different scenarios where the
+[33:40] a bunch of different scenarios where the crew is happy um and [music] captured on
+[33:43] crew is happy um and [music] captured on a Polaroid, generate individual images,
+[33:45] a Polaroid, generate individual images, and then just put them all together in
+[33:48] and then just put them all together in Photoshop. [music]
+[33:49] Photoshop. [music] Uh so, we'll start with a Polaroid. Give
+[33:51] Uh so, we'll start with a Polaroid. Give me a prompt
+[33:54] me a prompt for the Polaroid
+[33:57] for the Polaroid with Roco [music]
+[33:59] with Roco [music] and Lulu. I'll be uploading
+[34:04] and Lulu. I'll be uploading the character sheets
+[34:08] for the faces.
+[34:11] for the faces. Um,
+[34:13] Um, but I want you to describe [music]
+[34:18] the clothing
+[34:22] and the prompt.
+[34:26] So, I don't want to bother creating a
+[34:28] So, I don't want to bother creating a new character sheet just for one small
+[34:30] new character sheet just for one small picture. So, I'm just going to have
+[34:31] picture. So, I'm just going to have Claude come up with a clothing both for
+[34:33] Claude come up with a clothing both for Roco both for Roco and Lulu. Um, and
+[34:37] Roco both for Roco and Lulu. Um, and generate it at the same time. All right,
+[34:38] generate it at the same time. All right, let's bring over this prompt to Nana
+[34:40] let's bring over this prompt to Nana Banana.
+[34:43] Banana. And I'm going to need childhood versions
+[34:45] And I'm going to need childhood versions of Roco and Lulu. So, on the canvas,
+[34:48] of Roco and Lulu. So, on the canvas, [music] we have
+[34:51] [music] we have u probably teenage version. Um, let's
+[34:54] u probably teenage version. Um, let's take this image.
+[35:10] We don't have a closeup. Yeah, this
+[35:12] We don't have a closeup. Yeah, this should do. And then this one for Roco.
+[35:19] Roco teenage.
+[35:23] Roco teenage. And in the prompt when we're describing
+[35:25] And in the prompt when we're describing Roco and Lulu, I'm just going to tag
+[35:27] Roco and Lulu, I'm just going to tag them so we don't lose them. So this is
+[35:29] them so we don't lose them. So this is Lulu
+[35:31] Lulu and this is Roco.
+[35:34] and this is Roco. Hello. There we go. And generate. All
+[35:37] Hello. There we go. And generate. All right. So, for some [music] reason, it
+[35:39] right. So, for some [music] reason, it invented new characters for us even
+[35:40] invented new characters for us even though I uploaded the character sheets.
+[35:43] though I uploaded the character sheets. My guess is that the prompt is very
+[35:45] My guess is that the prompt is very descriptive about the appearance. So, if
+[35:48] descriptive about the appearance. So, if I want to fix that, I would upload to
+[35:51] I want to fix that, I would upload to Claude the character sheets that I'll be
+[35:52] Claude the character sheets that I'll be using, uh, or tell it not to describe
+[35:54] using, uh, or tell it not to describe the appearance at all and only the
+[35:56] the appearance at all and only the clothing, but [music] I mean, some of
+[35:58] clothing, but [music] I mean, some of these look not bad. So, I'm just going
+[36:00] these look not bad. So, I'm just going to download this and move [music] on.
+[36:06] And let's name it
+[36:08] And let's name it Polaroid
+[36:09] Polaroid and save it. Okay, we have the location
+[36:12] and save it. Okay, we have the location locked and the Polaroid. Next, we need
+[36:13] locked and the Polaroid. Next, we need the sticky note. Now, I don't think we
+[36:16] the sticky note. Now, I don't think we need a complex prompt for this. Um, I
+[36:19] need a complex prompt for this. Um, I think this should do. Just a closeup
+[36:22] think this should do. Just a closeup of a
+[36:24] of a handwritten note.
+[36:28] handwritten note. I cannot spell. God handwritten note on
+[36:30] I cannot spell. God handwritten note on a
+[36:32] a blue sticky note
+[36:35] blue sticky note that reads,
+[36:38] that reads, What does it read?
+[36:40] What does it read? Uh, food in the fridge.
+[36:48] Let's do the F. There we go. Okay, this
+[36:52] Let's do the F. There we go. Okay, this one looks the most fun and lived in, so
+[36:55] one looks the most fun and lived in, so I'll take it.
+[37:01] Um, let's name it note.
+[37:04] Um, let's name it note. And let's bring it back and save it on
+[37:06] And let's bring it back and save it on our canvas.
+[37:08] our canvas. Oh, hello.
+[37:10] Oh, hello. Okay, my coworker already made a the
+[37:14] Okay, my coworker already made a the daylight version of our apartment. It
+[37:17] daylight version of our apartment. It looks pretty spot-on.
+[37:23] Yeah, same room,
+[37:26] Yeah, same room, same composition
+[37:28] same composition except [music] it's daytime.
+[37:30] except [music] it's daytime. Yeah, my guess is he used not a banana
+[37:33] Yeah, my guess is he used not a banana for this. Just upload this image and say
+[37:35] for this. Just upload this image and say it's daytime.
+[37:37] it's daytime. But yeah, that looks great. Okay. And
+[37:39] But yeah, that looks great. Okay. And let's drop in our note.
+[37:44] Now, as for the photo wall, I want to
+[37:46] Now, as for the photo wall, I want to generate a bunch of Polaroids like this
+[37:48] generate a bunch of Polaroids like this um using all the characters and then
+[37:50] um using all the characters and then just combine them all separately. This
+[37:52] just combine them all separately. This might take a while, so I'm going to do a
+[37:54] might take a while, so I'm going to do a time lapse. Well, let's do one together
+[37:57] time lapse. Well, let's do one together and then I'll do time-lapse for all the
+[37:58] and then I'll do time-lapse for all the other ones. [music] Uh so, for this,
+[38:00] other ones. [music] Uh so, for this, we're going to need teenager versions of
+[38:02] we're going to need teenager versions of all our characters. We already have Roku
+[38:04] all our characters. We already have Roku and Lulu.
+[38:05] and Lulu. &gt;&gt; [music]
+[38:05] &gt;&gt; [music] &gt;&gt; Um, now we need rain.
+[38:09] &gt;&gt; Um, now we need rain. So,
+[38:14] rain teenage and
+[38:19] Jack's teenage.
+[38:22] Jack's teenage. I love his hair here.
+[38:25] I love his hair here. Now, I'm going to upload all those
+[38:26] Now, I'm going to upload all those images to Claude. So, [music]
+[38:29] images to Claude. So, [music] Rain, Jax, Roco, and Lulu.
+[38:34] Rain, Jax, Roco, and Lulu. &gt;&gt; [music]
+[38:34] &gt;&gt; [music] &gt;&gt; And then I'm going to ask for um give me
+[38:38] &gt;&gt; And then I'm going to ask for um give me a bunch of prompts
+[38:41] a bunch of prompts to generate
+[38:44] different
+[38:47] different Oh god, different polaroids
+[38:50] Oh god, different polaroids with these characters.
+[38:56] describe
+[38:58] describe their clothing
+[39:01] their clothing as well so that
+[39:04] as well so that they're not wearing the same thing
+[39:13] each image.
+[39:16] each image. And for context, I'll let Claude know
+[39:18] And for context, I'll let Claude know that I'm going to
+[39:20] that I'm going to combine all of them
+[39:24] combine all of them into a photo wall.
+[39:28] Okay, while Gord was thinking, I had an
+[39:30] Okay, while Gord was thinking, I had an idea. So, the polar that we generated is
+[39:33] idea. So, the polar that we generated is the main point of nostalgia, like him
+[39:35] the main point of nostalgia, like him and Lulu together, uh, when they're
+[39:37] and Lulu together, uh, when they're young. I think all the other images,
+[39:40] young. I think all the other images, [music] it could be nice to have them
+[39:41] [music] it could be nice to have them with the older versions of them. Okay,
+[39:44] with the older versions of them. Okay, let's try that again. Uh, I'm going to
+[39:45] let's try that again. Uh, I'm going to upload the adult versions of Ray and
+[39:48] upload the adult versions of Ray and Jax, Lulu, and wait, no, that's teenage
+[39:56] and Roco.
+[39:58] and Roco. And I'm going to say same idea, but
+[40:01] And I'm going to say same idea, but let's do
+[40:04] let's do adult versions instead.
+[40:13] Okay, it gave us a ton of prompts. Um,
+[40:16] Okay, it gave us a ton of prompts. Um, let's start
+[40:18] let's start with the first one, I guess. Um, so the
+[40:20] with the first one, I guess. Um, so the four of them on the rooftop. Going to
+[40:22] four of them on the rooftop. Going to copy the prompt.
+[40:24] copy the prompt. Uh, paste it in. And then I need to
+[40:26] Uh, paste it in. And then I need to upload
+[40:28] upload all four of them,
+[40:31] all four of them, the adult versions.
+[40:33] the adult versions. Um,
+[40:35] Um, I don't think I need to name them. Just
+[40:37] I don't think I need to name them. Just drop it in as is. I don't need to tag
+[40:40] drop it in as is. I don't need to tag them individually because in the prompt
+[40:42] them individually because in the prompt we have description [music]
+[40:43] we have description [music] of their appearance. Um, so for Lulu,
+[40:47] of their appearance. Um, so for Lulu, woman in her late 20s with shoulder
+[40:50] woman in her late 20s with shoulder length, brown hair, sharper features,
+[40:52] length, brown hair, sharper features, etc. So, I'm just going to do a couple
+[40:54] etc. So, I'm just going to do a couple batches and then pick the [music] ones I
+[40:56] batches and then pick the [music] ones I like. Wait, I think I forgot to get rid
+[40:59] like. Wait, I think I forgot to get rid of the previous prompt about the
+[41:02] of the previous prompt about the handwritten note.
+[41:04] handwritten note. Let me just copy this whole thing again.
+[41:07] Let me just copy this whole thing again. Delete. [music]
+[41:09] Delete. [music] There we go.
+[41:11] There we go. Okay, so these are going to be a waste.
+[41:13] Okay, so these are going to be a waste. God damn it.
+[41:20] In the last video, a lot of you noticed
+[41:21] In the last video, a lot of you noticed that I misspelled bald. Yeah, still
+[41:24] that I misspelled bald. Yeah, still learning how to spell. And one of the
+[41:26] learning how to spell. And one of the comments that I liked a lot was, "I
+[41:28] comments that I liked a lot was, "I wonder how many credits were burnt on
+[41:30] wonder how many credits were burnt on grammatical errors like that." And trust
+[41:32] grammatical errors like that." And trust me, a lot. [music]
+[41:34] me, a lot. [music] Okay, just like I thought, some of these
+[41:35] Okay, just like I thought, some of these ended up having the sticky note on it
+[41:37] ended up having the sticky note on it with the food in the fridge, so it's a
+[41:40] with the food in the fridge, so it's a good thing we regenerated.
+[41:42] good thing we regenerated. These look pretty nice.
+[41:44] These look pretty nice. Okay, well, these are broken. This is
+[41:47] Okay, well, these are broken. This is not bad.
+[41:50] not bad. This is not bad. I think I like the
+[41:53] This is not bad. I think I like the lighting on this one the best. And all
+[41:55] lighting on this one the best. And all the faces stayed consistent. [music] So,
+[41:58] the faces stayed consistent. [music] So, save that.
+[42:04] And I'm just going to name these photo
+[42:06] And I'm just going to name these photo wall one. Now I could generate the photo
+[42:09] wall one. Now I could generate the photo wall [music] with just one image in Nana
+[42:11] wall [music] with just one image in Nana Banana, but my guess is that even with a
+[42:13] Banana, but my guess is that even with a detailed prompt, their faces would
+[42:15] detailed prompt, their faces would probably drift. And since this film is
+[42:17] probably drift. And since this film is premiering at CAN, we can't have that.
+[42:19] premiering at CAN, we can't have that. Um, to prove my point, I'm going to get
+[42:22] Um, to prove my point, I'm going to get a prompt. Give me a prompt for a photo
+[42:25] a prompt. Give me a prompt for a photo wall
+[42:27] wall with all these characters.
+[42:31] with all these characters. Um, actually with a bunch of
+[42:35] Um, actually with a bunch of Polaroids,
+[42:38] Polaroids, with all these characters in different
+[42:41] with all these characters in different moments,
+[42:44] moments, be very descriptive
+[42:47] be very descriptive about each Polaroid.
+[42:52] Oh god.
+[42:55] Oh god. Um,
+[42:57] Um, I'll be uploading
+[43:01] the character sheets
+[43:04] the character sheets for reference.
+[43:06] for reference. Okay, so we got this really long prompt
+[43:09] Okay, so we got this really long prompt and it's describing 12 Polaroids on the
+[43:11] and it's describing 12 Polaroids on the same wall. Um, it has description of
+[43:15] same wall. Um, it has description of what's happening, who's in the frame.
+[43:17] what's happening, who's in the frame. Let's try running it.
+[43:19] Let's try running it. So, the characters are already attached.
+[43:24] So, the characters are already attached. and let's see what we get.
+[43:27] and let's see what we get. Okay, let's see what these photo walls
+[43:29] Okay, let's see what these photo walls look like uh right off the bat. Ro, what
+[43:33] look like uh right off the bat. Ro, what happened to your dog?
+[43:37] This is terrible. Okay.
+[43:41] This is terrible. Okay. Yeah, I mean,
+[43:45] if we're hoping to show this film on the
+[43:48] if we're hoping to show this film on the big screens,
+[43:50] big screens, I can. This is just unacceptable.
+[43:53] I can. This is just unacceptable. Yeah, we're going to do one image at a
+[43:55] Yeah, we're going to do one image at a time and then stitch them all together.
+[43:57] time and then stitch them all together. I'm just going to do time lapse so you
+[43:59] I'm just going to do time lapse so you don't spend 40 hours here with me.
+[44:04] [music]
+[44:18] &gt;&gt; [music]
+[44:36] &gt;&gt; All right, so I got all the Polaroids
+[44:38] &gt;&gt; All right, so I got all the Polaroids ready. I had a little change of plans
+[44:39] ready. I had a little change of plans along the way, so I went back to Claude
+[44:42] along the way, so I went back to Claude and Oh god, let me find it here.
+[44:47] Yeah. So, I said I'll be uploading a
+[44:49] Yeah. So, I said I'll be uploading a picture of the apartment for reference
+[44:50] picture of the apartment for reference as well. Uh cuz I figured it would make
+[44:52] as well. Uh cuz I figured it would make sense that all the memories from the
+[44:55] sense that all the memories from the past should be in that apartment. Uh
+[44:58] past should be in that apartment. Uh since they all live together and then
+[45:00] since they all live together and then Claude asked me for the image of the
+[45:02] Claude asked me for the image of the apartment. I uploaded it and then it
+[45:05] apartment. I uploaded it and then it started trying to describe the apartment
+[45:07] started trying to describe the apartment in every prompt. So, I stopped it
+[45:09] in every prompt. So, I stopped it immediately and said I'll be attaching
+[45:10] immediately and said I'll be attaching [music] uh the apartment so you don't
+[45:12] [music] uh the apartment so you don't need to describe it in every prompt. Uh,
+[45:14] need to describe it in every prompt. Uh, and then I just copy pasted each one of
+[45:16] and then I just copy pasted each one of them and generated a ton of images. And
+[45:19] them and generated a ton of images. And then I stitched them all together just
+[45:20] then I stitched them all together just in Photoshop. And this is where we're
+[45:22] in Photoshop. And this is where we're at. So all the Polaroids, a bunch of
+[45:25] at. So all the Polaroids, a bunch of different memories. All right. So that's
+[45:27] different memories. All right. So that's our final prop locked. Let's bring it
+[45:29] our final prop locked. Let's bring it over to our canvas. So I'm going to drag
+[45:32] over to our canvas. So I'm going to drag that right here.
+[45:35] that right here. A little OCD, so I'm going to try and
+[45:36] A little OCD, so I'm going to try and center these.
+[45:39] center these. All right. All right. So, we have the
+[45:40] All right. All right. So, we have the location, the Polaroid, uh the sticky
+[45:42] location, the Polaroid, uh the sticky note, and the photo wall. Those will do
+[45:44] note, and the photo wall. Those will do for now. We might have to generate some
+[45:46] for now. We might have to generate some more as we go. Uh but let's move to the
+[45:48] more as we go. Uh but let's move to the most interesting part, generating videos
+[45:50] most interesting part, generating videos with Cense 2.0. So, for this, in the

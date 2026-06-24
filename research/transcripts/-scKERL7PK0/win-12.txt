@@ -1,0 +1,198 @@
+# -scKERL7PK0 window 12 | 1:42:40–1:54:10 | Meet the Team: Specialized Roles & DOPs (pt2) | density=normal
+
+[1:42:41] No,
+[1:42:45] no,
+[1:42:48] no, wait. No, that's [music] wrong.
+[1:42:51] no, wait. No, that's [music] wrong. Okay, so the camera is great relative to
+[1:42:55] Okay, so the camera is great relative to the hallway except the rest of the room
+[1:42:57] the hallway except the rest of the room is completely broken.
+[1:43:10] and that's a no as well.
+[1:43:15] Okay, maybe let's try uploading the
+[1:43:17] Okay, maybe let's try uploading the apartment as a reference again.
+[1:43:23] Here's the apartment for your reference.
+[1:43:30] How do I describe the camera
+[1:43:31] How do I describe the camera positioning?
+[1:43:36] Maybe like we'll enter into this kettle
+[1:43:38] Maybe like we'll enter into this kettle over here
+[1:43:43] in the top panel.
+[1:43:46] in the top panel. The camera should be positioned
+[1:43:52] by the fridge
+[1:43:56] by the fridge next to the kettle
+[1:44:00] way deeper in the room.
+[1:44:07] All right. And there's our new prompt.
+[1:44:10] All right. And there's our new prompt. Let's see how that holds up. So 21 C.
+[1:44:16] Let's see how that holds up. So 21 C. Copy that in
+[1:44:20] and run.
+[1:44:24] Let's do two batches again.
+[1:44:27] Let's do two batches again. I'm actually going to crash out if this
+[1:44:28] I'm actually going to crash out if this doesn't work, please. All right, the
+[1:44:31] doesn't work, please. All right, the videos are ready. Let's take a look.
+[1:44:35] videos are ready. Let's take a look. Oh man. Okay. Nope. Nope. Nope.
+[1:44:42] Oh man. Okay. Nope. Nope. Nope. Okay. So, here he kind of understood
+[1:44:44] Okay. So, here he kind of understood what I meant, but instead of moving the
+[1:44:47] what I meant, but instead of moving the camera further in, it just moved the
+[1:44:49] camera further in, it just moved the fridge closer to us.
+[1:44:53] fridge closer to us. This just didn't work.
+[1:44:56] This just didn't work. The same issue here.
+[1:44:58] The same issue here. This is almost right except he needs to
+[1:45:00] This is almost right except he needs to walk out of there and the camera needs
+[1:45:02] walk out of there and the camera needs to be further in.
+[1:45:05] to be further in. No,
+[1:45:07] No, that's it.
+[1:45:09] that's it. Oh man, this is going to be day two of
+[1:45:11] Oh man, this is going to be day two of me losing my mind on YouTube. Okay,
+[1:45:14] me losing my mind on YouTube. Okay, let's try
+[1:45:16] let's try editing the prompt again. Maybe instead
+[1:45:19] editing the prompt again. Maybe instead of anchoring to the props on the side.
+[1:45:23] of anchoring to the props on the side. Okay, we'll be editing this prompt. So
+[1:45:25] Okay, we'll be editing this prompt. So maybe anchor to the hallway.
+[1:45:30] maybe anchor to the hallway. So instead of
+[1:45:32] So instead of anchoring
+[1:45:35] anchoring the camera
+[1:45:37] the camera to the side,
+[1:45:40] to the side, it should be
+[1:45:43] it should be facing the hallway. Really close
+[1:45:49] the dark hallway. Really close slowly
+[1:45:53] the dark hallway. Really close slowly revealing
+[1:45:54] revealing Roco.
+[1:45:56] Roco. And in that case, instead of doing a
+[1:45:58] And in that case, instead of doing a pan, let's do um camera
+[1:46:03] pan, let's do um camera uh follows him
+[1:46:07] and pushes in.
+[1:46:10] and pushes in. I mean, the rest looked good. Like, he
+[1:46:13] I mean, the rest looked good. Like, he did walk out somewhat slowly
+[1:46:17] did walk out somewhat slowly walking around the room.
+[1:46:20] walking around the room. It's just the camera positioning that we
+[1:46:21] It's just the camera positioning that we can't get right. Let's try that.
+[1:46:25] can't get right. Let's try that. Actually, I'm going to edit this a
+[1:46:27] Actually, I'm going to edit this a little bit more. So, instead of
+[1:46:30] little bit more. So, instead of just the dark hallway really close,
+[1:46:34] just the dark hallway really close, let's say it starts
+[1:46:37] let's say it starts with a focus
+[1:46:41] on the dark hallway.
+[1:46:50] and
+[1:46:52] and let's do parallel tracking. That might
+[1:46:54] let's do parallel tracking. That might work for us.
+[1:46:58] So, while Cloud is thinking, I want to
+[1:47:00] So, while Cloud is thinking, I want to talk about arguably one of the most
+[1:47:01] talk about arguably one of the most important parts of making an AI film uh
+[1:47:04] important parts of making an AI film uh post-production. So, it's fairly similar
+[1:47:06] post-production. So, it's fairly similar to traditional film making. Uh we still
+[1:47:09] to traditional film making. Uh we still need to color grade our clips, uh add
+[1:47:11] need to color grade our clips, uh add sound effects where they're missing. We
+[1:47:12] sound effects where they're missing. We are taking the voices from the original
+[1:47:14] are taking the voices from the original footage. Um, so I guess the only
+[1:47:16] footage. Um, so I guess the only difference is that instead of using
+[1:47:18] difference is that instead of using filmed [music] footage, we're using
+[1:47:20] filmed [music] footage, we're using generated footage. All right, so it
+[1:47:22] generated footage. All right, so it rebuilt the prompt. Let's try the new
+[1:47:25] rebuilt the prompt. Let's try the new variation. We'll copy that over.
+[1:47:31] Oh,
+[1:47:33] Oh, there we go.
+[1:47:35] there we go. And run a couple more batches. Come on,
+[1:47:38] And run a couple more batches. Come on, man. I know you can do it. Let's see. So
+[1:47:41] man. I know you can do it. Let's see. So far, we've spent [music]
+[1:47:45] I said 36 videos, eight more to go. I
+[1:47:50] I said 36 videos, eight more to go. I think we're getting close to the result
+[1:47:51] think we're getting close to the result that I want. [music] And like I
+[1:47:54] that I want. [music] And like I mentioned in the first episode, these
+[1:47:56] mentioned in the first episode, these aren't waste. Like you've noticed, every
+[1:47:58] aren't waste. Like you've noticed, every single one of these taught me the
+[1:47:59] single one of these taught me the prompts for the next one. And keep
+[1:48:01] prompts for the next one. And keep iterating and keep iterating and
+[1:48:03] iterating and keep iterating and eventually we're going to get the shot.
+[1:48:05] eventually we're going to get the shot. All right, the videos are ready. Let's
+[1:48:06] All right, the videos are ready. Let's take a look.
+[1:48:09] take a look. No.
+[1:48:13] All right. So, that's a no.
+[1:48:20] No.
+[1:48:37] Okay, this one's close except it's
+[1:48:39] Okay, this one's close except it's coming from
+[1:48:41] coming from the other end of the hallway. So, like
+[1:48:43] the other end of the hallway. So, like in the back of the room.
+[1:48:49] I think you got the idea. It's just
+[1:48:50] I think you got the idea. It's just having a hard time understanding which
+[1:48:52] having a hard time understanding which hallway we're talking about.
+[1:48:57] All right. So, this is in the correct
+[1:48:58] All right. So, this is in the correct hallway is facing the wrong way.
+[1:49:02] hallway is facing the wrong way. Okay, I have an [music] idea. And cloud.
+[1:49:04] Okay, I have an [music] idea. And cloud. Let's say
+[1:49:06] Let's say the hallway I'm talking about
+[1:49:11] the hallway I'm talking about is in the top right corner
+[1:49:15] is in the top right corner of the reference
+[1:49:17] of the reference sheet. And maybe I'll upload it one once
+[1:49:20] sheet. And maybe I'll upload it one once more
+[1:49:22] more just so Claude understands what's
+[1:49:24] just so Claude understands what's happening. [music]
+[1:49:26] All right, we got the new prompt. Let's
+[1:49:28] All right, we got the new prompt. Let's test it out.
+[1:49:32] paste that in. Same process.
+[1:49:35] paste that in. Same process. Let's up it. This time I'm going to do
+[1:49:37] Let's up it. This time I'm going to do three batches.
+[1:49:40] three batches. We do have 10 million credits, so
+[1:49:43] We do have 10 million credits, so let's splurge a little.
+[1:49:45] let's splurge a little. All right, it's done generating. Let's
+[1:49:47] All right, it's done generating. Let's take a look.
+[1:49:49] take a look. Okay, I already like the camera
+[1:49:50] Okay, I already like the camera positioning much better. I would like to
+[1:49:54] positioning much better. I would like to have it pointing that way a little more.
+[1:50:07] overall like up until here. This isn't
+[1:50:09] overall like up until here. This isn't terrible.
+[1:50:14] Oh, this is terrible.
+[1:50:20] Nope. Nope. Okay. Nope.
+[1:50:26] Not quite right.
+[1:50:29] Not quite right. Okay, it's finally figured out the
+[1:50:31] Okay, it's finally figured out the location of the camera. Now we just have
+[1:50:32] location of the camera. Now we just have to [music] point it toward the hallway.
+[1:50:57] You know what? I'm just going to batch a
+[1:50:58] You know what? I'm just going to batch a bunch of videos and I feel like there's
+[1:51:00] bunch of videos and I feel like there's something there. Um, let's try our luck.
+[1:51:03] something there. Um, let's try our luck. [music] Yes, I'm running four batches.
+[1:51:07] [music] Yes, I'm running four batches. This is mostly on a hunch. A lot of
+[1:51:09] This is mostly on a hunch. A lot of people ask, "How do you when do you know
+[1:51:11] people ask, "How do you when do you know when to keep batching and when to tweak
+[1:51:14] when to keep batching and when to tweak the prompt?" [music] Uh, there are a
+[1:51:16] the prompt?" [music] Uh, there are a couple iterations here where which I
+[1:51:19] couple iterations here where which I like this one here.
+[1:51:22] like this one here. It's not bad. It's starting from the
+[1:51:23] It's not bad. It's starting from the correct position.
+[1:51:28] It's just the ending I'm not a big fan
+[1:51:30] It's just the ending I'm not a big fan of. I think because in the next scene we
+[1:51:33] of. I think because in the next scene we need to have him work with the fridge.
+[1:51:36] need to have him work with the fridge. He needs to be closer to the center.
+[1:51:38] He needs to be closer to the center. Actually, the camera work isn't
+[1:51:39] Actually, the camera work isn't terrible. Going to run a few more
+[1:51:41] terrible. Going to run a few more batches and if we don't get a better
+[1:51:43] batches and if we don't get a better result, I might just use this. Okay, I
+[1:51:46] result, I might just use this. Okay, I already like the angle in this one.
+[1:51:53] Yeah, that's pretty good.
+[1:52:01] Where are you going? Hold on.
+[1:52:07] I think maybe like up to this point and
+[1:52:10] I think maybe like up to this point and then we cut on the next shot towards the
+[1:52:12] then we cut on the next shot towards the fridge. This might work for us. Let's
+[1:52:15] fridge. This might work for us. Let's take this.
+[1:52:18] take this. Um, was this
+[1:52:20] Um, was this 21C?
+[1:52:22] 21C? Uh, first attempt. See?
+[1:52:26] Uh, first attempt. See? All right. Going to bring that over to
+[1:52:28] All right. Going to bring that over to my timeline.
+[1:52:43] Does that work?
+[1:52:57] &gt;&gt; [music]
+[1:53:05] &gt;&gt; Okay. Looks around.
+[1:53:08] &gt;&gt; Okay. Looks around. Cut
+[1:53:11] Cut maybe a little earlier
+[1:53:14] maybe a little earlier like when he looks at the fridge
+[1:53:20] right here.
+[1:53:23] There we go. I think that should work.
+[1:53:31] All right. Yeah, we spent quite a bit of
+[1:53:33] All right. Yeah, we spent quite a bit of time on the shot, so I'm going to move
+[1:53:34] time on the shot, so I'm going to move on. U if the editors don't like them, we
+[1:53:37] on. U if the editors don't like them, we might have to regenerate it, but for
+[1:53:39] might have to regenerate it, but for now, this will do. All right, let's see.
+[1:53:41] now, this will do. All right, let's see. So, on the single shot, we ended up
+[1:53:44] So, on the single shot, we ended up spending
+[1:53:56] 72 generations. Isn't that crazy for
+[1:54:00] 72 generations. Isn't that crazy for just
+[1:54:03] 10 seconds of footage? All right, so the
+[1:54:05] 10 seconds of footage? All right, so the next shot, prompt 21D, the fridge note,
+[1:54:09] next shot, prompt 21D, the fridge note, and the Polaroid pole. So yeah, we're

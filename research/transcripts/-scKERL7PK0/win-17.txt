@@ -1,0 +1,149 @@
+# -scKERL7PK0 window 17 | 2:45:00–2:55:00 | Scene 21 Complete (pt1) | density=normal
+
+[2:45:00] Okay. Now, on our timeline,
+[2:45:04] Okay. Now, on our timeline, bring that in.
+[2:45:20] Maybe I'll cut this a little earlier
+[2:45:21] Maybe I'll cut this a little earlier actually. Pause it and before it leaves
+[2:45:24] actually. Pause it and before it leaves the frame like right here.
+[2:45:32] Okay, that's nice.
+[2:45:36] Wonderland.
+[2:45:45] And before he turns,
+[2:45:48] And before he turns, let's watch the first one again.
+[2:45:58] I think I like this angle better. Let's
+[2:46:01] I think I like this angle better. Let's see how it works with the rest of the
+[2:46:02] see how it works with the rest of the clip.
+[2:46:23] Okay, I think we're going to need to cut
+[2:46:25] Okay, I think we're going to need to cut this
+[2:46:32] maybe here.
+[2:46:39] Oh, that's pretty [music] nice.
+[2:46:45] One more time.
+[2:46:49] Pulls it. Picks it up.
+[2:46:52] Pulls it. Picks it up. Close up.
+[2:46:54] Close up. All right, that's right on money.
+[2:46:56] All right, that's right on money. So, here
+[2:46:59] So, here I'm going to cut this.
+[2:47:01] I'm going to cut this. Bring that down. I almost washed the
+[2:47:04] Bring that down. I almost washed the whole thing together once again.
+[2:47:58] Okay, overall I like this a lot. A
+[2:48:01] Okay, overall I like this a lot. A couple issues I have here. I think I
+[2:48:04] couple issues I have here. I think I want to reveal his face before we move
+[2:48:07] want to reveal his face before we move on to the next shot. So
+[2:48:16] maybe up to here.
+[2:48:26] Okay, that's nice.
+[2:48:32] And at the end, I think I'm going to
+[2:48:34] And at the end, I think I'm going to leave this out so that when he turns,
+[2:48:37] leave this out so that when he turns, that could [music] be like him thinking
+[2:48:39] that could [music] be like him thinking about the past and we can cut to the
+[2:48:41] about the past and we can cut to the flashback better. If it doesn't work
+[2:48:43] flashback better. If it doesn't work well with the second scene, we can just
+[2:48:45] well with the second scene, we can just cut it later. But for now, let's leave
+[2:48:47] cut it later. But for now, let's leave it in.
+[2:48:50] it in. Yeah, that's [music] nice. All right,
+[2:48:52] Yeah, that's [music] nice. All right, I'm pretty happy with that. So, that's
+[2:48:54] I'm pretty happy with that. So, that's scene 21 done. Now, let's move on to
+[2:48:56] scene 21 done. Now, let's move on to scene 23. So, here we're back at the
+[2:48:59] scene 23. So, here we're back at the apartment. So, this is after the
+[2:49:00] apartment. So, this is after the flashbacks. Um, he's in the same
+[2:49:03] flashbacks. Um, he's in the same apartment. Dark atmosphere. A tear runs
+[2:49:06] apartment. Dark atmosphere. A tear runs down his cheek, silence. [music] He
+[2:49:08] down his cheek, silence. [music] He closes his eyes and breaks into sobs.
+[2:49:11] closes his eyes and breaks into sobs. So, it's again a very emotional scene.
+[2:49:13] So, it's again a very emotional scene. It's very important that we get it
+[2:49:15] It's very important that we get it right. [music] Um, it is going to be
+[2:49:16] right. [music] Um, it is going to be fairly short. Um, let's see what the
+[2:49:19] fairly short. Um, let's see what the shot list looks like. All right. So,
+[2:49:22] shot list looks like. All right. So, it's just a single shot.
+[2:49:24] it's just a single shot. Let's run it and see what we get. Uh we
+[2:49:26] Let's run it and see what we get. Uh we can tweak it afterwards.
+[2:49:29] can tweak it afterwards. This is my workflow for pretty much any
+[2:49:31] This is my workflow for pretty much any shots. Uh the prompts are really long
+[2:49:33] shots. Uh the prompts are really long and you can't really tell. Well,
+[2:49:35] and you can't really tell. Well, especially cuz it's Chinese. Uh but even
+[2:49:38] especially cuz it's Chinese. Uh but even with English prompts, you can't really
+[2:49:40] with English prompts, you can't really read through all of it and understand
+[2:49:41] read through all of it and understand exactly what the output is going to look
+[2:49:43] exactly what the output is going to look like. Uh so I recommend running a couple
+[2:49:45] like. Uh so I recommend running a couple batches, uh testing it, and then you can
+[2:49:49] batches, uh testing it, and then you can go from there.
+[2:49:52] go from there. For the inputs, we only [music] need
+[2:49:54] For the inputs, we only [music] need Roco
+[2:49:56] Roco and Polaroid. Well, that's not going to
+[2:49:58] and Polaroid. Well, that's not going to work. Uh, we also need to upload the
+[2:50:00] work. Uh, we also need to upload the apartment to keep the location
+[2:50:02] apartment to keep the location consistent
+[2:50:04] consistent and maybe even the fridge. I'm going to
+[2:50:06] and maybe even the fridge. I'm going to drop in the apartment.
+[2:50:17] The apartment needs to be
+[2:50:21] The apartment needs to be tag as well. Uh, in short
+[2:50:26] tag as well. Uh, in short 23A.
+[2:50:29] 23A. All right, we have our new prompt.
+[2:50:32] All right, we have our new prompt. Let's see.
+[2:50:35] Let's see. Should be this one.
+[2:50:37] Should be this one. Grab that.
+[2:50:40] Grab that. I don't think we necessarily need the
+[2:50:42] I don't think we necessarily need the fridge cuz he's going to be sitting at
+[2:50:44] fridge cuz he's going to be sitting at the bottom. Um, I'm going to run one
+[2:50:48] the bottom. Um, I'm going to run one option with it and then
+[2:50:50] option with it and then I see how it plays out. What in the
+[2:50:52] I see how it plays out. What in the world is that?
+[2:50:57] Okay.
+[2:51:13] [snorts]
+[2:51:20] Dude, just just look at these emotions.
+[2:51:27] Okay, well the polar is completely
+[2:51:29] Okay, well the polar is completely wrong.
+[2:51:30] wrong. And I think
+[2:51:33] And I think like if we have him break down right
+[2:51:35] like if we have him break down right here [music]
+[2:51:35] here [music] sitting by the fridge, that would hit a
+[2:51:39] sitting by the fridge, that would hit a lot better.
+[2:51:44] The emotions are fantastic though. Okay.
+[2:51:47] The emotions are fantastic though. Okay. Um, let's do
+[2:51:50] Um, let's do also something about the sliding. It
+[2:51:54] also something about the sliding. It might be that we're adding uh this
+[2:51:57] might be that we're adding uh this reference image for the fridge. So, it's
+[2:51:59] reference image for the fridge. So, it's trying to keep that [music] same frame
+[2:52:01] trying to keep that [music] same frame for the first shot. So, I'm going to get
+[2:52:03] for the first shot. So, I'm going to get rid of it. And let's say
+[2:52:07] rid of it. And let's say um
+[2:52:08] um reference
+[2:52:11] reference for the fridge
+[2:52:13] for the fridge will not be attached.
+[2:52:18] Oh god. Not be attached.
+[2:52:21] Oh god. Not be attached. Uh he's sitting
+[2:52:27] um
+[2:52:29] um leaning his back on the fridge.
+[2:52:35] shot from the left side.
+[2:52:39] And with emotions, uh, Cense does really
+[2:52:42] And with emotions, uh, Cense does really well if you just tell it. [music] Um,
+[2:52:45] well if you just tell it. [music] Um, Roku is very upset. But you can also add
+[2:52:48] Roku is very upset. But you can also add tiny little details. Uh, so I'm going to
+[2:52:50] tiny little details. Uh, so I'm going to try something like his lower lip
+[2:52:54] try something like his lower lip trembles.
+[2:52:56] trembles. Um,
+[2:52:58] Um, and he smashes his head backwards onto
+[2:53:01] and he smashes his head backwards onto the onto the fridge.
+[2:53:10] Not smashes, maybe [music] hits
+[2:53:13] Not smashes, maybe [music] hits the fridge.
+[2:53:16] the fridge. Let's give that a go.
+[2:53:19] Let's give that a go. All right, let's try the new prompt.
+[2:53:23] All right, let's try the new prompt. So, 23A
+[2:53:26] So, 23A We copy that over.
+[2:53:29] We copy that over. Paste that in.
+[2:53:31] Paste that in. All right, we have three references. All
+[2:53:33] All right, we have three references. All good. And let's do a bunch of like three
+[2:53:37] good. And let's do a bunch of like three batches. All right, what do we have
+[2:53:39] batches. All right, what do we have here? So,
+[2:53:44] [snorts]
+[2:53:46] [snorts] [laughter]
+[2:53:56] Okay. Well, the location [music] is
+[2:53:58] Okay. Well, the location [music] is wrong. So, that's a no. Same here.
+[2:54:12] Yeah, we're going to have to do
+[2:54:13] Yeah, we're going to have to do something about his positioning. So,
+[2:54:15] something about his positioning. So, we'll tweak the prompt again.
+[2:54:35] &gt;&gt; [laughter and snorts]
+[2:54:38] &gt;&gt; Okay, this is better.
+[2:54:45] &gt;&gt; [laughter]
+[2:54:48] &gt;&gt; I like the camera pulling out. [music]
+[2:54:56] [laughter]
+[2:54:56] [laughter] Claude added this on its own, but I
+[2:54:59] Claude added this on its own, but I really like it. It's like we're pulling
