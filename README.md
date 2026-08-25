@@ -1,6 +1,6 @@
 # Higgsfield Content Pipeline
 
-Turn Claude Code + [Higgsfield](https://higgsfield.ai/s/higgsfield-mcp-ig-cfongai-ycUrtF) into an automated video production studio.
+Turn Claude Code + [Higgsfield](https://higgsfield.ai/mcp?fpr=christian83) into an automated video production studio.
 
 Train an identity model on your face once. After that, Claude writes the prompts, fires the renders, checks the keyframes, and assembles the final cut. You approve stills and pick takes. The same pipeline that makes cinematic personal-brand reels also makes e-commerce product ads, listing images, and 360 product videos.
 
@@ -20,7 +20,7 @@ Everything in this repo came from real production runs (shipped Instagram Reels)
 ## Requirements
 
 1. [Claude Code](https://claude.com/claude-code) (or any agent that reads `SKILL.md` skills)
-2. A [Higgsfield account](https://higgsfield.ai/s/higgsfield-mcp-ig-cfongai-ycUrtF). The Plus plan ($29/mo, ~1,210 credits) is enough to ship a 5-scene reel with retries
+2. A [Higgsfield account](https://higgsfield.ai/mcp?fpr=christian83). The Plus plan ($29/mo, ~1,210 credits) is enough to ship a 5-scene reel with retries
 3. The `higgsfield` CLI (install command below)
 4. `ffmpeg` for assembling clips (`brew install ffmpeg` on macOS)
 
@@ -124,7 +124,7 @@ The $29/mo Plus plan (~1,210 credits) covers roughly one full reel per month. He
 ## Credits and licenses
 
 - The 15 skills in `skills/seedance/` are vendored from [beshuaxian/higgsfield-seedance2-jineng](https://github.com/beshuaxian/higgsfield-seedance2-jineng) (MIT). See `skills/seedance/ATTRIBUTION.md`.
-- The 4 `higgsfield-*` skills wrap the official [Higgsfield CLI](https://higgsfield.ai) and are distributed as part of the Higgsfield agent tooling (v0.3.0).
+- The 4 `higgsfield-*` skills wrap the official [Higgsfield CLI](https://higgsfield.ai?fpr=christian83) and are distributed as part of the Higgsfield agent tooling (v0.3.0).
 - Everything else (playbook, pipeline manual, examples, installer): MIT, see `LICENSE`.
 
-Built by [Agentic Solution](https://www.skool.com/agentic-solution-7755). If this repo gets you signed up, use the [referral link](https://higgsfield.ai/s/higgsfield-mcp-ig-cfongai-ycUrtF) so the attribution lands.
+Built by [Agentic Solution](https://www.skool.com/agentic-solution-7755). If this repo gets you signed up, use the [referral link](https://higgsfield.ai/mcp?fpr=christian83) so the attribution lands.
