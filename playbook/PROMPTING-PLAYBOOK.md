@@ -320,8 +320,8 @@ The keep-rate truth: budget for roughly 99% waste on a film, and treat the deliv
 
 ## Sources
 
-- [Seedance 2.0 Prompting Guide (Higgsfield official)](https://higgsfield.ai/blog/seedance-prompting-guide)
-- [Seedance 2.0 product page](https://higgsfield.ai/seedance/2.0)
+- [Seedance 2.0 Prompting Guide (Higgsfield official)](https://higgsfield.ai/blog/seedance-prompting-guide?fpr=christian83)
+- [Seedance 2.0 product page](https://higgsfield.ai/seedance/2.0?fpr=christian83)
 - [Seedance 2.0 Prompt Library](https://www.seedance2prompt.com/)
 - [Seedance 2.0 Prompt Guide 2026 — 30+ Prompts](https://www.seedance.tv/blog/seedance-2-0-prompt-guide)
 - [awesome-seedance-2-prompts (2000+ curated)](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts)
